@@ -75,20 +75,22 @@
 
 | **#** | **Abjuration** | **Alteration**         | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation**        | **Illusion/Phantasm** | **Necromancy** |
 | ---------- | -------------- | ---------------------- | ------------------------- | -------------- | --------------------- | -------------------- | --------------------- | -------------- |
-| 1          |                | [Duo-Dimension](#spells#chaos#level7#duodimension)          |                           |                |                       | [Mordenkainen's Sword](#spells#chaos#level7#mordenkainenssword) |                       |                |
+| 1          |                | [Duo-Dimension](#spells#chaos#level7#duodimension)          |                           |                |                       | [Mordenkainen's Sword](#spells#chaos#level7#mordenkainenssword) | [Mass Invisibility](#spells#chaos#level7#massinvisibility) |                |
 | 2          |                | [Teleport Without Error](#spells#chaos#level7#teleportwithouterror) |                           |                |                       |                      |                       |                |
 
 ## <span id="spells#table-chaos-level-8"> 8th Level Chaos Spells </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm**         | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|----------------|---------------------------|----------------|-------------------------------|---------------|-----------------------|----------------|
-| 1          |                |                |                           |                | [Otto's Irresistible Dance](#spells#chaos#level8#ottosirresistibledance)     |               |                       |                |
+| 1          |                |                | [Power Word, Blind](#spells#chaos#level8#powerwordblind) |                | [Otto's Irresistible Dance](#spells#chaos#level8#ottosirresistibledance)     | [Bigby's Clenched Fist](#spells#chaos#level8#bigbysclenchedfist) |                       |                |
+| 2          |                |                |                           |                |                               | [Incendiary Cloud](#spells#chaos#level8#incendiarycloud) |                       |                |
 
 ## <span id="spells#table-chaos-level-9"> 9th Level Chaos Spells </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|----------------|---------------------------|----------------|-----------------------|---------------|-----------------------|----------------|
-| 1          |                |                |                           |                |                       | [Contingency](#spells#chaos#level9#contingency)   |                       |                |
+| 1          |                |                | [Gate](#spells#chaos#level9#gate) |                |                       | [Contingency](#spells#chaos#level9#contingency)   |                       |                |
+| 2          |                |                | [Prismatic Sphere](#spells#chaos#level9#prismaticsphere) |                |                       |               |                       |                |
 
 
 ## <span id="spells#table-illusion-level-1"> 1st Level Illusion Spells </span>
@@ -1625,6 +1627,28 @@ This spell physically causes the caster to only exist in two dimensions. Only he
 
 - **Material component:** A custom flat ivory likeness of the spellcaster which must be of finest workmanship, gold filigreed, enameled and gem-studded at an average cost of 500 to 1,000 sp as well as a strip of parchment. As the spell is uttered, the parchment is given half a twist and joined at the ends. The figurine is then passed through the parchment loop, and both disappear forever.
 
+### <span id="spells#chaos#level7#massinvisibility">Mass Invisibility (Illusion/Phantasm) - Chaos</span>
+
+**Range:** 10'/level
+
+**Duration:** Until broken or dispelled
+
+**Casting Time:** 7 segments
+
+**AoE:** 30' radius of creature touched
+
+This spell is the greater form of [Invisibility, 10' Radius](#spells#chaos#level3#invisibility10radius), drawing a whole company into one shared glamour.
+
+- **Subjects:** All willing creatures within 30' of the touched creature vanish when the spell is completed. The caster may remain visible by refusing the spell's protection.
+
+- **The touched creature:** If the creature upon whom the spell is cast attacks, or casts a spell that directly causes damage, the invisibility is broken for all creatures hidden by this spell.
+
+- **Other subjects:** If any other affected creature attacks, only that creature becomes visible.
+
+- **Limits:** The spell hides sight, not noise, tracks, scent, displaced water, or other worldly signs. Creatures entering the area after casting do not become invisible.
+
+- **Numbers:** In close order, about 300 man-sized creatures may be concealed.
+
 ### <span id="spells#chaos#level7#mordenkainenssword">Mordenkainen’s Sword (Evocation) - Chaos</span>
 
 **Range:** 90'
@@ -1669,6 +1693,61 @@ Transports the caster and carried/touched load to a known location with perfect 
 
 ## <span id="spells#chaos-level-8"> 8th Level Chaos Spells </span>
 
+### <span id="spells#chaos#level8#bigbysclenchedfist">Bigby's Clenched Fist (Evocation) - Chaos</span>
+
+**Range:** 5'/level
+
+**Duration:** 1 round/level
+
+**Casting Time:** 8 segments
+
+**AoE:** One force hand
+
+This magic calls forth a giant fist of force. The fist hammers a foe once each round while the caster gives it full concentration.
+
+- **Concentration:** The caster may take no other action while directing the fist. If concentration is broken, the spell ends.
+
+- **Attack:** The fist does not roll to hit. It strikes the chosen foe automatically unless the target is no longer a legal subject.
+
+- **Damage roll:** Roll 1d20 each round for the force of the blow:
+
+| **d20** | **Effect** |
+| ------- | ---------- |
+| 1-12    | 1d6 damage |
+| 13-15   | 2d6 damage |
+| 16-19   | 3d6 damage and stunned 1 round |
+| 20+     | 4d6 damage and stunned 3 rounds |
+
+- **Stunned foes:** If the victim is already stunned, add +4 to the damage roll above.
+
+- **Hand stats:** The fist has hit points equal to the caster's full hit points. If destroyed, it vanishes.
+
+### <span id="spells#chaos#level8#incendiarycloud">Incendiary Cloud (Evocation) - Chaos</span>
+
+**Range:** 30'
+
+**Duration:** 1d6+4 rounds
+
+**Casting Time:** 2 segments
+
+**AoE:** 20' radius, 10' high cloud
+
+**Saving Throw:** Half damage
+
+The caster draws sorcery through an existing fire, swelling it into a black, choking cloud. For two rounds it is smoke and confusion. On the third round, the smoke catches with a furnace heat.
+
+- **Smoke:** Vision through the cloud is blocked beyond 20'. Any duration left after the flames die is only smoke.
+
+- **Fire:** A creature in the burning cloud saves for half damage each round it is exposed.
+
+| **Round of Flame** | **Damage** |
+| ------------------ | ---------- |
+| First              | 1 damage per 2 caster levels |
+| Second             | 1 damage per caster level |
+| Third              | 1 damage per 2 caster levels |
+
+- **After the blaze:** Once the third fiery round is over, any remaining duration is only smoke.
+
 ### <span id="spells#chaos#level8#ottosirresistibledance">Otto’s Irresistible Dance (Enchantment/Charm) - Chaos</span>
 
 **Range:** Touch
@@ -1677,11 +1756,33 @@ Transports the caster and carried/touched load to a known location with perfect 
 
 **Casting Time:** 5 segments
 
-Compels the touched creature to dance uncontrollably, to the exclusion of all other actions.
+**Saving Throw:** None
 
-- **Touch:** As a melee attack is required.
+The touched creature is seized by a ridiculous and horrible dance, capering in place while battle goes on around it.
 
-- **Effects:** Target cannot act except to caper. AC worsens by 4 and saving throws are only possible on a natural 20. No shield benefit.
+- **Touch:** A resisting creature must be hit as with any other touch spell.
+
+- **Effects:** The victim can take no action except to dance. AC worsens by 4, no shield benefit is gained, and saving throws fail for the duration.
+
+### <span id="spells#chaos#level8#powerwordblind">Power Word, Blind (Conjuration/Summoning) - Chaos</span>
+
+**Range:** 5'/level
+
+**Duration:** See below
+
+**Casting Time:** 1 segment
+
+**AoE:** 15' radius
+
+**Saving Throw:** None
+
+The caster speaks a word of power, and chosen creatures in the area are blinded at once, with no saving throw.
+
+- **Hit point limit:** The spell can affect up to 100 current hit points of creatures in total. The caster chooses which creatures in the area are subject to the word.
+
+- **Duration:** If the affected creatures have 50 or fewer current hit points in total, the blindness lasts 1d4+1 turns. If the total is 51-100 hit points, it lasts 1d4+1 rounds.
+
+- **Blindness:** Use the blindness penalties described under [Light](#spells#chaos#level1#light): attacks and saves are reduced by 4, and AC worsens by 4.
 
 ## <span id="spells#chaos-level-9"> 9th Level Chaos Spells </span>
 
@@ -1709,6 +1810,66 @@ pertain to something within 120' of the triggering event. The caster must have a
 | 18+          | 6th                               |
 
 The material components of this spell are (in addition to those of the companion spell) 100 sp worth of quicksilver.
+
+### <span id="spells#chaos#level9#gate">Gate (Conjuration/Summoning) - Chaos</span>
+
+**Range:** 30'
+
+**Duration:** See below
+
+**Casting Time:** 9 segments
+
+**AoE:** One summoned creature
+
+**Saving Throw:** None
+
+The caster opens a way between this plane and the home of some mighty extra-planar being. The caster names a creature, or at least a type of creature, and a gate appears nearby. Something may answer.
+
+- **Calling by name:** If the caster knows a creature's [true name](#spells#chaos#level6#truename), the call may be aimed at that exact being. Deities and powers of like station usually send servants rather than attending in person.
+
+- **No command:** The spell does not bind, charm, or protect the caster from the creature called. If the matter is beneath its notice, or insulting, the answer may be wrath.
+
+- **What appears:** The named creature is not forced through the gate, but something appropriate comes through at the DM's discretion.
+
+- **Orientation:** The gate opens in a manner suitable to the thing called. Celestial powers may descend; fiends may rise.
+
+- **Ending the matter:** A gated creature remains until events, negotiation, dismissal, or its own will send it away. [Dismissal](#spells#chaos#level5#dismissal) may be useful, assuming the caster lives long enough to try it.
+
+### <span id="spells#chaos#level9#prismaticsphere">Prismatic Sphere (Conjuration/Summoning) - Chaos</span>
+
+**Range:** Caster
+
+**Duration:** 1 turn/level
+
+**Casting Time:** 9 segments
+
+**AoE:** 10' radius sphere
+
+**Saving Throw:** See below
+
+A globe of seven burning colors springs up around the caster. It is usually seen as a hemisphere, half sunk beneath the earth, and it stands immobile where it is made.
+
+- **Protection:** Those within the sphere are shielded from attacks from outside. The caster may pass through the colors safely and remain near them unharmed.
+
+- **Layers:** Treat the sphere as seven nested shells, red on the outside and violet at the heart. The outermost remaining color is always met first. If a creature or effect forces through more than one active shell, resolve each color in order until it is stopped, slain, or reaches the center. Attacks made wholly inside the sphere do not cross the colors.
+
+- **Triggering a color:** A color's damage or special effect is applied when a creature tries to pass through that active layer, is forced through it, or makes a melee attack through it. Missiles, spells, breath, gases, and similar effects are stopped by the proper active layer, but the creature that launched them is not harmed unless it also touches or crosses the sphere.
+
+- **Blinding colors:** Creatures of fewer than 8 HD within 20' are blinded for 2d4 rounds if they look upon the sphere from the outside.
+
+- **Destroying the sphere:** The colors can only be peeled away from the outside in, beginning with red. A rod of cancellation destroys the whole sphere. Anti-magic shell does not pierce it. Dispel magic cannot affect the sphere or anything beyond it unless the first six colors are already down.
+
+- **Magic resistance:** Magic resistance is checked against each color separately.
+
+| **Color** | **Order** | **Effect** | **Negated By** |
+| --------- | --------- | ---------- | -------------- |
+| Red | 1st | Stops nonmagical missiles; 20 damage, save for half | Cone of cold |
+| Orange | 2nd | Stops magical missiles; 40 damage, save for half | Gust of wind |
+| Yellow | 3rd | Stops poisons, gases, and petrification; 80 damage, save for half | Disintegrate |
+| Green | 4th | Stops breath weapons; poison, save or die | [Passwall](#spells#chaos#level5#passwall) |
+| Blue | 5th | Stops divination and mental attacks; turned to stone, save negates | [Magic Missile](#spells#chaos#level1#magicmissile) |
+| Indigo | 6th | Stops all spells; insanity, save negates | Continual light |
+| Violet | 7th | Force shield as wall of force; sent to another plane, save negates | Dispel magic |
 
 ## <span id="spells#illusion-level-1"> 1st Level Illusion Spells </span>
 
