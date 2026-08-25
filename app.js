@@ -391,16 +391,23 @@ function getUpdatePosts()
     
     {
 
-        title: 'Class XP Progression Changes',
-        content: `Went through all the class XP tables and changed them back to the progression from their original books. I lowered the amount of XP needed in the later levels a few years ago, but since no one has reached those levels yet I'd rather trust the progression from the books.
+        title: 'Class, Skald and Combat Changes',
+        content: `Went through all the class XP tables and changed them back to the progression from their original books. I lowered the amount of XP needed in the later levels a few years ago, but since no one has reached those levels yet I'd rather trust the progression from the books. Barbarian is the exception because it has more talents than the OSE version and now levels slower than Ranger later on.
+
+        There's also a new Skald class, a non-magical Specialist subclass focused on lore, languages etc. Not so much a musical Bard, but a spin on the Bard I like.  
+        
+        Combat initiative and additional melee attacks have been written down in more detail as well.
+
+        <b> Changes: </b>
 
         - Changed class XP progression to match the original source books.
-        - Fixed the missing 14,000 XP level in the Enchanter table.
-        - Fixed the repeated 60,000 XP level in the Druid table.
         - Removed the "Calculating To Hit Modifier by Level" tables as THAC0 is used instead.
+        - Added melee attack rates to the Fighter, Barbarian, Inquisitor and Ranger advancement tables.
+        - Added rules for when Additional Melee Attacks happen during a round.
+        - Added the Skald as a Specialist subclass.
 
         `,
-        date: "2026-08-25 03:42 CET"
+        date: "2026-08-26 09:47 CET"
     },
 
 

@@ -433,7 +433,7 @@ Boons and banes are like "special traits" that can both be positive and negative
 | Martial | Fighter, Inquisitor, Barbarian 
 | Chaos | Chaos Mage, Illusionist 
 | Law | Law Mage, Druid | 
-| Clandestine | Specialist |
+| Clandestine | Skald, Specialist |
 
 Then roll 1d8 to determine the amount of Boons and/or Banes you start with. The referee will then roll for each and tell you exactly what kind of trait(s) your character has received.
 
@@ -662,7 +662,7 @@ restrictions above.
 
 ## <span id=subclasses> Subclasses </span>
 
-Subclasses are specialized or adjacent classes of its main class. Examples of this is the [<u>inquisitor</u>](#inquisitor) and [<u>ranger</u>](#ranger), which are both [<u>fighter</u>](#fighter) subclasses, as well as the [<u>illusionist</u>](#illusionist) which is a [<u>chaos mage</u>](#chaos-mage) subclass.
+Subclasses are specialized or adjacent classes of its main class. Examples of this is the [<u>inquisitor</u>](#inquisitor) and [<u>ranger</u>](#ranger), which are both [<u>fighter</u>](#fighter) subclasses, the [<u>illusionist</u>](#illusionist) which is a [<u>chaos mage</u>](#chaos-mage) subclass, and the [<u>skald</u>](#skald) which is a [<u>specialist</u>](#specialist) subclass.
 
 The only restriction this has on character creation is that you cannot [<u>multi-class</u>](#multi-classing) subclasses with each other, or combine a subclass with a main class.
 
@@ -1614,28 +1614,28 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Fighter Advancement Table
 
-| **Level** | **XP Requirement for Level** | **Hit Dice (d10)** | **Weapon Proficiencies** | **Level Title** |
-|-----------|------------------------------|--------------------|--------------------------|-----------------|
-| 1         | 0                            | 1                  | 4                        | Veteran         |
-| 2         | 2,000                        | 2                  | 4                        | Warrior         |
-| 3         | 4,000                        | 3                  | 5                        | Swordsman       |
-| 4         | 8,000                        | 4                  | 5                        | Hero            |
-| 5         |18,000                        | 5                  | 5                        | Swashbuckler    |
-| 6         |35,000                        | 6                  | 6                        | Myrmidon        |
-| 7         |70,000                        | 7                  | 6                        | Champion        |
-| 8         |125,000                       | 8                  | 6                        | Superhero       |
-| 9         |250,000                       | 9                  | 7                        | Lord            |
-| 10        |500,000                       | 9+3                | 7                        |                 |
-| 11        |750,000                       | 9+6                | 7                        |                 |
-| 12        |1,000,000                     | 9+9                | 8                        |                 |
-| 13        |1,250,000                     | 9+12               | 8                        |                 |
-| 14        |1,500,000                     | 9+15               | 8                        |                 |
-| 15        |1,750,000                     | 9+18               | 9                        |                 |
-| 16        |2,000,000                     | 9+21               | 9                        |                 |
-| 17        |2,250,000                     | 9+24               | 9                        |                 |
-| 18        |2,500,000                     | 9+27               | 10                       |                 |
-| 19        |2,750,000                     | 9+30               | 10                       |                 |
-| 20        |3,000,000                     | 9+33               | 10                       |                 |
+| **Level** | **XP Requirement for Level** | **Hit Dice (d10)** | **Weapon Proficiencies** | **Melee Attack Rate** | **Level Title** |
+|-----------|------------------------------|--------------------|--------------------------|-----------------------|-----------------|
+| 1         | 0                            | 1                  | 4                        | 1/1                   | Veteran         |
+| 2         | 2,000                        | 2                  | 4                        | 1/1                   | Warrior         |
+| 3         | 4,000                        | 3                  | 5                        | 1/1                   | Swordsman       |
+| 4         | 8,000                        | 4                  | 5                        | 1/1                   | Hero            |
+| 5         |18,000                        | 5                  | 5                        | 1/1                   | Swashbuckler    |
+| 6         |35,000                        | 6                  | 6                        | 1/1                   | Myrmidon        |
+| 7         |70,000                        | 7                  | 6                        | 3/2                   | Champion        |
+| 8         |125,000                       | 8                  | 6                        | 3/2                   | Superhero       |
+| 9         |250,000                       | 9                  | 7                        | 3/2                   | Lord            |
+| 10        |500,000                       | 9+3                | 7                        | 3/2                   |                 |
+| 11        |750,000                       | 9+6                | 7                        | 3/2                   |                 |
+| 12        |1,000,000                     | 9+9                | 8                        | 3/2                   |                 |
+| 13        |1,250,000                     | 9+12               | 8                        | 2/1                   |                 |
+| 14        |1,500,000                     | 9+15               | 8                        | 2/1                   |                 |
+| 15        |1,750,000                     | 9+18               | 9                        | 2/1                   |                 |
+| 16        |2,000,000                     | 9+21               | 9                        | 2/1                   |                 |
+| 17        |2,250,000                     | 9+24               | 9                        | 2/1                   |                 |
+| 18        |2,500,000                     | 9+27               | 10                       | 2/1                   |                 |
+| 19        |2,750,000                     | 9+30               | 10                       | 2/1                   |                 |
+| 20        |3,000,000                     | 9+33               | 10                       | 2/1                   |                 |
 
 ##### THAC0
 
@@ -1659,9 +1659,9 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Talents
 
-**Fighting the Unskilled:** A fighter gains one melee attack per level when battling creatures with less than 1 full Hit Die. Each attack must be directed at a different eligible target. If fewer qualifying enemies are within reach than the fighter’s total number of attacks, the excess attacks are lost.
+**Additional Melee Attacks:** A Fighter gains additional melee attacks as they gain levels, as listed in their advancement table. See [<u>Additional Melee Attacks</u>](#additional-melee-attacks).
 
-**Multiple Attacks (5th):** At 5th level, a Fighter may attack twice per round instead of once.
+**Fighting the Unskilled:** A fighter gains one melee attack per level when battling creatures with less than 1 full Hit Die. Each attack must be directed at a different eligible target. If fewer qualifying enemies are within reach than the fighter’s total number of attacks, the excess attacks are lost.
 
 ## <span id=barbarian> Barbarian </span>
 
@@ -1690,28 +1690,28 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Barbarian Advancement Table
 
-| **Level** | **XP Required for Level** | **Hit Dice (d12)** | **Weapon Proficiencies** | **Level Title**  |
-|-----------|---------------------------|--------------------|--------------------------|------------------|
-| 1         | 0                         | 1                  | 4                        | Bushwacker       |
-| 2         | 2,500                     | 2                  | 4                        | Berserker        |
-| 3         | 5,000                     | 3                  | 5                        | Ravager          |
-| 4         | 10,000                    | 4                  | 5                        | Savage Commander |
-| 5         |18,500                     | 5                  | 5                        | Chieftain        |
-| 6         |37,000                     | 6                  | 6                        | Berserker Chief  |
-| 7         |85,000                     | 7                  | 6                        | Hordechief       |
-| 8         |140,000                    | 8                  | 6                        | Conqueror        |
-| 9         |270,000                    | 9                  | 7                        | High Conqueror   |
-| 10        | 400,000                   | 9+4                | 7                        |                  |
-| 11        | 530,000                   | 9+8                | 7                        |                  |
-| 12        | 660,000                   | 9+12               | 8                        |                  |
-| 13        | 790,000                   | 9+16               | 8                        |                  |
-| 14        | 920,000                   | 9+20               | 8                        |                  |
-| 15        | 1,050,000                 | 9+24               | 9                        |                  |
-| 16        | 1,180,000                 | 9+28               | 9                        |                  |
-| 17        | 1,310,000                 | 9+32               | 9                        |                  |
-| 18        | 1,440,000                 | 9+36               | 10                       |                  |
-| 19        | 1,570,000                 | 9+40               | 10                       |                  |
-| 20        | 1,700,000                 | 9+44               | 10                       |                  |
+| **Level** | **XP Required for Level** | **Hit Dice (d12)** | **Weapon Proficiencies** | **Melee Attack Rate** | **Level Title**  |
+|-----------|---------------------------|--------------------|--------------------------|-----------------------|------------------|
+| 1         | 0                         | 1                  | 4                        | 1/1                   | Bushwacker       |
+| 2         | 2,500                     | 2                  | 4                        | 1/1                   | Berserker        |
+| 3         | 5,000                     | 3                  | 5                        | 1/1                   | Ravager          |
+| 4         | 10,000                    | 4                  | 5                        | 1/1                   | Savage Commander |
+| 5         | 20,000                    | 5                  | 5                        | 1/1                   | Chieftain        |
+| 6         | 40,000                    | 6                  | 6                        | 1/1                   | Berserker Chief  |
+| 7         | 90,000                    | 7                  | 6                        | 1/1                   | Hordechief       |
+| 8         | 160,000                   | 8                  | 6                        | 3/2                   | Conqueror        |
+| 9         | 275,000                   | 9                  | 7                        | 3/2                   | High Conqueror   |
+| 10        | 625,000                   | 9+4                | 7                        | 3/2                   |                  |
+| 11        | 975,000                   | 9+8                | 7                        | 3/2                   |                  |
+| 12        | 1,325,000                 | 9+12               | 8                        | 3/2                   |                  |
+| 13        | 1,675,000                 | 9+16               | 8                        | 3/2                   |                  |
+| 14        | 2,025,000                 | 9+20               | 8                        | 3/2                   |                  |
+| 15        | 2,375,000                 | 9+24               | 9                        | 2/1                   |                  |
+| 16        | 2,725,000                 | 9+28               | 9                        | 2/1                   |                  |
+| 17        | 3,075,000                 | 9+32               | 9                        | 2/1                   |                  |
+| 18        | 3,425,000                 | 9+36               | 10                       | 2/1                   |                  |
+| 19        | 3,775,000                 | 9+40               | 10                       | 2/1                   |                  |
+| 20        | 4,125,000                 | 9+44               | 10                       | 2/1                   |                  |
 
 ##### THAC0
 
@@ -1735,6 +1735,8 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Talents
 
+**Additional Melee Attacks:** A Barbarian gains additional melee attacks as they gain levels, as listed in their advancement table. See [<u>Additional Melee Attacks</u>](#additional-melee-attacks).
+
 **Alertness:** A Barbarian is unlikely to be surprised, 
 with only a 1-in-6 chance under normal circumstances. 
 This amount is decreased by 1 if the chance of surprise is higher. 
@@ -1756,8 +1758,6 @@ on 1d6.
 **Wilderness Survival:** Barbarians are adept at surviving in the wild
 places of the world and are always able to find food and water to
 sustain themselves when in the wilderness.
-
-**Multiple Attacks (8th):** At 8th level, a Barbarian may attack twice per round instead of once.
 
 ## <span id=inquisitor> Inquisitor </span>
 
@@ -1789,28 +1789,28 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Inquisitor Advancement Table
 
-| **Level** | **XP Requirement for Level** | **Hit Dice (d10)** | **Weapon Proficiencies** | **Level Title** |
-|-----------|------------------------------|--------------------|--------------------------|-----------------|
-| 1         | 0                            | 1                  | 4                        | Gallant         |
-| 2         | 2,750                        | 2                  | 4                        | Keeper          |
-| 3         | 5,500                        | 3                  | 5                        | Protector       |
-| 4         | 12,000                       | 4                  | 5                        | Defender        |
-| 5         | 24,000                       | 5                  | 5                        | Warder          |
-| 6         | 45,000                       | 6                  | 6                        | Guardian        |
-| 7         | 95,000                       | 7                  | 6                        | Chevalier       |
-| 8         | 175,000                      | 8                  | 6                        | Justicar        |
-| 9         | 350,000                      | 9                  | 7                        | Paladin         |
-| 10        |700,000                       | 9+3 hp             | 7                        |                 |
-| 11        |1,050,000                     | 9+6 hp             | 7                        |                 |
-| 12        |1,400,000                     | 9+9 hp             | 8                        |                 |
-| 13        |1,750,000                     | 9+12 hp            | 8                        |                 |
-| 14        |2,100,000                     | 9+15 hp            | 8                        |                 |
-| 15        |2,450,000                     | 9+18 hp            | 9                        |                 |
-| 16        |2,800,000                     | 9+21 hp            | 9                        |                 |
-| 17        |3,150,000                     | 9+24 hp            | 9                        |                 |
-| 18        |3,500,000                     | 9+27 hp            | 10                       |                 |
-| 19        |3,850,000                     | 9+30 hp            | 10                       |                 |
-| 20        |4,200,000                     | 9+33 hp            | 10                       |                 |
+| **Level** | **XP Requirement for Level** | **Hit Dice (d10)** | **Weapon Proficiencies** | **Melee Attack Rate** | **Level Title** |
+|-----------|------------------------------|--------------------|--------------------------|-----------------------|-----------------|
+| 1         | 0                            | 1                  | 4                        | 1/1                   | Gallant         |
+| 2         | 2,750                        | 2                  | 4                        | 1/1                   | Keeper          |
+| 3         | 5,500                        | 3                  | 5                        | 1/1                   | Protector       |
+| 4         | 12,000                       | 4                  | 5                        | 1/1                   | Defender        |
+| 5         | 24,000                       | 5                  | 5                        | 1/1                   | Warder          |
+| 6         | 45,000                       | 6                  | 6                        | 1/1                   | Guardian        |
+| 7         | 95,000                       | 7                  | 6                        | 3/2                   | Chevalier       |
+| 8         | 175,000                      | 8                  | 6                        | 3/2                   | Justicar        |
+| 9         | 350,000                      | 9                  | 7                        | 3/2                   | Paladin         |
+| 10        |700,000                       | 9+3 hp             | 7                        | 3/2                   |                 |
+| 11        |1,050,000                     | 9+6 hp             | 7                        | 3/2                   |                 |
+| 12        |1,400,000                     | 9+9 hp             | 8                        | 3/2                   |                 |
+| 13        |1,750,000                     | 9+12 hp            | 8                        | 2/1                   |                 |
+| 14        |2,100,000                     | 9+15 hp            | 8                        | 2/1                   |                 |
+| 15        |2,450,000                     | 9+18 hp            | 9                        | 2/1                   |                 |
+| 16        |2,800,000                     | 9+21 hp            | 9                        | 2/1                   |                 |
+| 17        |3,150,000                     | 9+24 hp            | 9                        | 2/1                   |                 |
+| 18        |3,500,000                     | 9+27 hp            | 10                       | 2/1                   |                 |
+| 19        |3,850,000                     | 9+30 hp            | 10                       | 2/1                   |                 |
+| 20        |4,200,000                     | 9+33 hp            | 10                       | 2/1                   |                 |
 
 ##### THAC0
 
@@ -1842,6 +1842,8 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Talents
 
+**Additional Melee Attacks:** An Inquisitor gains additional melee attacks as they gain levels, as listed in their advancement table. See [<u>Additional Melee Attacks</u>](#additional-melee-attacks).
+
 **Detect Evil**: An Inquisitor can detect the presence of evil intent up
 to 60 feet away by concentrating on locating evil in a particular
 direction. They can do this as often as desired, but each attempt takes
@@ -1869,8 +1871,6 @@ undead and fiends when they reach 3rd level. They affect these monsters
 the same as does a [<u>law mage</u>](#law-mage) two levels lower—for
 example, at 3rd level they have the turning power of a 1st-level [<u>Law
 Mage</u>](#law-mage).
-
-**Multiple Attacks (7th):** At 7th level, an Inquisitor may attack twice per round instead of once.
 
 **Dispel Evil (8th):** : Starting at 8th level, the Inquisitor can
 dispel evil once per day, as per the [<u>Law Mage</u>](#law-mage) spell dispel evil.
@@ -1902,28 +1902,28 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Ranger Advancement Table
 
-| **Level** | **XP Requirement for Level** | **Hit Dice (d8)** | **Weapon Proficiencies** | **Level Title** |
-|-----------|------------------------------|-------------------|--------------------------|-----------------|
-| 1         | 0                            | 2                 | 4                        | Runner          |
-| 2         | 2,250                        | 3                 | 4                        | Strider         |
-| 3         | 4,500                        | 4                 | 5                        | Scout           |
-| 4         | 10,000                       | 5                 | 5                        | Courser         |
-| 5         | 20,000                       | 6                 | 5                        | Tracker         |
-| 6         | 40,000                       | 7                 | 6                        | Guide           |
-| 7         | 90,000                       | 8                 | 6                        | Pathfinder      |
-| 8         | 150,000                      | 9                 | 6                        | Ranger          |
-| 9         |225,000                       | 10                | 7                        | Ranger-Knight   |
-| 10        |325,000                       | 11                | 7                        | Ranger Lord     |
-| 11        |650,000                       | 11+2              | 7                        |                 |
-| 12        |975,000                       | 11+4              | 8                        |                 |
-| 13        |1,300,000                     | 11+6              | 8                        |                 |
-| 14        |1,625,000                     | 11+8              | 8                        |                 |
-| 15        |1,950,000                     | 11+10             | 9                        |                 |
-| 16        |2,275,000                     | 11+12             | 9                        |                 |
-| 17        |2,600,000                     | 11+14             | 9                        |                 |
-| 18        |2,925,000                     | 11+16             | 10                       |                 |
-| 19        |3,250,000                     | 11+18             | 10                       |                 |
-| 20        |3,575,000                     | 11+20             | 10                       |                 |
+| **Level** | **XP Requirement for Level** | **Hit Dice (d8)** | **Weapon Proficiencies** | **Melee Attack Rate** | **Level Title** |
+|-----------|------------------------------|-------------------|--------------------------|-----------------------|-----------------|
+| 1         | 0                            | 2                 | 4                        | 1/1                   | Runner          |
+| 2         | 2,250                        | 3                 | 4                        | 1/1                   | Strider         |
+| 3         | 4,500                        | 4                 | 5                        | 1/1                   | Scout           |
+| 4         | 10,000                       | 5                 | 5                        | 1/1                   | Courser         |
+| 5         | 20,000                       | 6                 | 5                        | 1/1                   | Tracker         |
+| 6         | 40,000                       | 7                 | 6                        | 1/1                   | Guide           |
+| 7         | 90,000                       | 8                 | 6                        | 1/1                   | Pathfinder      |
+| 8         | 150,000                      | 9                 | 6                        | 3/2                   | Ranger          |
+| 9         |225,000                       | 10                | 7                        | 3/2                   | Ranger-Knight   |
+| 10        |325,000                       | 11                | 7                        | 3/2                   | Ranger Lord     |
+| 11        |650,000                       | 11+2              | 7                        | 3/2                   |                 |
+| 12        |975,000                       | 11+4              | 8                        | 3/2                   |                 |
+| 13        |1,300,000                     | 11+6              | 8                        | 3/2                   |                 |
+| 14        |1,625,000                     | 11+8              | 8                        | 3/2                   |                 |
+| 15        |1,950,000                     | 11+10             | 9                        | 2/1                   |                 |
+| 16        |2,275,000                     | 11+12             | 9                        | 2/1                   |                 |
+| 17        |2,600,000                     | 11+14             | 9                        | 2/1                   |                 |
+| 18        |2,925,000                     | 11+16             | 10                       | 2/1                   |                 |
+| 19        |3,250,000                     | 11+18             | 10                       | 2/1                   |                 |
+| 20        |3,575,000                     | 11+20             | 10                       | 2/1                   |                 |
 
 ##### THAC0
 
@@ -1959,6 +1959,8 @@ lantern-bearers or servants. They even prefer to fetch their own ale
 at taverns rather than being waited upon.
 
 ### Talents
+
+**Additional Melee Attacks:** A Ranger gains additional melee attacks as they gain levels, as listed in their advancement table. See [<u>Additional Melee Attacks</u>](#additional-melee-attacks).
 
 **Awareness:** A Ranger is unlikely to be surprised, 
 with only a 1-in-6 chance under normal circumstances. 
@@ -2028,8 +2030,6 @@ Ranger Tracking Chance of Success:
 | 8         | 90% |
 | 9         | 100% |
 | 10+       | 110% |
-
-**Multiple Attacks (8th):** At 8th level, a Ranger may attack twice per round instead of once.
 
 ## <span id=law-mage> Law Mage </span>
 
@@ -2105,6 +2105,25 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Talents
 
+**Banishing Undead:** Law Mages can Turn Undead as seen below. If the number on the dice is equal to or greater than the number shown
+on the table, 2d4 creatures of the targeted type are turned and depart.
+
+| **Challenge Level of Undead** | **Specific Undead** | **Level 1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10-13** | **14-17** | **18+** |
+|-------------------------------|---------------------|-------------|-------|-------|-------|-------|-------|-------|-------|-------|-----------|-----------|---------|
+| 1                             | Skeleton            | 10          | 7     | 4     | T     | T     | D     | D     | D     | D     | D         | D         | D       |
+| 2                             | Zombie              | 13          | 10    | 7     | 4     | T     | T     | D     | D     | D     | D         | D         | D       |
+| 3                             | Ghoul               | 16          | 13    | 10    | 7     | 4     | T     | T     | D     | D     | D         | D         | D       |
+| 4                             | Shadow              | 19          | 16    | 13    | 10    | 7     | 4     | T     | T     | D     | D         | D         | D       |
+| 5                             |                     | 20          | 19    | 16    | 13    | 10    | 7     | 4     | T     | T     | D         | D         | D       |
+| 6                             | Wight               | \-          | 20    | 19    | 16    | 13    | 10    | 7     | 4     | T     | T         | D         | D       |
+| 7                             | Mummy               | \-          | \-    | 20    | 19    | 16    | 13    | 10    | 7     | 4     | T         | T         | D       |
+| 8                             | Wraith              | \-          | \-    | \-    | 20    | 19    | 16    | 13    | 10    | 7     | 4         | T         | T       |
+| 9                             | Spectre             | \-          | \-    | \-    | \-    | 20    | 19    | 16    | 13    | 10    | 7         | 4         | T       |
+| 10                            | Vampire\*           | \-          | \-    | \-    | \-    | \-    | 20    | 19    | 16    | 13    | 10        | 7         | 4       |
+| 11                            | Vampire\*           | \-          | \-    | \-    | \-    | \-    | \-    | 20    | 19    | 16    | 13        | 10        | 7       |
+| 12                            |                     | \-          | \-    | \-    | \-    | \-    | \-    | 20    | 19    | 16    | 13        | 10        | 10      |
+| 15+                           | Lich                | \-          | \-    | \-    | \-    | \-    | \-    | \-    | \-    | 20    | 19        | 16        | 13      |
+
 **Spellcasting:**
 
 | **Wisdom Score** | **Max Spell Level** | **Min/Max Number of Basic Spells Understandable\*** |
@@ -2134,25 +2153,6 @@ spell table above to identify how many of the five spells are already
 inscribed and comprehended in the spellbook. Any remaining spells out of
 the initial five, which are not yet understood, are not added to the
 spellbook until the Mage has successfully learned the initial set.
-
-**Banishing Undead:** Law Mages can Turn Undead as seen below. If the number on the dice is equal to or greater than the number shown
-on the table, 2d4 creatures of the targeted type are turned and depart.
-
-| **Challenge Level of Undead** | **Specific Undead** | **Level 1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10-13** | **14-17** | **18+** |
-|-------------------------------|---------------------|-------------|-------|-------|-------|-------|-------|-------|-------|-------|-----------|-----------|---------|
-| 1                             | Skeleton            | 10          | 7     | 4     | T     | T     | D     | D     | D     | D     | D         | D         | D       |
-| 2                             | Zombie              | 13          | 10    | 7     | 4     | T     | T     | D     | D     | D     | D         | D         | D       |
-| 3                             | Ghoul               | 16          | 13    | 10    | 7     | 4     | T     | T     | D     | D     | D         | D         | D       |
-| 4                             | Shadow              | 19          | 16    | 13    | 10    | 7     | 4     | T     | T     | D     | D         | D         | D       |
-| 5                             |                     | 20          | 19    | 16    | 13    | 10    | 7     | 4     | T     | T     | D         | D         | D       |
-| 6                             | Wight               | \-          | 20    | 19    | 16    | 13    | 10    | 7     | 4     | T     | T         | D         | D       |
-| 7                             | Mummy               | \-          | \-    | 20    | 19    | 16    | 13    | 10    | 7     | 4     | T         | T         | D       |
-| 8                             | Wraith              | \-          | \-    | \-    | 20    | 19    | 16    | 13    | 10    | 7     | 4         | T         | T       |
-| 9                             | Spectre             | \-          | \-    | \-    | \-    | 20    | 19    | 16    | 13    | 10    | 7         | 4         | T       |
-| 10                            | Vampire\*           | \-          | \-    | \-    | \-    | \-    | 20    | 19    | 16    | 13    | 10        | 7         | 4       |
-| 11                            | Vampire\*           | \-          | \-    | \-    | \-    | \-    | \-    | 20    | 19    | 16    | 13        | 10        | 7       |
-| 12                            |                     | \-          | \-    | \-    | \-    | \-    | \-    | 20    | 19    | 16    | 13        | 10        | 10      |
-| 15+                           | Lich                | \-          | \-    | \-    | \-    | \-    | \-    | \-    | \-    | 20    | 19        | 16        | 13      |
 
 ### Law Mage Spell Slots by Level
 | Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th |
@@ -2252,6 +2252,8 @@ Druids who attain 12th level or above may build a stronghold integrated into a n
 
 ### Talents
 
+**Path-Finding:** A party with a druid has only a 1-in-6 chance of getting lost in woodlands.
+
 **Spellcasting:**
 
 | **Wisdom Score** | **Max Spell Level** | **Min/Max Number of Basic Spells Understandable\*** |
@@ -2281,8 +2283,6 @@ spell table above to identify how many of the five spells are already
 inscribed and comprehended in the spellbook. Any remaining spells out of
 the initial five, which are not yet understood, are not added to the
 spellbook until the Mage has successfully learned the initial set.
-
-**Path-Finding:** A party with a druid has only a 1-in-6 chance of getting lost in woodlands.
 
 **Identification:** The 2nd-level Druid can determine whether water is pure; identify
 any type of normal plant by sight, smell, or taste; and move easily
@@ -2393,6 +2393,8 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Talents
 
+**Additional Melee Attacks:** A Monk's Style Attacks are made together on their normal initiative segment. The Additional Melee Attacks listed in the Monk Capabilities Table are made in segment 10. See [<u>Additional Melee Attacks</u>](#additional-melee-attacks).
+
 **Magical Resistance:** When making saving throws vs. magical attacks, the monk takes no damage from the magic if it would normally cause half damage on a successful save. This defense can only be used once per day.
 
 **Martial Style:** A Monk always fights using a certain Martial Arts Style. This style gives the monk several benefits not available to anyone else. This is described further below the "Monk Capabilities Table".
@@ -2433,7 +2435,7 @@ Example: A character hits a lizard man (2+1 HD) with a natural 20. The lizard ma
 
 ### Monk Capabilities Table
 
-| **Level** | **AC** | **Movement** | **Martial Bonus Attacks** | **Martial Bonus Damage** | **Lockpicking** | **Find Traps** | **Stealth** | **Hear Sound** | **Climb** | **Surprise** |
+| **Level** | **AC** | **Movement** | **Additional Melee Attacks** | **Martial Bonus Damage** | **Lockpicking** | **Find Traps** | **Stealth** | **Hear Sound** | **Climb** | **Surprise** |
 |-----------|--------|--------------|---------------------------|--------------------------|-----------------|----------------|-------------|----------------|-----------|--------------|
 | 1         | 10     | 15'          | —                         | —                        | 2/6             | 1/6            | 1/6         | 1/6            | 85%       | +0       |
 | 2         | 9      | 16'          | —                         | —                        | 2/6             | 2/6            | 2/6         | 1/6            | 86%       | +0           |
@@ -2453,6 +2455,8 @@ Example: A character hits a lizard man (2+1 HD) with a natural 20. The lizard ma
 | 16        | -2     | 30'          | 3/1                       | +3D+1                    | 5/6             | 5/6            | 5/6         | 4/6            | 99%       | +4           |
 | 17        | -3     | 32'          | 3/1                       | +4D                      | 5/6             | 5/6            | 5/6         | 4/6            | 99%       | +4           |
 
+**Additional Melee Attacks:** These attacks are added to the Style Attacks allowed by the Monk's martial arts style. The number before the slash is the number of additional attacks. The number after the slash is how often they are gained. Thus 1/4 grants one additional attack every fourth round, 3/2 grants three additional attacks every second round, and 2/1 grants two additional attacks every round. All of these attacks occur in segment 10.
+
 ### Martial Arts
 
 Martial Arts are separated into "styles" which gives the monk a pool of options. When creating your character you must choose one style that determine any future special maneuvers you get to learn. These can be learned in place of weapon proficiencies.
@@ -2463,7 +2467,7 @@ No more than two proficiency slots can be expended on a single martial arts styl
 
 #### <span id=martial-arts-styles> Martial Arts Styles </span>
 
-| **Name**   | **Attacks** | **Damage** | **AC** | **Principal** | **Special Maneuvers**                                                                                                                                                                                                |
+| **Name**   | **Style Attacks** | **Damage** | **AC** | **Principal** | **Special Maneuvers**                                                                                                                                                                                                |
 | ---------- | ----------: | ---------: | -----: | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Tiger**  |         3/1 |        1–6 |      8 | Hand          | [Strike 1](#strike-1), [Strike 2](#strike-2), [Strike 3](#strike-3); [Kick 1](#kick-1); [Movement 1](#movement-1); [Mental 1](#mental-1)                                                                             |
 | **Snake**  |         2/1 |        1–6 |      6 | Hand          | [Lock 1](#lock-1), [Lock 2](#lock-2), [Lock 3](#lock-3); [Strike 1](#strike-1), [Strike 2](#strike-2); [Kick 2](#kick-2); [Mental 5](#mental-5); [Push 3](#push-3)                                          |
@@ -2471,7 +2475,7 @@ No more than two proficiency slots can be expended on a single martial arts styl
 | **Monkey** |         2/1 |        1–6 |      7 | Hand          | [Throw 1](#throw-1), [Throw 2](#throw-2), [Throw 3](#throw-3), [Throw 4](#throw-4); [Movement 1](#movement-1), [Movement 3](#movement-3); [Vital Area 1](#vital-1), [Vital Area 2](#vital-2); [Mental 1](#mental-1), [Mental 2](#mental-2), [Mental 3](#mental-3)    |
 
 
-**Number of attacks** functions in the same manner as it does for normal combat. When using martial arts, the number of attacks depends on the style used and may differ from the number of attacks with weapons. Thus a character's ability to attack may increase, decrease or remain the same when using martial arts.
+**Style Attacks:** When using martial arts, the number of melee attacks depends on the style used and may differ from the number of attacks with weapons. Style Attacks form one attack routine and are made together on the Monk's normal initiative segment.
 
 **Damage** is the die that is rolled to determine the effect of a hit. Defensive styles generally do low damage; offensive styles have the opposite effect.
 
@@ -3044,6 +3048,154 @@ legs may be held. Other styles use the legs, elbows, torso, etc.
 
 - **Afterward:** Upon ending levitation, the monk must rest for 1 round before taking other actions.
 
+## <span id=skald> Skald (Draft) </span>
+
+**Minimum Requirement:** 13+ Intelligence, 15+ Charisma.
+
+**Prime Attributes:** 16+ Intelligence and 16+ Charisma (+10%
+experience bonus).
+
+**Hit Dice:** 1d6/level (Gains 2 hp/level after 10th level).
+
+**Armor/Shield Permitted:** Light armor, no shield.
+
+**Weapons Permitted:** Battle axe, club, dagger, hand axe, javelin,
+longsword, quarterstaff, shortsword, sling, spear and staff sling.
+
+**Alignment:** Skalds are of Neutral alignment.
+
+### Starting Equipment
+
+Roll 1d6 for armor and 1d6 twice for weapons.
+
+| **Result (1d6)** | **Armor** | **Weapons** |
+|--------------|-------|---------|
+| 1            | None | Battle axe
+| 2            | None | 3 javelins
+| 3            | Padded | Dagger
+| 4            | Leather | Longsword or shortsword
+| 5            | Leather | Sling + 20 stones
+| 6            | Studded Leather | Spear
+
+**Class Items:** Writing kit and a blank journal.
+
+### Skald Advancement Table
+
+| **Level** | **XP Required for Level** | **Hit Dice (d6)** | **Lore** | **Oratory** | **Bonus Languages** | **Weapon Proficiencies** | **Level Title** |
+|-----------|---------------------------|-------------------|----------|-------------|---------------------|--------------------------|-----------------|
+| 1         | 0                         | 1                 | 2 / 6    | +10%        | 1                   | 2                        | Rhymer          |
+| 2         | 1,500                     | 2                 | 2 / 6    | +10%        | 1                   | 2                        | Lyrist          |
+| 3         | 3,000                     | 3                 | 2 / 6    | +10%        | 1                   | 2                        | Sonnateer       |
+| 4         | 6,000                     | 4                 | 3 / 6    | +10%        | 2                   | 3                        | Poet            |
+| 5         | 12,000                    | 5                 | 3 / 6    | +10%        | 2                   | 3                        | Racaraide       |
+| 6         | 25,000                    | 6                 | 3 / 6    | +10%        | 2                   | 3                        | Jongleur        |
+| 7         | 50,000                    | 7                 | 4 / 6    | +15%        | 3                   | 3                        | Troubadour      |
+| 8         | 85,000                    | 8                 | 4 / 6    | +15%        | 3                   | 4                        | Minstrel        |
+| 9         | 140,000                   | 9                 | 4 / 6    | +15%        | 3                   | 4                        | Muse            |
+| 10        | 200,000                   | 10                | 5 / 6    | +15%        | 4                   | 4                        | Lorist          |
+| 11        | 275,000                   | 10+2              | 5 / 6    | +20%        | 4                   | 4                        | Skald           |
+| 12        | 525,000                   | 10+4              | 5 / 6    | +20%        | 4                   | 5                        | Master Skald    |
+| 13        | 775,000                   | 10+6              | 5 / 6    | +20%        | 5                   | 5                        |                 |
+| 14        | 1,025,000                 | 10+8              | 5 / 6    | +20%        | 5                   | 5                        |                 |
+| 15        | 1,275,000                 | 10+10             | 5 / 6    | +20%        | 5                   | 5                        |                 |
+| 16        | 1,525,000                 | 10+12             | 5 / 6    | +20%        | 6                   | 6                        |                 |
+| 17        | 1,775,000                 | 10+14             | 5 / 6    | +20%        | 6                   | 6                        |                 |
+| 18        | 2,025,000                 | 10+16             | 5 / 6    | +20%        | 6                   | 6                        |                 |
+| 19        | 2,275,000                 | 10+18             | 5 / 6    | +20%        | 7                   | 6                        |                 |
+| 20        | 2,525,000                 | 10+20             | 5 / 6    | +20%        | 7                   | 7                        |                 |
+
+##### THAC0
+
+|**1**|**2**|**3**|**4**|**5**|**6**|**7**|**8**|**9**|**10**|**11**|**12**|**13**|**14**|**15**|**16**|**17**|**18**|**19**|**20**|
+|---|---|---|---|---|---|---|---|---|----|----|----|----|----|----|----|----|----|----|----|
+|20 |20 |19 |19 |18 |18 |17 |17 |16 |16  |15  |15  |14  |14  |13  |13  |12  |12  |11  |11  |
+
+#### Saving Throws
+
+| **Level** | **Paralyzation, Poison, or Death Magic** | **Petrification or Polymorph** | **Rod, Staff, or Wand** | **Breath Weapon** | **Spell** |
+|-----------|------------------------------------------|--------------------------------|-------------------------|-------------------|-----------|
+| 1 – 4     | 13                                       | 12                             | 14                      | 16                | 15        |
+| 5 – 8     | 12                                       | 11                             | 12                      | 15                | 13        |
+| 9 - 12    | 11                                       | 10                             | 10                      | 14                | 11        |
+| 13 – 16   | 10                                       | 9                              | 8                       | 13                | 9         |
+| 17 – 20   | 9                                        | 8                              | 6                       | 12                | 7         |
+
+### Talents
+
+**Battle Recitation:** Once per day, a Skald may spend 1 round giving a
+speech before a battle. This can recount a heroic deed, declare an oath
+or make a boast. The player must provide at least one line, but no check
+is made and the speech is not judged. Allies who hear and understand the
+Skald gain +1 to attack rolls and +10% morale for 1 turn. It cannot be
+used if the party is surprised and the speech may alert nearby
+creatures. Multiple Battle Recitations do not stack.
+
+**Languages:** The Bonus Languages column shows how many languages a
+Skald knows in addition to those granted by race and
+[<u>Intelligence</u>](#intelligence). These languages are picked and do
+not need to be rolled. A Skald may pick an uncommon language from the
+[<u>Foreign Tongue</u>](#foreign-tongue) table. A dead language without
+a surviving spoken tradition may only be read and written. Languages
+gained after character creation must have been encountered or studied
+during training.
+
+**Lore:** Skalds collect stories, testimony, histories, genealogies, and
+accounts of strange things. When a Skald tries to recall information
+about a legendary person, place, object, monster, culture, custom, or
+historical event, the referee rolls the Skald's listed Lore chance.
+
+On a success, the referee gives the Skald at least one accurate and
+useful piece of information. A failed Lore roll may only be tried again
+after the Skald finds a new source of information.
+
+Lore is not equal to the knowledge of a sage. It can give the history,
+origin or rumored purpose of a magical item, but never its exact powers,
+charges, command words or curses. Questions about game mechanics,
+monster statistics or highly specific details always fail.
+
+**Etymology:** A Skald may spend 1 turn using Lore to decipher archaic
+or dead languages, old inscriptions, runes, pictograms and similar
+forms of writing. A success gives the general meaning, not a
+word-for-word translation. Deliberate ciphers and magical writing
+cannot be read this way.
+
+**Non-Magical:** Skalds do not cast spells and their talents are not
+magical. A Skald may be a chronicler, genealogist, herald, translator,
+storyteller, poet or musician. They do not need to sing or use an
+instrument for any of their talents.
+
+**Oratory:** If a Skald speaks with an individual or audience in a
+language they understand for at least 1 turn, the Skald grants the
+listed Oratory bonus to the resulting reaction roll. Oratory cannot be
+used during combat or after open hostilities have begun, and it never
+compels an audience to act against its nature or interests.
+
+When a Skald participates in [<u>Rodomontade</u>](#rodomontade), the
+party gains +10% experience instead of +5%.
+
+**Rumors:** When a Skald successfully learns one or more rumors from the
+[<u>Rumors</u>](#rumors) downtime activity, they learn one additional
+rumor without increasing the cost. A failed attempt still produces no
+rumors.
+
+**Right of Audience (3rd):** At 3rd level, a Skald who openly declares
+their profession can usually obtain an audience with a local lord,
+elder, warleader, herald, or keeper of records. This grants access, not
+friendship, protection, or agreement.
+
+**Read Scrolls (10th):** At 10th level, a Skald may attempt to activate
+magical scrolls. When the scroll is activated, there is a chance the
+Skald misreads the writing equal to 25% minus their Intelligence score.
+On a misread, the scroll is consumed and the spell is reversed,
+misdirected, weakened, or otherwise made harmful at the referee's
+discretion.
+
+**College or Archive (11th):** At 11th level, a Skald may establish a
+college, archive, embassy, or hall of records. If the institution is
+maintained and made available to students, 2d6 1st-level Skalds and 2d6
+0-level scribes, translators, and messengers come to study and work
+there.
+
 ## <span id=specialist> Specialist </span>
 
 **Minimum Requirement:** 9+ Dexterity.
@@ -3298,11 +3450,11 @@ Characters can choose to practice a craft or a profession in a suitalbe location
 appropriate salary each month.
 
 ## Rodomontade
-If the entire party (i.e. everyone who was on the adventure) spends a week after their adventure bragging about their shenanigans, singing songs, telling stories, engaging in self-aggrandizement, and spreading the tale of their deeds of derring-do, they gain an additional 5% experience from the previous adventure. Certain classes with oration abilities (bards, jesters) may increase this bonus to +10%. No other activities may be performed during this time.
+If the entire party (i.e. everyone who was on the adventure) spends a week after their adventure bragging about their shenanigans, singing songs, telling stories, engaging in self-aggrandizement, and spreading the tale of their deeds of derring-do, they gain an additional 5% experience from the previous adventure. Certain classes with oration abilities (skalds, jesters) may increase this bonus to +10%. No other activities may be performed during this time.
 
 ## Rumors
 
-Spend 1d4×10 sp and make a reaction roll, modified by the [<u>reaction modifier</u>](#charisma). This takes 1 full day per attempt. 
+Spend 1d4×10 sp and make a reaction roll, modified by the [<u>reaction modifier</u>](#charisma). This takes one evening at a tavern, inn, market, court, or similar gathering place.
 
 | **1d100** | **Result**|
 | --------- | ----------------------------------------------- |
@@ -3355,6 +3507,7 @@ Characters who have reached their class' name level no longer require a trainer 
 | Law Mage | 9th | High Priest |
 | Druid | 12th | Druid |
 | Monk | 7th | Superior Master |
+| Skald | 11th | Skald |
 | Specialist | 10th | Expert |
 
 ### Cost of Training
@@ -3998,19 +4151,19 @@ descriptions for these unique magical users.
 ## Order of Combat
 
 1. Determine [<u>Surprise</u>](#surprise) (d6)
-2. Declare [<u>Spells</u>](#spellcasting) and [<u>Melee</u>](#combat-actions) actions (Fighting Retreat, [<u>Charge</u>](#charge), Magic Missiel etc)
-3. Determine [<u>Initiative</u>](#initiative) (d6)
-4. Winning side acts:
-  - [<u>Movement</u>](#movement)
-  - [<u>Spells</u>](#spellcasting)/Abilities
-  - [<u>Missile attacks</u>](#missile-and-missile-combat)
-  - [<u>Melee attacks</u>](#combat-actions)
-5. Other sides act: In initiative order.
-6. Spells with casting time of 1 round are cast.
+2. Declare [<u>Spells</u>](#spellcasting) and general actions ([<u>Movement</u>](#movement), [<u>Charge</u>](#charge), [<u>Missile Attacks</u>](#missile-and-missile-combat), [<u>Melee Attacks</u>](#combat-actions), etc.)
+3. Each side rolls [<u>Initiative</u>](#initiative) (d6)
+4. Count through the ten segments of the round. Each side acts on the segment it rolled, with the lowest roll acting first.
+5. Resolve spells when their casting time is complete and [<u>Additional Melee Attacks</u>](#additional-melee-attacks) on their listed segments.
+6. Begin the next round if the battle has not ended.
 
 ## Initiative
 
-After any [<u>surprise</u>](#surprise) segments are resolved and actions are declared, the first combat round begins. At the beginning of a combat round, each side rolls initiative on a d6. The roll represents the six second segment of the round in which the OTHER group will be able to act; hence, the higher roll is the better roll (as the other party will act later). If the party rolls a 6 for initiative, and the monsters roll a 1, this means that the party will be acting in segment 1, and the monsters will not act until the sixth segment of the 10-segment round. Since a combat round is 10 segments long, and the initiative roll only covers the first six segments of the round, there are four remaining segments in the round after the two sides have already taken their actions: these remaining four segments are still important because [<u>spells</u>](#spellcasting) may take effect during this time, and some combatants might “hold” (choose to delay) their actions, waiting to act until these later segments.
+After any [<u>surprise</u>](#surprise) segments are resolved and actions are declared, each side rolls initiative on a d6. The result is the six second segment of the round in which that group may act, so a lower roll is better. If the party rolls a 1 and the monsters roll a 6, the party acts in segment 1 and the monsters act in segment 6.
+
+A combat round is ten segments long, while initiative only determines actions during the first six segments. The remaining segments are used for [<u>spells</u>](#spellcasting), delayed effects, and [<u>Additional Melee Attacks</u>](#additional-melee-attacks). A character may delay a declared action, but must act by segment 6 or lose that action.
+
+Spellcasting begins on the caster's initiative segment. The starting segment counts as the first segment of casting time. Thus a spell with a casting time of 3 that begins in segment 4 is completed in segment 6. A spell that is not completed by segment 10 continues into the following round.
 
 ## <span id=armor-class> Armor Class </span>
 
@@ -4038,7 +4191,27 @@ Rolling a 20 on a d20 attack roll is called a “critical hit”. This guarantee
 
 A melee attack is an attack with a hand-held [<u>weapon</u>](#melee-weapons) such as a sword, halberd, or dagger. A character's [<u>Strength</u>](#strength) bonuses "to hit" and on damage are added to melee attacks. It is only possible to make a melee attack when the two combatants are within 10-ft of each other. Two combatants within 10-ft of each other are considered to be "engaged." When faced with more than one opponent, it is not possible to pick which opponent will be the one receiving the attack; in the rapid give and take of melee, any one of the opponents might be the one to let down his guard for a moment.
 
-When a character is in melee with multiple opponents, the target of an attack roll must be determined randomly, but note that characters or creatures with multiple attacks that are part of the same routine (such as a character wielding a sword and dagger) must make all attacks against the same opponent.
+When a character is in melee with multiple opponents, the target of an attack roll must be determined randomly, but note that characters or creatures with several melee attacks that are part of the same routine (such as a character wielding a sword and dagger) must make all attacks against the same opponent.
+
+### <span id=additional-melee-attacks> Additional Melee Attacks </span>
+
+A melee attack rate is written as the number of attacks made over a number of rounds.
+
+- **1/1:** The character makes one melee attack on their side's normal initiative segment.
+
+- **3/2:** On the first round, the character makes one melee attack in segment 1 and another in segment 10. On the second round, they make one melee attack on their side's normal initiative segment. This sequence repeats, with two attacks on odd-numbered rounds and one attack on even-numbered rounds.
+
+- **2/1:** The character makes one melee attack in segment 1 and another in segment 10 every round.
+
+The 3/2 sequence starts again at the beginning of each combat. If an attack cannot be made during its proper segment, it is lost and the sequence does not pause. The fixed segments only apply when the character declares a melee attack. A character who declares movement acts on their side's normal initiative segment instead.
+
+The attacks made in segments 1 and 10 are separate attack routines. Several attacks which are part of one routine, such as a monster's claw/claw/bite or the attacks allowed by a Monk's martial arts style, are made together during normal initiative. Each attack requires its own attack and damage roll. Attacks which are part of the same routine must be directed at the same opponent.
+
+For a Monk, the Additional Melee Attacks listed in the Monk Capabilities Table work in a similar manner. They are added to the Monk's Style Attacks and occur in segment 10, while the Style Attacks are made during normal initiative.
+
+The melee attack rate does not grant additional actions, increase the rate of fire of missile weapons, or multiply free attacks such as the attack made against a retreating opponent. **Fighting the Unskilled** is made in segment 1 and is used instead of the normal melee attack rate; the two are never added together.
+
+The Referee announces the round number and counts the segments. Players track their own melee attack rates and make their attacks when the proper segment is called. The Referee tracks the attacks of monsters and NPCs.
 
 ### Closing into Combat
 
@@ -4048,7 +4221,7 @@ When two groups of combatants are not within the 10-ft melee range, the attacker
 
 Charging into combat allows the attacker to move and then attack in the same round. A charge is made at twice the normal [<u>movement</u>](#movement) rate (and must terminate within the 10-ft melee range of the target). The target must be in line of sight and can either be in a straight line or diagonally. If the defender has a longer [<u>weapon</u>](#melee-weapons) than the attacker, the defender attacks first (unless the defender has already acted in this round). The attacker gains no [<u>Dexterity</u>](#dexterity) bonus against such an attack (and characters with no dexterity bonus have their AC worsened by 1). Additionally, if the defender has a weapon set against the charge (see below), he or she will inflict additional damage with a successful hit against the charging attacker.
 
-Assuming that the charging character survives, he or she gains +2 “to hit” on his or her attack. Characters may only perform a charge once every 10 rounds (i.e. once per turn). Characters who are at the maximum [<u>encumbrance</u>](#encumbrance) category may not charge unless they are mounted and the mount is below the maximum encumbrance category. If the character who is charging has multiple attacks, these all gain +2 to-hit.
+Assuming that the charging character survives, he or she gains +2 “to hit” on his or her attack. Characters may only perform a charge once every 10 rounds (i.e. once per turn). Characters who are at the maximum [<u>encumbrance</u>](#encumbrance) category may not charge unless they are mounted and the mount is below the maximum encumbrance category. If the character who is charging has [<u>additional melee attacks</u>](#additional-melee-attacks), these all gain +2 to-hit.
 
 ### Set Weapon Against Charge 
 
@@ -4060,7 +4233,7 @@ Weapons that may be set against a charge include spears, lances (when used dismo
 
 Where two or more creatures are engaged in a melee, either may break off from the engagement during their turn. The creature [<u>leaving the melee</u>](#leaving-melee) has two choices:
 
-- **Retreating:** You spend an action to run away and forfeit your [<u>shield</u>](#shields) bonus. You may retreat up to your [<u>movement</u>](#movement). Doing so allows the opponent a free attack with an added +2 To-Hit once during the round (this is not an action however so multiple attacks do not apply).
+- **Retreating:** You spend an action to run away and forfeit your [<u>shield</u>](#shields) bonus. You may retreat up to your [<u>movement</u>](#movement). Doing so allows the opponent a free attack with an added +2 To-Hit once during the round (this is not an action however so [<u>additional melee attacks</u>](#additional-melee-attacks) do not apply).
 
 - **Fighting Withdrawal:** A Fighting Withdrawal may be used in combat if the defender wants to back up slowly. Movement backwards is limited to ½ the normal movement per round (or less). This manoeuvre may be used to “switch places” with another party member who is in combat, the first party member joining battle with the enemy to prevent the enemy's pursuit while the second character makes a fighting retreat. If the enemy isn't blocked, they can choose to follow the withdrawing creature.
 
@@ -4464,6 +4637,10 @@ This document is fan made and written in my own words. Inspired by classic fanta
 
 ### [<u>Swords & Wizardry</u>](https://www.drivethrurpg.com/product/438315/Swords--Wizardry-Complete-Rulebook-Revised?src=hottest_filtered&filters=0_0_45583_0_0)
 ### [<u>Advanced Dungeons & Dragons (AD&D)</u>](https://www.drivethrurpg.com/en/product/17004/dungeon-master-s-guide-1e?src=hottest_filtered)
+### [<u>AD&D 1e Player's Handbook</u>](https://www.drivethrurpg.com/product/17003/Players-Handbook-1e)
+### [<u>The Complete Bard's Handbook</u>](https://www.drivethrurpg.com/en/product/16894/phbr7-the-complete-bards-handbook-2e)
+### [<u>HR6: Age of Heroes</u>](https://index.rpg.net/display-entry.phtml?mainid=8197)
+### [<u>Castles & Crusades Player's Handbook</u>](https://trolllord.com/product/castles-crusades-players-handbook-80106d/)
 ### [<u>Lamentations of the Flame Princess</u>](https://www.lotfp.com/RPG/)
 ### [<u>OSRIC</u>](https://osricrpg.com/index.php)
 ### [<u>Old School Essentials & Dolmenwood</u>](https://necroticgnome.com/)
