@@ -3048,7 +3048,7 @@ legs may be held. Other styles use the legs, elbows, torso, etc.
 
 - **Afterward:** Upon ending levitation, the monk must rest for 1 round before taking other actions.
 
-## <span id=skald> Skald (Draft) </span>
+## <span id=skald> Skald</span>
 
 **Minimum Requirement:** 13+ Intelligence, 15+ Charisma.
 
