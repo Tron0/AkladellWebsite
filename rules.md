@@ -705,28 +705,22 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 2         | 2,500                     | 2                 | 1                        | Evoker          |
 | 3         | 5,000                     | 3                 | 1                        | Conjurer        |
 | 4         | 10,000                    | 4                 | 1                        | Theurgist       |
-| 5         | 20,000                    | 5                 | 1                        | Thaumaturgist   |
+| 5         |22,500                     | 5                 | 1                        | Thaumaturgist   |
 | 6         | 40,000                    | 6                 | 2                        | Magician        |
-| 7         | 80,000                    | 7                 | 2                        | Enchanter       |
-| 8         | 150,000                   | 8                 | 2                        | Warlock         |
-| 9         | 300,000                   | 9                 | 2                        | Sorcerer        |
-| 10        | 450,000                   | 10                | 2                        | Wizard          |
-| 11        | 600,000                   | 11                | 3                        | Arch-Mage       |
+| 7         |60,000                     | 7                 | 2                        | Enchanter       |
+| 8         |90,000                     | 8                 | 2                        | Warlock         |
+| 9         |135,000                    | 9                 | 2                        | Sorcerer        |
+| 10        |250,000                    | 10                | 2                        | Wizard          |
+| 11        |375,000                    | 11                | 3                        | Arch-Mage       |
 | 12        | 750,000                   | 11+1              | 3                        |                 |
-| 13        | 900,000                   | 11+2              | 3                        |                 |
-| 14        | 1,050,000                 | 11+3              | 3                        |                 |
-| 15        | 1,200,000                 | 11+4              | 3                        |                 |
-| 16        | 1,350,000                 | 11+5              | 4                        |                 |
-| 17        | 1,500,000                 | 11+6              | 4                        |                 |
-| 18        | 1,650,000                 | 11+7              | 4                        |                 |
-| 19        | 1,800,000                 | 11+8              | 4                        |                 |
-| 20        | 1,950,000                 | 11+9              | 4                        |                 |
-
-#### Calculating To Hit Modifier by Level
-
-|**1-5**|**6-10**|**11-15**|**16-20**|
-|-------|--------|---------|---------|
-|+0     | +1     | +3      | +6      | 
+| 13        |1,125,000                  | 11+2              | 3                        |                 |
+| 14        |1,500,000                  | 11+3              | 3                        |                 |
+| 15        |1,875,000                  | 11+4              | 3                        |                 |
+| 16        |2,250,000                  | 11+5              | 4                        |                 |
+| 17        |2,625,000                  | 11+6              | 4                        |                 |
+| 18        |3,000,000                  | 11+7              | 4                        |                 |
+| 19        |3,375,000                  | 11+8              | 4                        |                 |
+| 20        |3,750,000                  | 11+9              | 4                        |                 |
 
 ##### THAC0
 
@@ -842,26 +836,20 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 4         | 9,000                     | 4                 | 1                        | Master Trickster   |
 | 5         | 18,000                    | 5                 | 1                        | Cabalist           |
 | 6         | 35,000                    | 6                 | 2                        | Visionist          |
-| 7         | 50,000                    | 7                 | 2                        | Phantasmist        |
-| 8         | 75,000                    | 8                 | 2                        | Apparitionist      |
-| 9         | 100,000                   | 9                 | 2                        | Spellbinder        |
-| 10        | 200,000                   | 10                | 2                        | Illusionist        |
-| 11        | 300,000                   | 11                | 3                        | Master Illusionist |
-| 12        | 400,000                   | 11+1              | 3                        |                    |
-| 13        | 500,000                   | 11+2              | 3                        |                    |
-| 14        | 600,000                   | 11+3              | 3                        |                    |
-| 15        | 700,000                   | 11+4              | 3                        |                    |
-| 16        | 800,000                   | 11+5              | 4                        |                    |
-| 17        | 900,000                   | 11+6              | 4                        |                    |
-| 18        | 1,000,000                 | 11+7              | 4                        |                    |
-| 19        | 1,100,000                 | 11+8              | 4                        |                    |
-| 20        | 1,200,000                 | 11+9              | 4                        |                    |
-
-#### Calculating To Hit Modifier by Level
-
-|**1-5**|**6-10**|**11-15**|**16-20**|
-|-------|--------|---------|---------|
-|+0     | +1     | +3      | +6      | 
+| 7         |60,000                     | 7                 | 2                        | Phantasmist        |
+| 8         |95,000                     | 8                 | 2                        | Apparitionist      |
+| 9         |145,000                    | 9                 | 2                        | Spellbinder        |
+| 10        |220,000                    | 10                | 2                        | Illusionist        |
+| 11        |440,000                    | 11                | 3                        | Master Illusionist |
+| 12        |660,000                    | 11+1              | 3                        |                    |
+| 13        |880,000                    | 11+2              | 3                        |                    |
+| 14        |1,100,000                  | 11+3              | 3                        |                    |
+| 15        |1,320,000                  | 11+4              | 3                        |                    |
+| 16        |1,540,000                  | 11+5              | 4                        |                    |
+| 17        |1,760,000                  | 11+6              | 4                        |                    |
+| 18        |1,980,000                  | 11+7              | 4                        |                    |
+| 19        |2,200,000                  | 11+8              | 4                        |                    |
+| 20        |2,420,000                  | 11+9              | 4                        |                    |
 
 ##### THAC0
 
@@ -973,23 +961,17 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 2         | 1,750                        | 2                 | 2                        | Sylvan Adept          | 2            | +0                         |
 | 3         | 3,500                        | 3                 | 3                        | Briar Duelist         | 3            | +0                         |
 | 4         | 7,000                        | 4                 | 3                        | Spellblade            | 3            | +1                         |
-| 5         | 28,000                       | 5                 | 4                        | Briar Knight          | 4            | +1                         |
-| 6         | 56,000                       | 6                 | 4                        | Moon-Touched Champion | 5            | +1                         |
-| 7         | 112,000                      | 7                 | 5                        | Briar Warden          | 6            | +2                         |
-| 8         | 220,000                      | 8                 | 5                        | Knight Magus          | 6            | +2                         |
-| 9         | 340,000                      | 9                 | 6                        | Enchanter             | 7            | +2                         |
-| 10        | 460,000                      | 10                | 6                        |                       | 7            | +3                         |
-| 11        | 580,000                      | 10+1              | 7                        |                       | 8            | +3                         |
-| 12        | 700,000                      | 10+2              | 7                        |                       | 8            | +3                         |
-| 13        | 820,000                      | 10+3              | 8                        |                       | 9            | +3                         |
-| 14        | 940,000                      | 10+4              | 8                        |                       | 9            | +3                         |
-| 15        | 960,000                      | 10+5              | 9                        |                       | 10           | +3                         |
-
-#### Calculating To Hit Modifier by Level
-
-|**1-3**|**4-6**|**7-9**|**10-12**|**13-15**|
-|-------|-------|-------|---------|---------|
-| +0    | +2    | +4    | +6      | +8      |
+| 5         |14,000                        | 5                 | 4                        | Briar Knight          | 4            | +1                         |
+| 6         |28,000                        | 6                 | 4                        | Moon-Touched Champion | 5            | +1                         |
+| 7         |56,000                        | 7                 | 5                        | Briar Warden          | 6            | +2                         |
+| 8         |112,000                       | 8                 | 5                        | Knight Magus          | 6            | +2                         |
+| 9         |220,000                       | 9                 | 6                        | Enchanter             | 7            | +2                         |
+| 10        |340,000                       | 10                | 6                        |                       | 7            | +3                         |
+| 11        |460,000                       | 10+1              | 7                        |                       | 8            | +3                         |
+| 12        |580,000                       | 10+2              | 7                        |                       | 8            | +3                         |
+| 13        |700,000                       | 10+3              | 8                        |                       | 9            | +3                         |
+| 14        |820,000                       | 10+4              | 8                        |                       | 9            | +3                         |
+| 15        |940,000                       | 10+5              | 9                        |                       | 10           | +3                         |
 
 ##### THAC0
 
@@ -1638,28 +1620,22 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 2         | 2,000                        | 2                  | 4                        | Warrior         |
 | 3         | 4,000                        | 3                  | 5                        | Swordsman       |
 | 4         | 8,000                        | 4                  | 5                        | Hero            |
-| 5         | 16,000                       | 5                  | 5                        | Swashbuckler    |
-| 6         | 32,000                       | 6                  | 6                        | Myrmidon        |
-| 7         | 64,000                       | 7                  | 6                        | Champion        |
-| 8         | 120,000                      | 8                  | 6                        | Superhero       |
-| 9         | 240,000                      | 9                  | 7                        | Lord            |
-| 10        | 360,000                      | 9+3                | 7                        |                 |
-| 11        | 480,000                      | 9+6                | 7                        |                 |
-| 12        | 600,000                      | 9+9                | 8                        |                 |
-| 13        | 720,000                      | 9+12               | 8                        |                 |
-| 14        | 840,000                      | 9+15               | 8                        |                 |
-| 15        | 960,000                      | 9+18               | 9                        |                 |
-| 16        | 1,080,000                    | 9+21               | 9                        |                 |
-| 17        | 1,200,000                    | 9+24               | 9                        |                 |
-| 18        | 1,320,000                    | 9+27               | 10                       |                 |
-| 19        | 1,440,000                    | 9+30               | 10                       |                 |
-| 20        | 1,560,000                    | 9+33               | 10                       |                 |
-
-#### Calculating To Hit Modifier by Level
-
-|**1**|**2**|**3**|**4**|**5**|**6**|**7**|**8**|**9**|**10**|**11**|**12**|**13**|**14**|**15**|**16**|**17**|**18**|**19**|**20**|
-|---|---|---|---|---|---|---|---|---|----|----|----|----|----|----|----|----|----|----|----|
-|+0 | +1| +2| +3| +4| +5| +6| +7| +8| +9| +10| +11| +12| +13| +14| +15| +16| +17| +18| +19|
+| 5         |18,000                        | 5                  | 5                        | Swashbuckler    |
+| 6         |35,000                        | 6                  | 6                        | Myrmidon        |
+| 7         |70,000                        | 7                  | 6                        | Champion        |
+| 8         |125,000                       | 8                  | 6                        | Superhero       |
+| 9         |250,000                       | 9                  | 7                        | Lord            |
+| 10        |500,000                       | 9+3                | 7                        |                 |
+| 11        |750,000                       | 9+6                | 7                        |                 |
+| 12        |1,000,000                     | 9+9                | 8                        |                 |
+| 13        |1,250,000                     | 9+12               | 8                        |                 |
+| 14        |1,500,000                     | 9+15               | 8                        |                 |
+| 15        |1,750,000                     | 9+18               | 9                        |                 |
+| 16        |2,000,000                     | 9+21               | 9                        |                 |
+| 17        |2,250,000                     | 9+24               | 9                        |                 |
+| 18        |2,500,000                     | 9+27               | 10                       |                 |
+| 19        |2,750,000                     | 9+30               | 10                       |                 |
+| 20        |3,000,000                     | 9+33               | 10                       |                 |
 
 ##### THAC0
 
@@ -1720,11 +1696,11 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 2         | 2,500                     | 2                  | 4                        | Berserker        |
 | 3         | 5,000                     | 3                  | 5                        | Ravager          |
 | 4         | 10,000                    | 4                  | 5                        | Savage Commander |
-| 5         | 20,000                    | 5                  | 5                        | Chieftain        |
-| 6         | 40,000                    | 6                  | 6                        | Berserker Chief  |
-| 7         | 90,000                    | 7                  | 6                        | Hordechief       |
-| 8         | 160,000                   | 8                  | 6                        | Conqueror        |
-| 9         | 275,000                   | 9                  | 7                        | High Conqueror   |
+| 5         |18,500                     | 5                  | 5                        | Chieftain        |
+| 6         |37,000                     | 6                  | 6                        | Berserker Chief  |
+| 7         |85,000                     | 7                  | 6                        | Hordechief       |
+| 8         |140,000                    | 8                  | 6                        | Conqueror        |
+| 9         |270,000                    | 9                  | 7                        | High Conqueror   |
 | 10        | 400,000                   | 9+4                | 7                        |                  |
 | 11        | 530,000                   | 9+8                | 7                        |                  |
 | 12        | 660,000                   | 9+12               | 8                        |                  |
@@ -1736,12 +1712,6 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 18        | 1,440,000                 | 9+36               | 10                       |                  |
 | 19        | 1,570,000                 | 9+40               | 10                       |                  |
 | 20        | 1,700,000                 | 9+44               | 10                       |                  |
-
-#### Calculating To Hit Modifier by Level
-
-|**1-2**|**3-4**|**5-6**|**7-8**|**9-10**|**11-12**|**13-14**|**15-16**|**17-18**|**19-20**|
-|-------|-------|-------|-------|--------|---------|---------|---------|---------|---------|
-| +0    | +2    | +4    | +6    | +8     | +10     | +12     | +14     | +16     | +18     |
 
 ##### THAC0
 
@@ -1830,23 +1800,17 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 7         | 95,000                       | 7                  | 6                        | Chevalier       |
 | 8         | 175,000                      | 8                  | 6                        | Justicar        |
 | 9         | 350,000                      | 9                  | 7                        | Paladin         |
-| 10        | 500,000                      | 9+3 hp             | 7                        |                 |
-| 11        | 650,000                      | 9+6 hp             | 7                        |                 |
-| 12        | 800,000                      | 9+9 hp             | 8                        |                 |
-| 13        | 950,000                      | 9+12 hp            | 8                        |                 |
-| 14        | 1,100,000                    | 9+15 hp            | 8                        |                 |
-| 15        | 1,250,000                    | 9+18 hp            | 9                        |                 |
-| 16        | 1,400,000                    | 9+21 hp            | 9                        |                 |
-| 17        | 1,550,000                    | 9+24 hp            | 9                        |                 |
-| 18        | 1,700,000                    | 9+27 hp            | 10                       |                 |
-| 19        | 1,850,000                    | 9+30 hp            | 10                       |                 |
-| 20        | 2,000,000                    | 9+33 hp            | 10                       |                 |
-
-#### Calculating To Hit Modifier by Level
-
-|**1-2**|**3-4**|**5-6**|**7-8**|**9-10**|**11-12**|**13-14**|**15-16**|**17-18**|**19-20**|
-|-------|-------|-------|-------|--------|---------|---------|---------|---------|---------|
-| +0    | +2    | +4    | +6    | +8     | +10     | +12     | +14     | +16     | +16     |
+| 10        |700,000                       | 9+3 hp             | 7                        |                 |
+| 11        |1,050,000                     | 9+6 hp             | 7                        |                 |
+| 12        |1,400,000                     | 9+9 hp             | 8                        |                 |
+| 13        |1,750,000                     | 9+12 hp            | 8                        |                 |
+| 14        |2,100,000                     | 9+15 hp            | 8                        |                 |
+| 15        |2,450,000                     | 9+18 hp            | 9                        |                 |
+| 16        |2,800,000                     | 9+21 hp            | 9                        |                 |
+| 17        |3,150,000                     | 9+24 hp            | 9                        |                 |
+| 18        |3,500,000                     | 9+27 hp            | 10                       |                 |
+| 19        |3,850,000                     | 9+30 hp            | 10                       |                 |
+| 20        |4,200,000                     | 9+33 hp            | 10                       |                 |
 
 ##### THAC0
 
@@ -1948,24 +1912,18 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 6         | 40,000                       | 7                 | 6                        | Guide           |
 | 7         | 90,000                       | 8                 | 6                        | Pathfinder      |
 | 8         | 150,000                      | 9                 | 6                        | Ranger          |
-| 9         | 275,000                      | 10                | 7                        | Ranger-Knight   |
-| 10        | 400,000                      | 11                | 7                        | Ranger Lord     |
-| 11        | 525,000                      | 11+2              | 7                        |                 |
-| 12        | 650,000                      | 11+4              | 8                        |                 |
-| 13        | 725,000                      | 11+6              | 8                        |                 |
-| 14        | 850,000                      | 11+8              | 8                        |                 |
-| 15        | 975,000                      | 11+10             | 9                        |                 |
-| 16        | 1,100,000                    | 11+12             | 9                        |                 |
-| 17        | 1,225,000                    | 11+14             | 9                        |                 |
-| 18        | 1,350,000                    | 11+16             | 10                       |                 |
-| 19        | 1,475,000                    | 11+18             | 10                       |                 |
-| 20        | 1,600,000                    | 11+20             | 10                       |                 |
-
-#### Calculating To Hit Modifier by Level
-
-|**1-2**|**3-4**|**5-6**|**7-8**|**9-10**|**11-12**|**13-14**|**15-16**|**17-18**|**19-20**|
-|-------|-------|-------|-------|--------|---------|---------|---------|---------|---------|
-| +0    | +2    | +4    | +6    | +8     | +10     | +12     | +14     | +16     | +16     |
+| 9         |225,000                       | 10                | 7                        | Ranger-Knight   |
+| 10        |325,000                       | 11                | 7                        | Ranger Lord     |
+| 11        |650,000                       | 11+2              | 7                        |                 |
+| 12        |975,000                       | 11+4              | 8                        |                 |
+| 13        |1,300,000                     | 11+6              | 8                        |                 |
+| 14        |1,625,000                     | 11+8              | 8                        |                 |
+| 15        |1,950,000                     | 11+10             | 9                        |                 |
+| 16        |2,275,000                     | 11+12             | 9                        |                 |
+| 17        |2,600,000                     | 11+14             | 9                        |                 |
+| 18        |2,925,000                     | 11+16             | 10                       |                 |
+| 19        |3,250,000                     | 11+18             | 10                       |                 |
+| 20        |3,575,000                     | 11+20             | 10                       |                 |
 
 ##### THAC0
 
@@ -2114,24 +2072,18 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 6         | 27,500                    | 6                 | 3                        | Canon           |
 | 7         | 55,000                    | 7                 | 3                        | Lama            |
 | 8         | 110,000                   | 8                 | 4                        | Patriarch       |
-| 9         | 220,000                   | 9                 | 4                        | High Priest     |
-| 10        | 330,000                   | 9+1               | 4                        |                 |
-| 11        | 440,000                   | 9+2               | 4                        |                 |
-| 12        | 550,000                   | 9+3               | 5                        |                 |
-| 13        | 660,000                   | 9+4               | 5                        |                 |
-| 14        | 770,000                   | 9+5               | 5                        |                 |
-| 15        | 880,000                   | 9+6               | 5                        |                 |
-| 16        | 990,000                   | 9+7               | 6                        |                 |
-| 17        | 1,100,000                 | 9+8               | 6                        |                 |
-| 18        | 1,200,000                 | 9+9               | 6                        |                 |
-| 19        | 1,300,000                 | 9+10              | 6                        |                 |
-| 20        | 1,400,000                 | 9+11              | 7                        |                 |
-
-#### Calculating To Hit Modifier by Level
-
-|**1-3**|**4-6**|**7-9**|**10-12**|**13-15**|**16-18**|**19-20**|
-|-------|-------|-------|---------|---------|---------|---------|
-| +0    | +2    | +4    | +6      | +8      | +10     | +11     | 
+| 9         |225,000                    | 9                 | 4                        | High Priest     |
+| 10        |450,000                    | 9+1               | 4                        |                 |
+| 11        |675,000                    | 9+2               | 4                        |                 |
+| 12        |900,000                    | 9+3               | 5                        |                 |
+| 13        |1,125,000                  | 9+4               | 5                        |                 |
+| 14        |1,350,000                  | 9+5               | 5                        |                 |
+| 15        |1,575,000                  | 9+6               | 5                        |                 |
+| 16        |1,800,000                  | 9+7               | 6                        |                 |
+| 17        |2,025,000                  | 9+8               | 6                        |                 |
+| 18        |2,250,000                  | 9+9               | 6                        |                 |
+| 19        |2,475,000                  | 9+10              | 6                        |                 |
+| 20        |2,700,000                  | 9+11              | 7                        |                 |
 
 ##### THAC0
 
@@ -2265,7 +2217,7 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 4         | 7,500                     | 4                 | 3                        | Initiate of the 2nd Circle |
 | 5         | 12,500                    | 5                 | 3                        | Initiate of the 3rd Circle |
 | 6         | 20,000                    | 6                 | 3                        | Initiate of the 4th Circle |
-| 7         | 60,000                    | 7                 | 3                        | Initiate of the 5th Circle |
+| 7         |35,000                     | 7                 | 3                        | Initiate of the 5th Circle |
 | 8         | 60,000                    | 8                 | 4                        | Initiate of the 6th Circle |
 | 9         | 90,000                    | 9                 | 4                        | Initiate of the 7th Circle |
 | 10        | 125,000                   | 9+1               | 4                        | Initiate of the 8th Circle |
@@ -2279,12 +2231,6 @@ There can only be nine druids of 12th level. When a druid has enough experience 
 Likewise, there can only be three 13th level druids and a single 14th level druid, known as the archdruid.
 
 Druids who attain 12th level or above may build a stronghold integrated into a natural setting.
-
-#### Calculating To Hit Modifier by Level
-
-|**1-3**|**4-6**|**7-9**|**10-12**|**13-15**|**16-18**|**19-20**|
-|-------|-------|-------|---------|---------|---------|---------|
-| +0    | +2    | +4    | +6      | +8      | +10     | +11     | 
 
 ##### THAC0
 
@@ -2414,16 +2360,10 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 11        | 700,000                   | 12                | 8                        | Master of the South Wind |
 | 12        | 950,000                   | 13                | 8                        | Master of the East Wind  |
 | 13        | 1,250,000                 | 14                | 9                        | Master of Winter         |
-| 14        | 1,500,000                 | 15                | 9                        | Master of Autumn         |
-| 15        | 1,750,000                 | 16                | 10                       | Master of Summer         |
-| 16        | 2,000,000                 | 17                | 10                       | Master of Spring         |
-| 17        | 2,250,000                 | 18                | 11                       | Grand Master of Flowers  |
-
-#### Calculating To Hit Modifier by Level
-
-|**1-4**|**5-8**|**9-12**|**13-16**|**17+**|
-|-------|-------|--------|---------|---------|
-| +0    | +1    | +4     | +6      | +8      |
+| 14        |1,750,000                  | 15                | 9                        | Master of Autumn         |
+| 15        |2,250,000                  | 16                | 10                       | Master of Summer         |
+| 16        |2,750,000                  | 17                | 10                       | Master of Spring         |
+| 17        |3,250,000                  | 18                | 11                       | Grand Master of Flowers  |
 
 ##### THAC0
 
@@ -3141,26 +3081,20 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 4         | 5,000                     | 4                 | 10               | 88%       | 3                        | Treasure Hunter |
 | 5         | 10,000                    | 5                 | 12               | 89%       | 3                        | Raconteur       |
 | 6         | 20,000                    | 6                 | 14               | 90%       | 3                        | Tomb Robber     |
-| 7         | 40,000                    | 7                 | 16               | 91%       | 4                        | Sharper         |
-| 8         | 60,000                    | 8                 | 18               | 92%       | 4                        | Magsman         |
-| 9         | 90,000                    | 9                 | 20               | 93%       | 4                        | Thief           |
-| 10        | 120,000                   | 10                | 22               | 94%       | 5                        | Expert          |
-| 11        | 240,000                   | 10+1              | 24               | 95%       | 5                        | Arch Rogue      |
-| 12        | 370,000                   | 10+2              | 26               | 96%       | 5                        |                 |
-| 13        | 500,000                   | 10+3              | 28               | 97%       | 6                        |                 |
-| 14        | 630,000                   | 10+4              | 30               | 98%       | 6                        |                 |
-| 15        | 760,000                   | 10+5              | 32               | 99%       | 6                        |                 |
-| 16        | 890,000                   | 10+6              | 34               | 99%       | 7                        |                 |
-| 17        | 1,020,000                 | 10+7              | 36               | 99%       | 7                        |                 |
-| 18        | 1,150,000                 | 10+8              | 38               | 99%       | 7                        |                 |
-| 19        | 1,280,000                 | 10+9              | 40               | 99%       | 8                        |                 |
-| 20        | 1,410,000                 | 10+10             | 42               | 99%       | 8                        |                 |
-
-#### Calculating To Hit Modifier by Level
-
-|**1-4**|**5-8**|**9-12**|**13-16**|**17-20**|
-|-------|-------|--------|---------|---------|
-| +0    | +1    | +4     | +6      | +8      | 
+| 7         |42,500                     | 7                 | 16               | 91%       | 4                        | Sharper         |
+| 8         |70,000                     | 8                 | 18               | 92%       | 4                        | Magsman         |
+| 9         |110,000                    | 9                 | 20               | 93%       | 4                        | Thief           |
+| 10        |160,000                    | 10                | 22               | 94%       | 5                        | Expert          |
+| 11        |220,000                    | 10+1              | 24               | 95%       | 5                        | Arch Rogue      |
+| 12        |440,000                    | 10+2              | 26               | 96%       | 5                        |                 |
+| 13        |660,000                    | 10+3              | 28               | 97%       | 6                        |                 |
+| 14        |880,000                    | 10+4              | 30               | 98%       | 6                        |                 |
+| 15        |1,100,000                  | 10+5              | 32               | 99%       | 6                        |                 |
+| 16        |1,320,000                  | 10+6              | 34               | 99%       | 7                        |                 |
+| 17        |1,540,000                  | 10+7              | 36               | 99%       | 7                        |                 |
+| 18        |1,760,000                  | 10+8              | 38               | 99%       | 7                        |                 |
+| 19        |1,980,000                  | 10+9              | 40               | 99%       | 8                        |                 |
+| 20        |2,200,000                  | 10+10             | 42               | 99%       | 8                        |                 |
 
 ##### THAC0
 
@@ -3390,7 +3324,7 @@ Described in [<u>spell research</u>](#spell-research).
 
 Training reflects the time and effort spent mastering new skills, techniques, or spells.
 When a player character or [<u>retainer</u>](#retainers) gains enough [<u>experience points</u>](#experience-points) to level up, that character needs to train to gain the benefits of the level.
-Coinage and time must then be spent under tutelage for a number of weeks equal to the performance of the player character from the previous sessions.
+Coinage and time must then be spent training, either under tutelage or through self-practice when allowed.
 
 ### Training and XP
 
@@ -3401,23 +3335,38 @@ for.
 
 Example: A fighter reaches 8,000 XP, enough for 4th level, but cannot
 train. The fighter remains 3rd level and gains none of the 4th level
-benefits. They may still earn XP until they reach 15,999 XP, one short
-of the XP needed for 5th level. No more XP can be gained until they
+benefits. They may still earn XP until they reach 17,999 XP, one short
+of the 18,000 XP needed for 5th level. No more XP can be gained until they
 train for 4th level.
 
-Characters of 10th level or higher no longer need training to advance in
-level.
+Characters who have reached their class' name level no longer require a trainer to advance. They must still spend time and coin training, using the Exact Class PC Trainer / Name-Level Training cost and time.
+
+### Name Levels
+
+| **Class**   | **Name Level** | **Name-Level Title** |
+| ----------- | -------------- | -------------------- |
+| Chaos Mage | 11th | Arch-Mage |
+| Illusionist | 10th | Illusionist |
+| Enchanter | 9th | Enchanter |
+| Fighter | 9th | Lord |
+| Barbarian | 9th | High Conqueror |
+| Inquisitor | 9th | Paladin |
+| Ranger | 10th | Ranger Lord |
+| Law Mage | 9th | High Priest |
+| Druid | 12th | Druid |
+| Monk | 7th | Superior Master |
+| Specialist | 10th | Expert |
 
 ### Cost of Training
 
 Training cost is based upon the character’s current level, not the level to be gained.
 
-| **Type of Trainer**      | **Cost**                 |
-| ------------------------ | ------------------------ |
-| No Proper Trainer        | 1,500 sp × current level |
-| Related Class PC Trainer | 1,000 sp × current level |
-| Exact Class PC Trainer   |   750 sp × current level |
-| Respected NPC Trainer    |   500 sp × current level |
+| **Type of Trainer**                                | **Cost**                 |
+| -------------------------------------------------- | ------------------------ |
+| No Proper Trainer                                  | 1,500 sp × current level |
+| Related Class PC Trainer                           | 1,000 sp × current level |
+| Exact Class PC Trainer / Name-Level Training       |   750 sp × current level |
+| Respected NPC Trainer                              |   500 sp × current level |
 
 
 #####  No Proper Trainer
@@ -3427,9 +3376,11 @@ The character must rely upon self-practice, fragmentary instruction, trial and e
 ##### Related Class PC Trainer
 A player character of a cognate or overlapping discipline, able to provide partial but imperfect instruction. Examples include fighter to ranger, cleric to druid, or magic-user to enchanter or illusionist, where such relation is deemed reasonable by the referee.
 
-##### Exact Class PC Trainer
+##### Exact Class PC Trainer / Name-Level Training
 
 A player character of the same class or subclass as the trainee, and of sufficient standing to instruct another in the same discipline. A trainer of this degree is required to be of an higher level.
+
+A character who has reached their class' name level may instead train themselves without a trainer, using this cost and training time.
 
 ##### Respected NPC Trainer
 
@@ -3437,12 +3388,12 @@ A specific, named NPC of suitable attainment, reputation, and standing with the 
  
 ### Training Time
 
-| **Type of Trainer**      | **Training Time** |
-| ------------------------ | ------------      |
-| No Proper Trainer        |      4d6 days     |
-| Related Class PC Trainer |      3d6 days     |
-| Exact Class PC Trainer   |      2d6 days     |
-| Respected NPC Trainer    |    1d6 + 2 days     |
+| **Type of Trainer**                                | **Training Time** |
+| -------------------------------------------------- | ----------------- |
+| No Proper Trainer                                  | 4d6 days          |
+| Related Class PC Trainer                           | 3d6 days          |
+| Exact Class PC Trainer / Name-Level Training       | 2d6 days          |
+| Respected NPC Trainer                              | 1d6 + 2 days      |
 
 ### On the Availability of Trainers
 

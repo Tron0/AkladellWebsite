@@ -391,6 +391,21 @@ function getUpdatePosts()
     
     {
 
+        title: 'Class XP Progression Changes',
+        content: `Went through all the class XP tables and changed them back to the progression from their original books. I lowered the amount of XP needed in the later levels a few years ago, but since no one has reached those levels yet I'd rather trust the progression from the books.
+
+        - Changed class XP progression to match the original source books.
+        - Fixed the missing 14,000 XP level in the Enchanter table.
+        - Fixed the repeated 60,000 XP level in the Druid table.
+        - Removed the "Calculating To Hit Modifier by Level" tables as THAC0 is used instead.
+
+        `,
+        date: "2026-08-25 03:42 CET"
+    },
+
+
+    {
+
         title: 'Orcs, Infravision, and Training Cap',
         content: `Added Orcs back into the main race list. These are closer to the older OD&D kind than the modern generic version.
 
