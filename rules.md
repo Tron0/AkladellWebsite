@@ -3124,8 +3124,7 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 **Battle Recitation:** Once per day, a Skald may spend 1 round giving a
 speech before a battle. This can recount a heroic deed, declare an oath
-or make a boast. The player must provide at least one line, but no check
-is made and the speech is not judged. Allies who hear and understand the
+or make a boast. Allies who hear and understand the
 Skald gain +1 to attack rolls and +10% morale for 1 turn. It cannot be
 used if the party is surprised and the speech may alert nearby
 creatures. Multiple Battle Recitations do not stack.
@@ -3181,7 +3180,7 @@ rumors.
 **Right of Audience (3rd):** At 3rd level, a Skald who openly declares
 their profession can usually obtain an audience with a local lord,
 elder, warleader, herald, or keeper of records. This grants access, not
-friendship, protection, or agreement.
+friendship or protection.
 
 **Read Scrolls (10th):** At 10th level, a Skald may attempt to activate
 magical scrolls. When the scroll is activated, there is a chance the
