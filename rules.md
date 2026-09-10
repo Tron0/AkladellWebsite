@@ -52,7 +52,7 @@
 
 **Size:** Medium
 
-**Languages:** Draenerian/Woldish (Common)
+**Languages:** Common (Woldish/Draenerian)
 
 **Description:** Humans are the most diverse and adaptable of all the
 races, found in every corner of the world.
@@ -64,6 +64,8 @@ races, found in every corner of the world.
 **Languages:** Woldish, Sylvan, Elvish
 
 **Description:** Of all the peoples who dwell in Fairy, elves are the primary pursuers of magic and authority. Their kind include sorcerers, scholars, knights, cunning thieves and wanderers.
+
+**Cold Iron:** Elves are creatures of Fairy, and cold iron harms them accordingly. Cold iron weapons inflict +1 damage on a successful hit a cold iron shortsword deals 1d6+1 damage instead of the standard 1d6.
 
 **Fairy Immortality:** Elves may die by wounds, but they do not age. They are immune to diseases of non-magical origin, and cannot die from thirst or starvation. Deprivation does not leave them totally unharmed, however; an elf denied food becomes desperate, cruel, and insane.
 
@@ -84,7 +86,7 @@ inflict.
 
 **Size:** Medium
 
-**Languages:** Common, Avian
+**Languages:** Common (Draenerian), Avian
 
 **Description:** Avians are a feathered folk of birdlike aspect. Keen eyes, and quick, restless minds. Though the gift of true flight has long since passed from them, they remain light of frame and deft of motion. They are often found among artisans, sages, scouts, tumblers, and other such callings.
 
@@ -99,12 +101,12 @@ If they have room to do so, they take no damage from the fall and may move 1 foo
 
 **Size:** Medium
 
-**Languages:** Woldish, Orcish
+**Languages:** Common (Woldish/Draenerian), Orcish
 
 **Description:** Orcs are squat humanoids with piggish faces, coarse hair,
 low brows, pointed ears, and large lower tusks. Their arms are long,
 their legs are bowed, and they are shorter than most men. They live in
-caves, ruins, hills, and rough camps. They prefer night and the
+caves, ruins, hills, and camps. They prefer night and the
 underground to sunlight.
 
 **Infravision:** Orcs can see up to 60'. See
@@ -114,6 +116,38 @@ underground to sunlight.
 party with an orc guide only has a 1-in-6 chance of becoming lost.
 
 **Ability Score Modifier:** +1 [<u>Strength</u>](#strength), -1 [<u>Charisma</u>](#charisma)
+
+## Grimalkin
+
+**Size:** Small
+
+**Languages:** Woldish, Mewl
+
+**Description:** Grimalkins are small, shape-shifting cat-fey known for their gift of trickery and taste for rats. Their kind are commonly found among bards, enchanters, hunters, and thieves.
+
+**Cold Iron:** Grimalkins are creatures of Fairy, and cold iron harms them accordingly. Cold iron weapons inflict +1 damage on a successful hit, a cold iron shortsword deals 1d6+1 damage instead of the standard 1d6.
+
+**Fairy Immortality:** Grimalkins may die by wounds, but they do not age. They are immune to diseases of non-magical origin, and cannot die from thirst or starvation. A grimalkin denied sustenance becomes desperate and sadistic.
+
+**Feline Hunger:** Spending a full turn devouring a freshly killed giant rat heals a grimalkin 1 hit point.
+
+**Glamours:** Grimalkins gain a small amount of innate magical power. Each grimalkin knows one randomly determined glamour. See [<u>glamour table.</u>](#glamour-table)
+
+**Infravision:** Grimalkins can see up to 60'. See [<u>Infravision</u>](#infravision).
+
+**Keen Hearing:** Grimalkins have sharp, feline hearing, giving them an increased 2-in-6 chance to hear faint sounds when listening at doors.
+
+**Magical Resistance:** Grimalkins are creatures of Fairy, a realm where magic runs through the very nature of things. This gives them an innate resistance to spells and enchantments. Grimalkins gain +2 to saves vs spell.
+
+**Shape-Shifting:** A grimalkin's true form is estray, a humanoid cat. Once per round, they may shift into chester, a plump housecat, or wilder, a barely-perceptible fey predator. While transformed, they cannot wield weapons, cast spells, or use glamours or other special class abilities.
+
+- **Chester:** Assumed at will, but only unobserved. AC 8, normal movement, and a bite and two claws each round, each inflicting 1 damage.
+
+- **Wilder:** Assumed once per day, only in melee and below half hit points. Heals 2d6 hit points on transforming. AC 7, normal movement, and a bite and two claws each round, each inflicting 1 damage, with a +2 bonus to attack rolls.
+
+**Small Stature:** Grimalkins cannot wield large weapons, and their armor must be specially tailored. In melee against Large creatures, their small size improves their Armor Class by 2.
+
+**Ability Score Modifier:** +1 [<u>Dexterity</u>](#dexterity), -2 [<u>Strength</u>](#strength)
 
 # <span id=ability-scores> Ability Scores </span>
 
@@ -361,6 +395,7 @@ The effects of aging below indicate the total amount of ability score changes gi
 | Kobold    | 6 - 30          | 31 - 60    | 61 - 85         | 86 - 100  | 101 - 125     |
 | Avian     | 20 - 35         | 36 - 50    | 51 - 75         | 76 - 100  | 101 - 130     |
 | Orc       | 15 - 20         | 21 - 35    | 36 - 55         | 56 - 80   | 81 - 100      |
+| Grimalkin | 50 - 125        | 126 - 400  | 401 - 600       | 601 - 800 | 801 - 1000    |
 
 ## Starting Height & Weight
 
@@ -378,6 +413,7 @@ The effects of aging below indicate the total amount of ability score changes gi
 | Kobold    | 3' or 2'10”  | \+ 2d4”      | 50 or 45         | \+ 4d6             |
 | Avian     | 4'8” or 4'5” | \+ 2d10”     | 120 or 90        | \+ 11d6            |
 | Orc       | 4'0” or 3'7” | \+ 2d6”      | 90 or 75         | \+ 8d8             |
+| Grimalkin | 2'6”         | \+ 2d6”      | 50               | \+ 3d10            |
 
 ## <span id=backgrounds> Backgrounds </span>
 
@@ -3081,7 +3117,7 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Skald Advancement Table
 
-| **Level** | **XP Required for Level** | **Hit Dice (d6)** | **Lore** | **Oratory** | **Bonus Languages** | **Weapon Proficiencies** | **Level Title** |
+| **Level** | **XP Required for Level** | **Hit Dice (d6)** | **Ponder** | **Oratory** | **Bonus Languages** | **Weapon Proficiencies** | **Level Title** |
 |-----------|---------------------------|-------------------|----------|-------------|---------------------|--------------------------|-----------------|
 | 1         | 0                         | 1                 | 2 / 6    | +10%        | 1                   | 2                        | Rhymer          |
 | 2         | 1,500                     | 2                 | 2 / 6    | +10%        | 1                   | 2                        | Lyrist          |
@@ -3106,9 +3142,9 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ##### THAC0
 
-|**1**|**2**|**3**|**4**|**5**|**6**|**7**|**8**|**9**|**10**|**11**|**12**|**13**|**14**|**15**|**16**|**17**|**18**|**19**|**20**|
-|---|---|---|---|---|---|---|---|---|----|----|----|----|----|----|----|----|----|----|----|
-|20 |20 |19 |19 |18 |18 |17 |17 |16 |16  |15  |15  |14  |14  |13  |13  |12  |12  |11  |11  |
+|**1-4**|**5-8**|**9-12**|**13-16**|**17-20**|
+|-------|-------|--------|---------|---------|
+| 20    | 19    | 16     | 14      | 12      |
 
 #### Saving Throws
 
@@ -3138,23 +3174,23 @@ a surviving spoken tradition may only be read and written. Languages
 gained after character creation must have been encountered or studied
 during training.
 
-**Lore:** Skalds collect stories, testimony, histories, genealogies, and
-accounts of strange things. When a Skald tries to recall information
+**Ponder:** Skalds collect stories, testimony, histories, genealogies, and
+accounts of strange things. When a Skald spends 1 turn recalling information
 about a legendary person, place, object, monster, culture, custom, or
-historical event, the referee rolls the Skald's listed Lore chance.
+historical event, the referee rolls the Skald's listed Ponder chance.
 
 On a success, the referee gives the Skald at least one accurate and
-useful piece of information. A failed Lore roll may only be tried again
+useful piece of information. A failed Ponder roll may only be tried again
 after the Skald finds a new source of information.
 
-Lore is not equal to the knowledge of a sage. It can give the history,
+Pondering is not equal to the knowledge of a sage. It can give the history,
 origin or rumored purpose of a magical item, but never its exact powers,
 charges, command words or curses. Questions about game mechanics,
 monster statistics or highly specific details always fail.
 
-**Etymology:** A Skald may spend 1 turn using Lore to decipher archaic
-or dead languages, old inscriptions, runes, pictograms and similar
-forms of writing. A success gives the general meaning, not a
+**Etymology:** By spending 1 turn, a Skald may apply their Ponder chance
+to decipher archaic or dead languages, old inscriptions, runes, pictograms
+and similar forms of writing. A success gives the general meaning, not a
 word-for-word translation. Deliberate ciphers and magical writing
 cannot be read this way.
 
@@ -4502,6 +4538,10 @@ Roll four times on the table below.
 **Hooking**: Instead of dealing damage, a successful attack with this weapon may hook a shield, weapon, limb, or mounted rider. The target saves vs. paralyzation. On a failure, the attacker may pull the target 5 feet, negate a shield bonus until the target's next action, or force a held weapon or item to be dropped. Large or larger creatures are immune unless the referee rules the weapon can catch them.
 
 **Catching**: Instead of dealing damage, a successful attack with this weapon may catch a small or medium humanoid target. A caught target cannot move away from the wielder and attacks at -2 to hit. The wielder may not attack with the catching weapon while maintaining the hold. The target may spend an attack to break free by making a successful attack roll against the wielder's AC with a -2 penalty to hit.
+
+**Cold Iron**: A weapon forged of cold iron costs twice its normal price. Cold iron weapons inflict +1 damage against creatures of Fairy, such as elves and grimalkins.
+
+**Silver**: A weapon of silvered construction costs ten times its normal price. Silver weapons are needed to harm certain creatures resistant or immune to normal weapons, such as lycanthropes.
 
 ## <span id=melee-weapons> Melee Weapons </span>
 

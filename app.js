@@ -388,7 +388,23 @@ function getUpdatePosts()
 {
     return [
 
-    
+
+    {
+
+        title: 'Grimalkins, Cold Iron & Silver',
+        content: `Grimalkins have been added as a new race, and I also wrote up Cold Iron and Silver as proper weapon keywords, since any weapon can be commissioned in either material for a price.
+
+        <b> Changes: </b>
+
+        - Added Cold Iron and Silver as weapon keywords (2x cost for cold iron, 10x cost for silver).
+        - Added the Cold Iron weakness to Elves.
+        - Changed the Skald "lore" to "ponder" and made it 1 turn to use instead of 1 round.
+
+        `,
+        date: "2026-09-10 02:45 CET"
+    },
+
+
     {
 
         title: 'Class, Skald and Combat Changes',
