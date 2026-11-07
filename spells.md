@@ -119,17 +119,17 @@
 
 | **#** | **Abjuration** | **Alteration**     | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|--------------------|---------------------------|----------------|-----------------------|---------------|-----------------------|-----------------|
-| 1          |                | [Isphek's Burden](#spells#law#level2#ispheksburden)    |                           | Find Traps     | [Hold Person](#spells#law#level2#holdperson)           | [Spiritual Hammer](#spells#law#level2#spiritualhammer) |                       |                 |
-| 2          |                | Resist Fire        |                           | Know Alignment | [Messenger](#spells#law#level2#messenger)             |               |                       |                 |
+| 1          |                | [Isphek's Burden](#spells#law#level2#ispheksburden)    |                           | [Find Traps](#spells#law#level2#findtraps)     | [Hold Person](#spells#law#level2#holdperson)           | [Spiritual Hammer](#spells#law#level2#spiritualhammer) |                       | [Aid](#spells#law#level2#aid) |
+| 2          |                | [Resist Fire](#spells#law#level2#resistfire)        |                           | Know Alignment | [Messenger](#spells#law#level2#messenger)             |               |                       |                 |
 | 3          |                | [Silence 15' Radius](#spells#law#level2#silence15radius) |                           |                | [Snake Charm](#spells#law#level2#snakecharm)           |               |                       |                 |
-| 4          |                | Speak With Animals |                           |                |                       |               |                       |                 |
+| 4          |                | [Speak With Animals](#spells#law#level2#speakwithanimals) |                           |                |                       |               |                       |                 |
 
 ## <span id="spells#table-law-level-3"> 3rd Level Law Spells </span>
 
 | **#** | **Abjuration** | **Alteration**   | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 | ---------- | -------------- | ---------------- | ------------------------- | -------------- | --------------------- | ------------- | --------------------- | --------------- |
 | 1          | [Cure Blindness](#spells#law#level3#cureblindness) | Continual Light  |                           | [Locate Object](#spells#law#level3#locateobject)  |                       |               |                       | [Animate Dead](#spells#law#level3#animatedead)    |
-| 2          | Cure Disease   | Growth Of Animal |                           |                |                       |               |                       | Speak With Dead |
+| 2          | Cure Disease   | Growth Of Animal |                           | [Memory Read](#spells#law#level3#memoryread) |                       |               |                       | Speak With Dead |
 | 3          | [Remove Curse](#spells#law#level3#removecurse)   |                  |                           |                |                       |               |                       |                 |
 
 
@@ -493,6 +493,8 @@ Allows the caster to set a protective alarm, as follows:
 
 **Casting Time:** 1 round
 
+**AoE:** 1 creature
+
 Provides a protective magical armor:
 
 - **Defense**: Acts as if the recipient is wearing ring mail (AC 7).
@@ -508,6 +510,8 @@ Provides a protective magical armor:
 **Duration:** Instantaneous
 
 **Casting Time:** 1 segment
+
+**Saving Throw:** Half damage
 
 **AoE:** 5' arc
 
@@ -543,6 +547,8 @@ Grants the caster temporary appearance alteration:
 
 **Casting Time:** 1 segment
 
+**Saving Throw:** Negates
+
 Influences perceptions and actions of a humanoid:
 
 **Affected Targets:** Targets single human, demihuman, or humanoid monster. A successful save terminates the charm.
@@ -572,6 +578,8 @@ Influences perceptions and actions of a humanoid:
 **Duration:** 3 rounds + 1 round/level
 
 **Casting Time**: 1 segment
+
+**Saving Throw:** Negates
 
 Envelopes caster's hand in cold energy:
 
@@ -668,6 +676,8 @@ This spell can either enlarge or reduce a target:
 - **Damage Alteration:** Hit points, Armor Class, and attack rolls remain unchanged. However, damage rolls increase proportionally with size. For example, a 160% enlarged fighter rolling a 6 for damage adjusts the roll to 10 (6 x 1.6 = 9.6, rounded up). Strength, class, and magic bonuses remain unaltered.
 
 #### Reversed: Reduce
+
+**Saving Throw:** Negates
 
 Shrinks creature or object by 10% per caster level, to a minimum size of 10%. May damage materials attached to shrinking objects. Objects will only shrink if undamaged. Unwilling creatures get a saving throw vs. spells.
 
@@ -788,6 +798,8 @@ The caster creates a floating disc of force:
 
 **Casting Time:** 1 segment
 
+**AoE:** 20 sq. ft./level
+
 Empowers the caster to magically secure an entryway:
 
 - **Sealing:** Magically locks doors, gates, or valves regardless of
@@ -803,6 +815,8 @@ Empowers the caster to magically secure an entryway:
 **Duration:** 1 round/level
 
 **Casting Time:** Special
+
+**AoE:** 1 item
 
 Allows the caster to discern the nature of magical items:
 
@@ -824,6 +838,8 @@ Allows the caster to discern the nature of magical items:
 **Duration:** 1d4 rounds + 1 round/level
 
 **Casting Time:** 1 segment
+
+**AoE:** 1 creature
 
 Extends the duration one can hold their breath:
 
@@ -986,6 +1002,8 @@ Works similarly against good creatures.
 
 **Casting Time:** 1 segment
 
+**Saving Throw:** Negates
+
 Conjures a dark ray of exhaustion:
 
 - **Fatigue Increase:** Adds one level of fatigue or encumbrance to the
@@ -1075,6 +1093,8 @@ Induces a deep slumber upon creatures. The spell may target either:
 
 **Casting Time:** 1 segment
 
+**AoE:** 1 creature
+
 Allows the recipient to climb like a spider:
 
 - **Climbing Ability:** Recipient can climb vertical surfaces or hang
@@ -1115,6 +1135,8 @@ Summons a spectral helper:
 
 **Casting Time:** 1 segment
 
+**Saving Throw:** Special
+
 Allows the caster to project their voice or other sounds to a different
 location:
 
@@ -1136,6 +1158,8 @@ location:
 
 **Casting Time:** 1 segment
 
+**AoE:** 1 sq. ft.
+
 This spell lets the caster inscribe a personal mark:
 
 - **Inscription:** A personal rune and up to six additional smaller
@@ -1156,6 +1180,8 @@ This spell lets the caster inscribe a personal mark:
 **Duration:** 1 round/level
 
 **Casting Time:** 2 segments
+
+**Saving Throw:** Negates
 
 Summons a whirling line of crackling white flame that darts at the caster’s command.
 
@@ -1192,6 +1218,8 @@ Creates the illusion of a false trap on any small object.
 **Duration:** 1 round/level
 
 **Casting Time:** 2 segments
+
+**Saving Throw:** Special
 
 **AoE:** 20' sphere
 
@@ -1235,6 +1263,8 @@ The caster vanishes and instantaneously reappears a short distance away at a ran
 
 **Casting Time:** 3 segments
 
+**Saving Throw:** Negates
+
 **AoE:** 20' cube
 
 Holds humans, demihumans or humanoids paralysed and in place if they fail a saving throw vs spells. It may be cast in two ways:
@@ -1250,6 +1280,8 @@ Holds humans, demihumans or humanoids paralysed and in place if they fail a savi
 **Range:** Touch
 
 **Duration:** 1 day
+
+**AoE:** 1 creature
 
 Grants infravision to 60':
 
@@ -1280,6 +1312,8 @@ Confers invisibility upon all creatures within 10 feet of creature touched.
 **Duration:** Special
 
 **Casting Time:** 2 segments
+
+**Saving Throw:** Special
 
 **AoE:** 400 sq. ft. + 100 sq. ft./level
 
@@ -1507,6 +1541,8 @@ Causes corpses or skeletons to rise as undead skeletons or zombies.
 
 **Casting Time:** 1 round
 
+**Saving Throw:** Negates
+
 Attempts to send one extraplanar creature back to its home plane.
 
 - **Resistance & save:** If the target is unwilling the creature makes a save vs spell. The caster's level is compared to the creature's level or Hit Dice. If the caster's level is higher, the difference is subtracted from the creature's die roll for its saving throw vs. spell. If the creature's level or Hit Dice is higher, the difference is added to the saving throw roll. 
@@ -1529,7 +1565,7 @@ Attempts to conjure a creature from another plane. The type of creature, and the
 
 **Casting Time:** 5 segments
 
-**AoE:** 
+**AoE:** 5' wide x 8' high x 10' deep
 
 Conjures a magical passageway that the spellcaster and any other creatures may walk through. 
 
@@ -1596,6 +1632,8 @@ Wards a one-story stronghold. The following take place in the warded area upon c
 **Duration:** Instantaneous
 
 **Casting Time:** 1 round
+
+**Saving Throw:** Negates
 
 This spell lets the caster pry into the secret essence of a subject. When properly focused, it can reveal either a creature’s true name or the command word of a device.
 
@@ -1758,6 +1796,8 @@ The caster draws sorcery through an existing fire, swelling it into a black, cho
 
 **Saving Throw:** None
 
+**AoE:** 1 creature
+
 The touched creature is seized by a ridiculous and horrible dance, capering in place while battle goes on around it.
 
 - **Touch:** A resisting creature must be hit as with any other touch spell.
@@ -1899,6 +1939,10 @@ Allows the caster to set a protective alarm, as follows:
 
 **Casting Time:** 1 segment
 
+**Saving Throw:** Special
+
+**AoE:** Hearing range
+
 Creates an illusionary sound that can deceive others:
 
 - **Sound Creation:** Causes a volume of sound to arise at any desired distance within range and can make it seem to recede, approach, or remain fixed. Can create any type of sound such as talking, singing, shouting, walking, marching, or running.
@@ -1971,6 +2015,8 @@ The color of the orb determines its effects, as outlined below:
 **Duration:** Instantaneous
 
 **Casting Time**: 1 segment
+
+**Saving Throw:** Special
 
 **AoE:** 5' wide, 20' high wedge.
 
@@ -2052,6 +2098,10 @@ Creates a mirror-like shield that reflects gaze attacks:
 
 **Casting Time:** 1 segment
 
+**Saving Throw:** Negates
+
+**AoE:** 30' cube
+
 Induces a hypnotic state in one or more creatures:
 
 - **Effect:** Affects up to 2d4 hit dice of creatures.
@@ -2067,6 +2117,8 @@ Induces a hypnotic state in one or more creatures:
 **Duration:** Special
 
 **Casting Time:** 1 segment
+
+**Saving Throw:** Special
 
 **AoE:** 400 sq. ft. + 100 sq. ft./level
 
@@ -2087,6 +2139,8 @@ Creates an illusion that appears real to those who perceive it:
 **Duration:** Special
 
 **Casting Time:** 1 round
+
+**Saving Throw:** Special
 
 When cast, this spell creates a quasi-real suit of plate mail that provides the target with substantial protection. The armor appears semi-illusory, but functions as follows:
 
@@ -2134,6 +2188,8 @@ Allows the caster to decipher magical script or runes, as follows:
 
 **Casting Time:** 1 segment
 
+**Saving Throw:** Special
+
 Allows the caster to project their voice or other sounds to a different
 location:
 
@@ -2175,6 +2231,8 @@ Creates a bank of misty vapor within the area of effect:
 
 **Casting Time:** 6 turns
 
+**Saving Throw:** Negates
+
 - **Initial Reaction:** If the animal does not succeed in its saving
   throw against the spell at its onset, it remains calm while the spell
   completes. After this, the animal follows the caster willingly.
@@ -2207,6 +2265,8 @@ May be used in one of two situations:
 
 #### Reversed: Curse
 
+**Saving Throw:** Negates
+
 Incurs a -1 penalty to morale checks, attack rolls, and damage rolls of
 enemies instead. A save versus spells is allowed to resist the blight.
 
@@ -2217,6 +2277,8 @@ enemies instead. A save versus spells is allowed to resist the blight.
 **Duration:** 1 turn + 1 turn/level
 
 **Casting Time:** 4 segments
+
+**Saving Throw:** Special
 
 **AoE:** Special
 
@@ -2239,6 +2301,8 @@ detailed:
 **Duration:** 1 turn
 
 **Casting Time**: 1 segment
+
+**Saving Throw:** Special
 
 The caster issues a command of a single word to a single human,
 demihuman, or human-like monster, as follows:
@@ -2280,6 +2344,8 @@ This spell imbues the target unit with a temporary burst of courage.
 **Duration:** Instantaneous
 
 **Casting Time**: 5 segments
+
+**AoE:** 1 creature
 
 This spell has two usages:
 
@@ -2337,6 +2403,8 @@ Empowers the spellcaster to perceive magical presences, as outlined:
 
 **Casting Time:** 1 round
 
+**AoE:** 1 creature
+
 Bestows a creature with resistance to extreme temperatures, as follows:
 
 - **Thermal Protection:** The recipient is shielded from temperature
@@ -2355,6 +2423,8 @@ Bestows a creature with resistance to extreme temperatures, as follows:
 **Duration:** 12 turns
 
 **Casting Time:** 4 segments
+
+**AoE:** 15' radius
 
 This spell has three usages:
 
@@ -2427,6 +2497,8 @@ Works similarly against good creatures.
 
 **Casting Time:** 1 round
 
+**AoE:** 1 cubic foot/level within a 10' square
+
 The spell enables the caster to cleanse consumables, ensuring them
 suitable to eat:
 
@@ -2484,6 +2556,8 @@ The mage casting this spell instills courage in the spell recipient, raising the
 
 #### Reversed: Cause Fear
 
+**Saving Throw:** Negates
+
 Inflicts intense dread upon a target, as described:
 
 - **Inducing Terror:** Forces a target to run in fear for 1d4 rounds.
@@ -2492,6 +2566,24 @@ Inflicts intense dread upon a target, as described:
   succeeding on a save. Neither spell has any effect on undead of any sort. 
 
 ## <span id="spells#law-level-2"> 2nd Level Law Spells </span>
+
+### <span id="spells#law#level2#aid">Aid (Necromancy) - Law</span>
+
+**Range:** Touch
+
+**Duration:** 1 round + 1 round/level
+
+**Casting Time:** 5 segments
+
+**AoE:** 1 creature
+
+Bolsters the recipient's body and spirit in battle:
+
+- **Bonuses:** The recipient gains a +1 bonus to attack rolls, damage rolls, and morale checks.
+
+- **Bolster:** The recipient gains 1d8 temporary hit points in addition to their ordinary hit points.
+
+- **Damage:** Temporary hit points are lost first and healing cannot restore them. Any remaining temporary hit points are lost when the spell ends.
 
 ### <span id="spells#law#level2#augury">Augury (Divination) - Law</span>
 
@@ -2511,7 +2603,7 @@ Divines whether a proposed action in the next 3 turns will bring weal or woe to 
 
 - **Material Component:** Divination tokens (e.g. dragon‑bone or gold‑inlaid sticks) and a tea‑leaf infusion using a crushed 100 gp pearl, which is consumed.
 
-<!-- ### Find Traps (Divination) - Law
+### <span id="spells#law#level2#findtraps">Find Traps (Divination) - Law</span>
 
 **Range:** Caster
 
@@ -2523,9 +2615,9 @@ Divines whether a proposed action in the next 3 turns will bring weal or woe to 
 
 Reveals traps (mechanical or magical) directly ahead of the caster.
 
-**Perceive:** Presence of traps and their general nature (magical/mechanical). Close examination can reveal likely triggers.
+- **Perceive:** Presence of traps and their general nature (magical/mechanical). Close examination can reveal likely triggers.
 
-**Restrictions** Cannot distinguish exact effects or disarming method. Ambushes, creatures and natural hazards aren’t regarded as traps for this spell.  -->
+- **Restrictions:** Cannot distinguish exact effects or disarming method. Ambushes, creatures and natural hazards aren’t regarded as traps for this spell.
 
 ### <span id="spells#law#level2#holdperson">Hold Person (Enchantment/Charm) - Law</span>
 
@@ -2534,6 +2626,8 @@ Reveals traps (mechanical or magical) directly ahead of the caster.
 **Duration**: 2 rounds/level
 
 **Casting Time:** 5 segments
+
+**Saving Throw:** Negates
 
 **AoE:** 20' cube
 
@@ -2590,7 +2684,9 @@ Conceals alignment for a total of 1 turn, divisible among multiple creatures e.g
 
 **Cast time:** 1 Round
 
-**AoE:** One creature
+**Saving Throw:** Negates
+
+**AoE:** 1 creature
 
 **Targets Creature:**
 
@@ -2602,17 +2698,21 @@ advance toward the caster and await his or her bidding.
 - **Communication:** The caster can communicate with the creature in a crude fashion, telling it to go to a certain place, but directions must be simple. The spell caster can attach some small item or note to the creature. If so instructed, the creature will then wait at that location until the duration of the spell expires. (Note that unless the intended recipient of a message is expecting a messenger in the form of a creature, the carrier may be ignored.) When the spell’s duration expires, the creature will return to its normal activities. The intended receiver of a message gains
 no communication ability. 
 
-<!-- ### Resist Fire (Abjuration) - Law
+### <span id="spells#law#level2#resistfire">Resist Fire (Abjuration) - Law</span>
 
-**Range:** Touch 
-**Duration:** 1 turn/level 
+**Range:** Touch
+
+**Duration:** 1 turn/level
+
 **Casting Time:** 5 segments
+
+**AoE:** 1 creature
 
 Bestows strong protection from heat and flame upon a creature touched.
 
 - **Normal heat:** Unharmed by non‑magical heat/fire (bonfires, boiling water, etc.). 
 
-- **Intense or magical fire:** +3 on saving throws vs. fire; damage taken is halved on a failed save or ¼ on a successful save. The saving throw is permitted even against attacks that would not ordinarily allow a saving throw. -->
+- **Intense or magical fire:** +3 on saving throws vs. fire; damage taken is halved on a failed save or ¼ on a successful save. The saving throw is permitted even against attacks that would not ordinarily allow a saving throw.
 
 ### <span id="spells#law#level2#silence15radius">Silence 15' Radius (Alteration) - Law</span>
 
@@ -2670,21 +2770,23 @@ Conjures a hammer of force that strikes once per round at a target within range,
 
 - **Restrictions:** The hammer cannot be used to see or scout. The caster must be able to see the target. If the caster attacks or casts a spell, concentration ends and the hammer vanishes.
 
-<!-- ### Speak with Animals (Alteration) - Law
+### <span id="spells#law#level2#speakwithanimals">Speak with Animals (Alteration) - Law</span>
 
 **Range:** Caster
 
-**Duration:** 2 rounds/level 
+**Duration:** 2 rounds/level
 
 **Casting Time:** 5 segments
+
+**AoE:** 1 animal within 30'
 
 Allows conversation with one normal or giant, non‑fantastic animal within 30’. The animal’s replies reflect its nature and intellect.
 
 - **Targeting:** One animal within 30’ of the caster at a time. 
 
-**Behavior during parley:** While the spell lasts, friendliness and cooperation aren’t guaranteed, but creatures of similar or neutral alignment may perform a small service at the Referee’s discretion. 
+- **Behaviour during parley:** While the spell lasts, friendliness and cooperation aren’t guaranteed, but creatures of similar or neutral alignment may perform a small service at the Referee’s discretion. Animals of opposed alignment will not attack the caster while the spell lasts.
 
-**Restrictions**: Does not affect mindless/unnatural creatures; does not grant extra intelligence. -->
+- **Restrictions:** Does not affect mindless/unnatural creatures; does not grant extra intelligence.
 
 ## <span id="spells#law-level-3"> 3rd Level Law Spells </span>
 
@@ -2706,6 +2808,8 @@ See [Animate Dead (Chaos)](#spells#chaos#level5#animatedead) for the full descri
 
 **Casting Time:** 8 segments
 
+**AoE:** 1 creature
+
 Restores the sight of the creature touched. It does not heal damaged eyes or restore missing eyes.
 
 - **Physical blindness:** Restores physical blindness, not blindness imposed on the mind.
@@ -2715,6 +2819,8 @@ Restores the sight of the creature touched. It does not heal damaged eyes or res
 - **Environmental effects:** Does not remove fog, darkness, or similar conditions.
 
 #### Reversed: Cause Blindness
+
+**Saving Throw:** Negates
 
 - **Attack:** An attack roll is required.
 
@@ -2741,21 +2847,6 @@ Creates bright magical illumination, roughly as daylight, in a 60'‑radius glob
 
 #### Reverse: Continual darkness. 
 Cancels opposing light of equal or lower potency.
-
-### Cure Blindness - Law
-
-**Range:** Touch
-
-**Duration:** Permanent
-
-**Casting Time:** 1 round
-
-Removes virtually all forms of blindness from one creature. 
-
-- **Effect:** Target’s sight is restored.
-
-#### Reverse: Cause Blindness
-The reverse, cause blindness, requires a touch attack. Victim may Save vs Spells to negate. On a failed save, blindness is permanent until cured.
 
 ### Cure Disease - Law
 
@@ -2791,6 +2882,35 @@ On a failed Save vs Spells (touch attack required), symptoms begin in 1d6 turns.
 #### Reversed: Obscure Object
 By reversal (obscure object), the caster is able to hide an object from location by spell, crystal ball, or similar means. 
 
+### <span id="spells#law#level3#memoryread">Memory Read (Divination) - Law</span>
+
+**Range:** 15'
+
+**Duration:** 1 round/level
+
+**Casting Time:** 1 round
+
+**Saving Throw:** Negates
+
+**AoE:** 1 creature
+
+The caster examines the memories of a single creature, experiencing them as vividly as the subject:
+
+- **Reading speed:** Memories are viewed fifty times faster than they occurred. One hour of memories takes slightly more than one round to view. The subject relives the memories at the same time.
+
+- **Targets:** The subject must have an Intelligence of at least 5 and remain within range for the whole reading. Sleeping, unconscious, held, or paralysed creatures may be read.
+
+- **Saving throw:** The subject may save versus spells when the spell is cast, even if unaware of it. Secrets or deliberately suppressed memories grant a +5 bonus to this save.
+
+- **Old memories:** Memories older than six months grant a second save, modified by age:
+  - 6–12 months: No modifier
+  - 1–4 years: +1
+  - 5+ years: +3
+
+- **Failure:** If either save succeeds, the spell fails.
+
+- **Cost:** Casting reduces the caster's Constitution by 1d3 points, restored after eight hours of rest. The spell cannot be cast again until the lost Constitution is recovered.
+
 ### <span id="spells#law#level3#removecurse">Remove Curse (Abjuration) - Law</span>
 
 **Range:** Touch   
@@ -2808,6 +2928,8 @@ By reversal (obscure object), the caster is able to hide an object from location
 #### Reversed: Bestow Curse
 
 **Duration:** 1 turn/level
+
+**Saving Throw:** Negates
 
 On touch, the target is granted a saving throw. If the creature fails the saving throw, the following effects might occur:
 
@@ -2827,6 +2949,8 @@ It is possible for a caster to devise his or her own curse, and it should be sim
 
 **Cast Time:** 7 segments
 
+**AoE:** 1 creature
+
 - **Healing a living subject:** The caster’s touch heals 2d8+1 hit points worth of damage on a living subject.
 
 #### Reversed: Cause Serious Wounds
@@ -2841,6 +2965,8 @@ It is possible for a caster to devise his or her own curse, and it should be sim
 
 **Casting Time:** 7 segments
 
+**AoE:** 1 creature or 1' cube/2 levels
+
 Detoxifies any poison in a touched creature or substance. Also prevents a poisoned character from suffering the poison’s effects. 
 
 - **Target size:** One creature or a volume up to a 1‑ft cube per 2 caster levels.
@@ -2848,6 +2974,8 @@ Detoxifies any poison in a touched creature or substance. Also prevents a poison
 - **Touch required:** To cleanse a venomous creature/object, the cleric must successfully touch it with a successful  to-hit roll.
 
 #### Reverse: Poison 
+
+**Saving Throw:** Negates
 
 Allows the caster to deliver a lethally poisonous touch, requiring a successful roll to hit, and allowing a saving throw against the poison. 
 
@@ -2858,6 +2986,8 @@ Allows the caster to deliver a lethally poisonous touch, requiring a successful 
 **Duration:** 1 round/level 
 
 **Casting Time:** 1 turn
+
+**AoE:** 30' radius
 
 Enables conversation with living plant matter and allows limited persuasion of mobile plants. 
 
@@ -2898,6 +3028,8 @@ Cast above ground, this spell conjures a 60’ diameter swarm of flying insects 
 **Duration:** Special
 
 **Casting Time:** 8 segments
+
+**Saving Throw:** Negates
 
 Compels one creature to undertake a specific task and return with proof of completion.
 
@@ -2953,6 +3085,8 @@ This spell rouses inanimate objects, granting them mobility and .
 
 **Casting Time:** 3 rounds
 
+**AoE:** 1 creature
+
 Imbues one creature with an uncanny sense of the shortest route into or out of a chosen locale. 
 
 - **Locale:** Works only for locales (outdoors, underground, a specific place, a trap, or a maze). It does not find objects or creatures within a locale.
@@ -2962,6 +3096,8 @@ Imbues one creature with an uncanny sense of the shortest route into or out of a
 - **Restrictions:** Cannot be used to cleverly bypass dangers. It is impossible for the creature under this spell to chart maps.
 
 #### Reverse 
+
+**Saving Throw:** Negates
 
 - **Lose the Path:** On a successful touch to-hit attack, the target becomes totally lost and unable to make significant movement decisions for the duration, though it can be led by others. save vs spells negates this effect.
 
@@ -2974,6 +3110,8 @@ Imbues one creature with an uncanny sense of the shortest route into or out of a
 **Duration:** Permanent
 
 **Casting Time:** 1 hour
+
+**Saving Throw:** Negates
 
 - **Initial Reaction:** If the animal does not succeed in its saving
   throw against the spell at its onset, it remains calm while the spell
@@ -3014,6 +3152,10 @@ The caster can concentrate to detect dangers within range, such as traps, creatu
 **Duration:** 1 turn
 
 **Casting Time:** 3 segments
+
+**Saving Throw:** Special
+
+**AoE:** 20' radius
 
 All plants present in a 20' radius area within range bend and twist, entangling creatures inside the area.
 
@@ -3058,11 +3200,13 @@ Selected objects or creatures in range are outlined with a lambent, green fire.
 
 **Casting Time:** 4 segments
 
+**AoE:** 1 creature
+
 - **Detection:** Renders the subject undetectable to all senses (smell, sight, hearing) or non-magical animals and able to wander among them completely unnoticed.
 
 ### <span id="spells#druid#level1#locateplantoranimal">Locate Plant or Animal (Divination) - Druid</span>
 
-**Range:** Caster
+**Range:** 300' + 60'/level
 
 **Duration:** 6 turns
 
@@ -3076,13 +3220,15 @@ The caster can sense the direction (but not distance) of a non-magical, non-sent
 
 ### <span id="spells#druid#level1#predictweather">Predict Weather (Divination) - Druid</span>
 
-**Range:** 1 mile diameter/level
+**Range:** Caster
 
 **Duration:** 2 hours/level
 
 **Casting Time:** 1 round
 
-- **Forecast:** The caster gains accurate knowledge of the weather (sky, temperature, precipitation) in a square centering on the caster. For each level of experience of the caster, two hours advance weather can be forecast. Thus, at 1st level the caster knows what the weather will be for two hours; at second level he or she knows the weather for four hours in advance, etc.
+**AoE:** 1 mile diameter/level
+
+- **Forecast:** The caster gains accurate knowledge of the weather (sky, temperature, precipitation) in an area centred on the caster. For each level of experience of the caster, two hours advance weather can be forecast. Thus, at 1st level the caster knows what the weather will be for two hours; at second level he or she knows the weather for four hours in advance, etc.
 
 ### <span id="spells#druid#level1#speakwithanimals">Speak with Animals (Alteration) - Druid</span>
 
