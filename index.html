@@ -113,6 +113,7 @@
                                     <li><a href="#elf">Elf</a></li>
                                     <li><a href="#avian">Avian</a></li>
                                     <li><a href="#orc">Orc</a></li>
+                                    <li><a href="#grimalkin">Grimalkin</a></li>
                                 </ul>
                                 <li><a href="#ability-scores">Ability Scores</a></li>
                                 <ul>
@@ -206,41 +207,41 @@
                     <div id="toc-spells" class="toc-section" hidden>
                         <ul>
                             <div><a href="#rules">Rules</a></div>
-                            <div><a href="#spells#spell-tables">Spell Tables</a></div>
+                            <div><a href="#spells/spell-tables">Spell Tables</a></div>
                             <ul>
-                                <li><a href="#spells#table-chaos-level-1">Chaos</a></li>
+                                <li><a href="#spells/table-chaos-level-1">Chaos</a></li>
                                 <ul>
-                                    <li><a href="#spells#table-cantrips">Cantrips</a></li>
-                                    <li><a href="#spells#table-chaos-level-1">1st Level</a></li>
-                                    <li><a href="#spells#table-chaos-level-2">2nd Level</a></li>
-                                    <li><a href="#spells#table-chaos-level-3">3rd Level</a></li>
-                                    <li><a href="#spells#table-chaos-level-4">4th Level</a></li>
-                                    <li><a href="#spells#table-chaos-level-5">5th Level</a></li>
-                                    <li><a href="#spells#table-chaos-level-6">6th Level</a></li>
-                                    <li><a href="#spells#table-chaos-level-7">7th Level</a></li>
-                                    <li><a href="#spells#table-chaos-level-8">8th Level</a></li>
-                                    <li><a href="#spells#table-chaos-level-9">9th Level</a></li>
+                                    <li><a href="#spells/table-cantrips">Cantrips</a></li>
+                                    <li><a href="#spells/table-chaos-level-1">1st Level</a></li>
+                                    <li><a href="#spells/table-chaos-level-2">2nd Level</a></li>
+                                    <li><a href="#spells/table-chaos-level-3">3rd Level</a></li>
+                                    <li><a href="#spells/table-chaos-level-4">4th Level</a></li>
+                                    <li><a href="#spells/table-chaos-level-5">5th Level</a></li>
+                                    <li><a href="#spells/table-chaos-level-6">6th Level</a></li>
+                                    <li><a href="#spells/table-chaos-level-7">7th Level</a></li>
+                                    <li><a href="#spells/table-chaos-level-8">8th Level</a></li>
+                                    <li><a href="#spells/table-chaos-level-9">9th Level</a></li>
                                 </ul>
 
-                                <li><a href="#spells#table-illusion-level-1">Illusion</a></li>
+                                <li><a href="#spells/table-illusion-level-1">Illusion</a></li>
                                 <ul>
-                                    <li><a href="#spells#table-illusion-level-1">1st Level</a></li>
+                                    <li><a href="#spells/table-illusion-level-1">1st Level</a></li>
                                 </ul>
 
-                                <li><a href="#spells#table-law-level-1">Law</a></li>
+                                <li><a href="#spells/table-law-level-1">Law</a></li>
                                 <ul>
-                                    <li><a href="#spells#table-law-level-1">1st Level</a></li>
-                                    <li><a href="#spells#table-law-level-2">2nd Level</a></li>
-                                    <li><a href="#spells#table-law-level-3">3rd Level</a></li>
-                                    <li><a href="#spells#table-law-level-4">4th Level</a></li>
-                                    <li><a href="#spells#table-law-level-5">5th Level</a></li>
-                                    <li><a href="#spells#table-law-level-6">6th Level</a></li>
-                                    <li><a href="#spells#table-law-level-7">7th Level</a></li>
+                                    <li><a href="#spells/table-law-level-1">1st Level</a></li>
+                                    <li><a href="#spells/table-law-level-2">2nd Level</a></li>
+                                    <li><a href="#spells/table-law-level-3">3rd Level</a></li>
+                                    <li><a href="#spells/table-law-level-4">4th Level</a></li>
+                                    <li><a href="#spells/table-law-level-5">5th Level</a></li>
+                                    <li><a href="#spells/table-law-level-6">6th Level</a></li>
+                                    <li><a href="#spells/table-law-level-7">7th Level</a></li>
                                 </ul>
 
-                                <li><a href="#spells#table-druid-level-1">Druidic</a></li>
+                                <li><a href="#spells/table-druid-level-1">Druidic</a></li>
                                 <ul>
-                                    <li><a href="#spells#table-druid-level-1">1st Level</a></li>
+                                    <li><a href="#spells/table-druid-level-1">1st Level</a></li>
                                 </ul>
                             </ul>
                         </ul>
@@ -321,11 +322,12 @@
         const clean = (hash || '').replace(/^#/, '');
         if (!clean) return { page: 'home', anchor: '' };
 
-        const parts = clean.split('#');
-        const page = parts.shift() || 'home';
+        // Accept '/' (current) and '#' (older shared links) as the page/anchor separator
+        const separatorIndex = clean.search(/[/#]/);
+        if (separatorIndex === -1) return { page: clean, anchor: '' };
         return {
-            page,
-            anchor: parts.join('#')
+            page: clean.slice(0, separatorIndex),
+            anchor: clean.slice(separatorIndex + 1)
         };
     }
 
@@ -344,10 +346,10 @@
             const index = await getSearchIndex();
             const hrefs = new Set(index.map((entry) => entry.href));
             const candidates = [
-                `#rules#${id}`,
-                `#spells#${id}`,
-                `#unusedrules#${id}`,
-                `#hall-of-the-dead#${id}`
+                `#rules/${id}`,
+                `#spells/${id}`,
+                `#unusedrules/${id}`,
+                `#hall-of-the-dead/${id}`
             ];
 
             return candidates.find((candidate) => hrefs.has(candidate)) || '';
@@ -657,15 +659,23 @@
         }
     }
 
-    function handleTocClick(e) {
-        e.preventDefault();
-        const hash = this.getAttribute('href');
-        // If the hash is the same as the current URL, the browser won't fire hashchange
+    // Navigates without letting the browser jump straight to the raw anchor
+    // position first (which flickers under the sticky nav before our own
+    // offset-corrected scroll runs a moment later). pushState changes the
+    // URL without triggering that native scroll, so only our scroll happens.
+    function navigateInApp(hash) {
+        if (!hash) return;
         if (window.location.hash === hash) {
             loadContent(hash);
-        } else {
-            window.location.hash = hash; 
+            return;
         }
+        history.pushState(null, '', hash);
+        loadContent(hash);
+    }
+
+    function handleTocClick(e) {
+        e.preventDefault();
+        navigateInApp(this.getAttribute('href'));
     }
     
     // ========== MAIN ROUTER FUNCTION ==========
@@ -731,7 +741,7 @@
         });
         }
         else {
-        const rulesAnchor = page === 'rules' ? anchor : (anchor ? `${page}#${anchor}` : anchor);
+        const rulesAnchor = page === 'rules' ? anchor : (anchor ? `${page}/${anchor}` : anchor);
         // Default fallback => load rules.md
         await loadMarkdownPage({
             page: 'rules',
@@ -777,7 +787,7 @@
     }
 
     function scrollToSpellsAnchor(anchor) {
-        const targetId = anchor.startsWith('spells#') ? anchor : `spells#${anchor}`;
+        const targetId = anchor.startsWith('spells/') ? anchor : `spells/${anchor}`;
         const target = document.getElementById(targetId) || document.getElementById(anchor);
         if (target) {
         scrollTargetIntoView(target);
@@ -837,7 +847,7 @@
             key: 'rules',
             label: 'Rules',
             url: './rules.md',
-            href: (id) => id ? `#rules#${id}` : '#rules'
+            href: (id) => id ? `#rules/${id}` : '#rules'
         },
         {
             key: 'spells',
@@ -845,20 +855,20 @@
             url: './spells.md',
             href: (id) => {
                 if (!id) return '#spells';
-                return id.startsWith('spells#') ? `#${id}` : `#spells#${id}`;
+                return id.startsWith('spells/') ? `#${id}` : `#spells/${id}`;
             }
         },
         {
             key: 'dead',
             label: 'Hall of the Dead',
             url: './deadcharacters.md',
-            href: (id) => id ? `#hall-of-the-dead#${id}` : '#hall-of-the-dead'
+            href: (id) => id ? `#hall-of-the-dead/${id}` : '#hall-of-the-dead'
         },
         {
             key: 'unusedrules',
             label: 'Unused Rules',
             url: './unusedrules.md',
-            href: (id) => id ? `#unusedrules#${id}` : '#unusedrules'
+            href: (id) => id ? `#unusedrules/${id}` : '#unusedrules'
         }
     ];
 
@@ -1232,11 +1242,8 @@
     function followSearchResultLink(link, query, event) {
         const targetHash = link.getAttribute('href');
         prepareSearchResultNavigation(targetHash, query);
-
-        if (window.location.hash === targetHash) {
-            event.preventDefault();
-            loadContent(targetHash);
-        }
+        event.preventDefault();
+        navigateInApp(targetHash);
     }
 
     function setupGlobalSearch() {
@@ -1500,9 +1507,22 @@
         }
         });
     
-        // Listen for URL hash changes
+        // Listen for URL hash changes (browser back/forward, or any hash
+        // navigation we didn't originate ourselves via navigateInApp)
         window.addEventListener('hashchange', function() {
         loadContent(window.location.hash);
+        });
+
+        // Catch-all for any same-page link we don't already handle above
+        // (in-content cross-references, nav bar, update posts, etc.) so
+        // they route through navigateInApp instead of a raw browser jump.
+        document.addEventListener('click', function(event) {
+        if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const link = event.target.closest('a[href^="#"]');
+        if (!link || link.getAttribute('href') === '#') return;
+        if (link.target && link.target !== '_self') return;
+        event.preventDefault();
+        navigateInApp(link.getAttribute('href'));
         });
     
         // Load initial content based on the existing hash

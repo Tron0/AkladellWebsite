@@ -1,162 +1,162 @@
-# <span id="spells#spell-tables"> Spell Tables </span>
+# <span id="spells/spell-tables"> Spell Tables </span>
 
-## <span id="spells#table-cantrips"> Cantrips </span>
-
-| **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
-|------------|----------------|----------------|---------------------------|----------------|-----------------------|----------------|-----------------------|----------------|
-| 1          | [Dry](#spells#cantrips#dry) | [Change](#spells#cantrips#change) | [Bluelight](#spells#cantrips#bluelight) |                |                       | [Clean](#spells#cantrips#clean) | [Hide](#spells#cantrips#hide) |                |
-| 2          | [Exterminate](#spells#cantrips#exterminate) | [Firefinger](#spells#cantrips#firefinger) | [Spider](#spells#cantrips#spider) |                |                       | [Color](#spells#cantrips#color) |                       |                |
-| 3          |                | [Gather](#spells#cantrips#gather) | [Tweak](#spells#cantrips#tweak) |                |                       | [Warm](#spells#cantrips#warm) |                       |                |
-| 4          |                | [Open](#spells#cantrips#open) |                           |                |                       |                |                       |                |
-| 5          |                | [Sprout](#spells#cantrips#sprout) |                           |                |                       |                |                       |                |
-| 6          |                | [Stitch](#spells#cantrips#stitch) |                           |                |                       |                |                       |                |
-
-## <span id="spells#table-chaos-level-1"> 1st Level Chaos Spells </span>
+## <span id="spells/table-cantrips"> Cantrips </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|----------------|---------------------------|----------------|-----------------------|----------------|-----------------------|----------------|
-| 1          | [Alarm](#spells#chaos#level1#alarm) | [Burning Hands](#spells#chaos#level1#burninghands) | [Armor](#spells#chaos#level1#armor) | [Comprehend Languages](#spells#chaos#level1#comprehendlanguages) | [Charm Person](#spells#chaos#level1#charmperson) | [Floating Disc](#spells#chaos#level1#floatingdisc) | [Change Self](#spells#chaos#level1#changeself) | [Chill Touch](#spells#chaos#level1#chilltouch) |
-| 2          | [Protection from Evil](#spells#chaos#level1#protectionfromevil) | [Enlarge](#spells#chaos#level1#enlarge) | [Find Familiar](#spells#chaos#level1#findfamiliar) | [Detect Magic](#spells#chaos#level1#detectmagic) | [Sleep](#spells#chaos#level1#sleep) | [Magic Missile](#spells#chaos#level1#magicmissile) | [Ventriloquism](#spells#chaos#level1#ventriloquism) | [Ray of Fatigue](#spells#chaos#level1#rayoffatigue) |
-| 3          | [Shield](#spells#chaos#level1#shield) | [Erase](#spells#chaos#level1#erase) | [Mount](#spells#chaos#level1#mount) | [Detect Undead](#spells#chaos#level1#detectundead) |                       |                |                       |                |
-| 4          |                | [Feather Fall](#spells#chaos#level1#featherfall) | [Unseen Servant](#spells#chaos#level1#unseenservant) | [Identify](#spells#chaos#level1#identify) |                       |                |                       |                |
-| 5          |                | [Fist of Stone](#spells#chaos#level1#fistofstone) |                           | [Read Magic](#spells#chaos#level1#readmagic) |                       |                |                       |                |
-| 6          |                | [Hold Portal](#spells#chaos#level1#holdportal) |                           |                |                       |                |                       |                |
-| 7          |                | [Lasting Breath](#spells#chaos#level1#lastingbreath) |                           |                |                       |                |                       |                |
-| 8          |                | [Light](#spells#chaos#level1#light) |                           |                |                       |                |                       |                |
-| 9          |                | [Mending](#spells#chaos#level1#mending) |                           |                |                       |                |                       |                |
-| 10         |                | [Message](#spells#chaos#level1#message) |                           |                |                       |                |                       |                |
-| 11         |                | [Spider Climb](#spells#chaos#level1#spiderclimb) |                           |                |                       |                |                       |                |
-| 12         |                | [Wizard Mark](#spells#chaos#level1#wizardmark) |                           |                |                       |                |                       |                |
+| 1          | [Dry](#spells/cantrips/dry) | [Change](#spells/cantrips/change) | [Bluelight](#spells/cantrips/bluelight) |                |                       | [Clean](#spells/cantrips/clean) | [Hide](#spells/cantrips/hide) |                |
+| 2          | [Exterminate](#spells/cantrips/exterminate) | [Firefinger](#spells/cantrips/firefinger) | [Spider](#spells/cantrips/spider) |                |                       | [Color](#spells/cantrips/color) |                       |                |
+| 3          |                | [Gather](#spells/cantrips/gather) | [Tweak](#spells/cantrips/tweak) |                |                       | [Warm](#spells/cantrips/warm) |                       |                |
+| 4          |                | [Open](#spells/cantrips/open) |                           |                |                       |                |                       |                |
+| 5          |                | [Sprout](#spells/cantrips/sprout) |                           |                |                       |                |                       |                |
+| 6          |                | [Stitch](#spells/cantrips/stitch) |                           |                |                       |                |                       |                |
+
+## <span id="spells/table-chaos-level-1"> 1st Level Chaos Spells </span>
+
+| **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
+|------------|----------------|----------------|---------------------------|----------------|-----------------------|----------------|-----------------------|----------------|
+| 1          | [Alarm](#spells/chaos/level1/alarm) | [Burning Hands](#spells/chaos/level1/burninghands) | [Armor](#spells/chaos/level1/armor) | [Comprehend Languages](#spells/chaos/level1/comprehendlanguages) | [Charm Person](#spells/chaos/level1/charmperson) | [Floating Disc](#spells/chaos/level1/floatingdisc) | [Change Self](#spells/chaos/level1/changeself) | [Chill Touch](#spells/chaos/level1/chilltouch) |
+| 2          | [Protection from Evil](#spells/chaos/level1/protectionfromevil) | [Enlarge](#spells/chaos/level1/enlarge) | [Find Familiar](#spells/chaos/level1/findfamiliar) | [Detect Magic](#spells/chaos/level1/detectmagic) | [Sleep](#spells/chaos/level1/sleep) | [Magic Missile](#spells/chaos/level1/magicmissile) | [Ventriloquism](#spells/chaos/level1/ventriloquism) | [Ray of Fatigue](#spells/chaos/level1/rayoffatigue) |
+| 3          | [Shield](#spells/chaos/level1/shield) | [Erase](#spells/chaos/level1/erase) | [Mount](#spells/chaos/level1/mount) | [Detect Undead](#spells/chaos/level1/detectundead) |                       |                |                       |                |
+| 4          |                | [Feather Fall](#spells/chaos/level1/featherfall) | [Unseen Servant](#spells/chaos/level1/unseenservant) | [Identify](#spells/chaos/level1/identify) |                       |                |                       |                |
+| 5          |                | [Fist of Stone](#spells/chaos/level1/fistofstone) |                           | [Read Magic](#spells/chaos/level1/readmagic) |                       |                |                       |                |
+| 6          |                | [Hold Portal](#spells/chaos/level1/holdportal) |                           |                |                       |                |                       |                |
+| 7          |                | [Lasting Breath](#spells/chaos/level1/lastingbreath) |                           |                |                       |                |                       |                |
+| 8          |                | [Light](#spells/chaos/level1/light) |                           |                |                       |                |                       |                |
+| 9          |                | [Mending](#spells/chaos/level1/mending) |                           |                |                       |                |                       |                |
+| 10         |                | [Message](#spells/chaos/level1/message) |                           |                |                       |                |                       |                |
+| 11         |                | [Spider Climb](#spells/chaos/level1/spiderclimb) |                           |                |                       |                |                       |                |
+| 12         |                | [Wizard Mark](#spells/chaos/level1/wizardmark) |                           |                |                       |                |                       |                |
 
 
-## <span id="spells#table-chaos-level-2"> 2nd Level Chaos Spells </span>
+## <span id="spells/table-chaos-level-2"> 2nd Level Chaos Spells </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 | ---------- | -------------- | -------------- | ------------------------- | -------------- | --------------------- | ------------- | --------------------- | -------------- |
-| 1          |                |                |                           |                |                       | [Flaming Spirit](#spells#chaos#level2#flamingspirit) | [Leomund's Trap](#spells#chaos#level2#leomundstrap) |                |
-| 2          |                |                |                           |                |                       | [Stinking Cloud](#spells#chaos#level2#stinkingcloud) |                       |                |
+| 1          |                |                |                           |                |                       | [Flaming Spirit](#spells/chaos/level2/flamingspirit) | [Leomund's Trap](#spells/chaos/level2/leomundstrap) |                |
+| 2          |                |                |                           |                |                       | [Stinking Cloud](#spells/chaos/level2/stinkingcloud) |                       |                |
 
 
-## <span id="spells#table-chaos-level-3"> 3rd Level Chaos Spells </span>
+## <span id="spells/table-chaos-level-3"> 3rd Level Chaos Spells </span>
 
 | **#** | **Abjuration**                  | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm**    | **Necromancy** |
 | ---------- | ------------------------------- | -------------- | ------------------------- | -------------- | --------------------- | ------------- | ------------------------ | -------------- |
-| 1          | [Protection from Normal Missiles](#spells#chaos#level3#protectionfromnormalmissiles) | [Blink](#spells#chaos#level3#blink)          |                           |                | [Hold Person](#spells#chaos#level3#holdperson)           |               | [Invisibility, 10' Radius](#spells#chaos#level3#invisibility10radius) |                |
-| 2          |                                 | [Infravision](#spells#chaos#level3#infravision)    |                           |                |                       |               | [Phantasmal Force](#spells#chaos#level3#phantasmalforce)         |                |
-| 3          |                                 | [Tongues](#spells#chaos#level3#tongues)            |                           |                |                       |               |                          |                |
+| 1          | [Protection from Normal Missiles](#spells/chaos/level3/protectionfromnormalmissiles) | [Blink](#spells/chaos/level3/blink)          |                           |                | [Hold Person](#spells/chaos/level3/holdperson)           |               | [Invisibility, 10' Radius](#spells/chaos/level3/invisibility10radius) |                |
+| 2          |                                 | [Infravision](#spells/chaos/level3/infravision)    |                           |                |                       |               | [Phantasmal Force](#spells/chaos/level3/phantasmalforce)         |                |
+| 3          |                                 | [Tongues](#spells/chaos/level3/tongues)            |                           |                |                       |               |                          |                |
 | 4          |                                 |                |                           |                |                       |               |                          |                |
 | 5          |                                 |                |                           |                |                       |               |                          |                |
 | 6          |                                 |                |                           |                |                       |               |                          |                |
 
-## <span id="spells#table-chaos-level-4"> 4th Level Chaos Spells </span>
+## <span id="spells/table-chaos-level-4"> 4th Level Chaos Spells </span>
 
 | **#** | **Abjuration** | **Alteration**   | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm**  | **Necromancy**  |
 | ---------- | -------------- | ---------------- | ------------------------- | -------------- | --------------------- | ------------- | ---------------------  | --------------- |
-| 1          |                | [Enchanted Weapon](#spells#chaos#level4#enchantedweapon) |                           |                |                       | [Dig](#spells#chaos#level4#dig)           | [Hallucinatory Terrain](#spells#chaos#level4#hallucinatoryterrain) |                 |
-| 2          |                | [Wizard Eye](#spells#chaos#level4#wizardeye)       |                           |                |                       | [Fire Shield](#spells#chaos#level4#fireshield)   |                        |                 |
-| 3          |                |                  |                           |                |                       | [Wall of Ice](#spells#chaos#level4#wallofice)   |                        |                 |
+| 1          |                | [Enchanted Weapon](#spells/chaos/level4/enchantedweapon) |                           |                |                       | [Dig](#spells/chaos/level4/dig)           | [Hallucinatory Terrain](#spells/chaos/level4/hallucinatoryterrain) |                 |
+| 2          |                | [Wizard Eye](#spells/chaos/level4/wizardeye)       |                           |                |                       | [Fire Shield](#spells/chaos/level4/fireshield)   |                        |                 |
+| 3          |                |                  |                           |                |                       | [Wall of Ice](#spells/chaos/level4/wallofice)   |                        |                 |
 | 4          |                |                  |                           |                |                       |               |                        |                 |
 | 5          |                |                  |                           |                |                       |               |                        |                 |
 | 6          |                |                  |                           |                |                       |               |                        |                 |
 
-## <span id="spells#table-chaos-level-5"> 5th Level Chaos Spells </span>
+## <span id="spells/table-chaos-level-5"> 5th Level Chaos Spells </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 | ---------- | -------------- | -------------- | ------------------------- | -------------- | --------------------- | ------------- | --------------------- | -------------- |
-| 1          | [Dismissal](#spells#chaos#level5#dismissal)      | [Passwall](#spells#chaos#level5#passwall)       |                           |                |                       |               |                       | [Animate Dead](#spells#chaos#level5#animatedead)   |
+| 1          | [Dismissal](#spells/chaos/level5/dismissal)      | [Passwall](#spells/chaos/level5/passwall)       |                           |                |                       |               |                       | [Animate Dead](#spells/chaos/level5/animatedead)   |
 
-## <span id="spells#table-chaos-level-6"> 6th Level Chaos Spells </span>
+## <span id="spells/table-chaos-level-6"> 6th Level Chaos Spells </span>
 
 | **#** | **Abjuration**   | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation**         | **Illusion/Phantasm** | **Necromancy** |
 | ---------- | ---------------- | -------------- | ------------------------- | -------------- | --------------------- | --------------------- | --------------------- | -------------- |
-| 1          | [Guards and Wards](#spells#chaos#level6#guardsandwards) |                |                           | [True Name](#spells#chaos#level6#truename)      |                       | [Bigby's Forceful Hand](#spells#chaos#level6#bigbysforcefulhand) |                       |                |
+| 1          | [Guards and Wards](#spells/chaos/level6/guardsandwards) |                |                           | [True Name](#spells/chaos/level6/truename)      |                       | [Bigby's Forceful Hand](#spells/chaos/level6/bigbysforcefulhand) |                       |                |
 
-## <span id="spells#table-chaos-level-7"> 7th Level Chaos Spells </span>
+## <span id="spells/table-chaos-level-7"> 7th Level Chaos Spells </span>
 
 | **#** | **Abjuration** | **Alteration**         | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation**        | **Illusion/Phantasm** | **Necromancy** |
 | ---------- | -------------- | ---------------------- | ------------------------- | -------------- | --------------------- | -------------------- | --------------------- | -------------- |
-| 1          |                | [Duo-Dimension](#spells#chaos#level7#duodimension)          |                           |                |                       | [Mordenkainen's Sword](#spells#chaos#level7#mordenkainenssword) | [Mass Invisibility](#spells#chaos#level7#massinvisibility) |                |
-| 2          |                | [Teleport Without Error](#spells#chaos#level7#teleportwithouterror) |                           |                |                       |                      |                       |                |
+| 1          |                | [Duo-Dimension](#spells/chaos/level7/duodimension)          |                           |                |                       | [Mordenkainen's Sword](#spells/chaos/level7/mordenkainenssword) | [Mass Invisibility](#spells/chaos/level7/massinvisibility) |                |
+| 2          |                | [Teleport Without Error](#spells/chaos/level7/teleportwithouterror) |                           |                |                       |                      |                       |                |
 
-## <span id="spells#table-chaos-level-8"> 8th Level Chaos Spells </span>
+## <span id="spells/table-chaos-level-8"> 8th Level Chaos Spells </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm**         | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|----------------|---------------------------|----------------|-------------------------------|---------------|-----------------------|----------------|
-| 1          |                |                | [Power Word, Blind](#spells#chaos#level8#powerwordblind) |                | [Otto's Irresistible Dance](#spells#chaos#level8#ottosirresistibledance)     | [Bigby's Clenched Fist](#spells#chaos#level8#bigbysclenchedfist) |                       |                |
-| 2          |                |                |                           |                |                               | [Incendiary Cloud](#spells#chaos#level8#incendiarycloud) |                       |                |
+| 1          |                |                | [Power Word, Blind](#spells/chaos/level8/powerwordblind) |                | [Otto's Irresistible Dance](#spells/chaos/level8/ottosirresistibledance)     | [Bigby's Clenched Fist](#spells/chaos/level8/bigbysclenchedfist) |                       |                |
+| 2          |                |                |                           |                |                               | [Incendiary Cloud](#spells/chaos/level8/incendiarycloud) |                       |                |
 
-## <span id="spells#table-chaos-level-9"> 9th Level Chaos Spells </span>
+## <span id="spells/table-chaos-level-9"> 9th Level Chaos Spells </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|----------------|---------------------------|----------------|-----------------------|---------------|-----------------------|----------------|
-| 1          |                |                | [Gate](#spells#chaos#level9#gate) |                |                       | [Contingency](#spells#chaos#level9#contingency)   |                       |                |
-| 2          |                |                | [Prismatic Sphere](#spells#chaos#level9#prismaticsphere) |                |                       |               |                       |                |
+| 1          |                |                | [Gate](#spells/chaos/level9/gate) |                |                       | [Contingency](#spells/chaos/level9/contingency)   |                       |                |
+| 2          |                |                | [Prismatic Sphere](#spells/chaos/level9/prismaticsphere) |                |                       |               |                       |                |
 
 
-## <span id="spells#table-illusion-level-1"> 1st Level Illusion Spells </span>
+## <span id="spells/table-illusion-level-1"> 1st Level Illusion Spells </span>
 
 | **#** | **Abjuration** | **Alteration**  | **Conjuration/Summoning** | **Divination**      | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 | ---------- | -------------- | --------------- | ------------------------- | ------------------- | --------------------- | ------------- | --------------------- | --------------- |
-| 1          | [Alarm](#spells#illusion#level1#alarm)          | [Color Spray](#spells#illusion#level1#colorspray)     |                           | [Detect Illusion](#spells#illusion#level1#detectillusion)     | [Hypnotism](#spells#illusion#level1#hypnotism)             | [Chromatic Orb](#spells#illusion#level1#chromaticorb) | [Audible Glamer](#spells#illusion#level1#audibleglamer)        |                 |
-| 2          |                | [Dancing Lights](#spells#illusion#level1#dancinglights)  |                           | [Detect Invisibility](#spells#illusion#level1#detectinvisibility) |                       |               | [Change Self](#spells#illusion#level1#changeself)           |                 |
-| 3          |                | [Gaze Reflection](#spells#illusion#level1#gazereflection) |                           | [Read Magic](#spells#illusion#level1#readmagic)          |                       |               | [Phantasmal Force](#spells#illusion#level1#phantasmalforce)      |                 |
-| 4          |                | [Light](#spells#chaos#level1#light) |                           |                     |                       |               | [Phantom Armor](#spells#illusion#level1#phantomarmor)         |                 |
-| 5          |                | [Wall of Fog](#spells#illusion#level1#walloffog)     |                           |                     |                       |               | [Ventriloquism](#spells#illusion#level1#ventriloquism)         |                 |
+| 1          | [Alarm](#spells/illusion/level1/alarm)          | [Color Spray](#spells/illusion/level1/colorspray)     |                           | [Detect Illusion](#spells/illusion/level1/detectillusion)     | [Hypnotism](#spells/illusion/level1/hypnotism)             | [Chromatic Orb](#spells/illusion/level1/chromaticorb) | [Audible Glamer](#spells/illusion/level1/audibleglamer)        |                 |
+| 2          |                | [Dancing Lights](#spells/illusion/level1/dancinglights)  |                           | [Detect Invisibility](#spells/illusion/level1/detectinvisibility) |                       |               | [Change Self](#spells/illusion/level1/changeself)           |                 |
+| 3          |                | [Gaze Reflection](#spells/illusion/level1/gazereflection) |                           | [Read Magic](#spells/illusion/level1/readmagic)          |                       |               | [Phantasmal Force](#spells/illusion/level1/phantasmalforce)      |                 |
+| 4          |                | [Light](#spells/chaos/level1/light) |                           |                     |                       |               | [Phantom Armor](#spells/illusion/level1/phantomarmor)         |                 |
+| 5          |                | [Wall of Fog](#spells/illusion/level1/walloffog)     |                           |                     |                       |               | [Ventriloquism](#spells/illusion/level1/ventriloquism)         |                 |
 
 
-## <span id="spells#table-law-level-1"> 1st Level Law Spells </span>
+## <span id="spells/table-law-level-1"> 1st Level Law Spells </span>
 
 | **#** | **Abjuration**       | **Alteration**      | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy**   |
 | ---------- | -------------------- | ------------------- | ------------------------- | -------------- | --------------------- | ------------- | --------------------- | ----------------- |
-| 1          | [Protection from Evil](#spells#law#level1#protectionfromevil) | [Endure Cold & Heat](#spells#law#level1#endurecoldheat)         | [Bless](#spells#law#level1#bless)                     | [Detect Evil](#spells#law#level1#detectevil)    | [Animal Friendship](#spells#law#level1#animalfriendship)     |               |                       | [Cure Light Wounds](#spells#law#level1#curelightwounds) |
-| 2          | [Remove Fear](#spells#law#level1#removefear)          | [Light](#spells#law#level1#light)               |                           | [Detect Magic](#spells#law#level1#detectmagic)   | [Calm Animals](#spells#law#level1#calmanimals)          |               |                       |                   |
-| 3          |                      | [Purify Food & Drink](#spells#law#level1#purifyfooddrink) |                           | [Read Magic](#spells#law#level1#readmagic)     | [Command](#spells#law#level1#command)               |               |                       |                   |
-| 4          |                      |  |                           |                | [Courage](#spells#law#level1#courage)               |               |                       |                   |
-| 5          |                      |                     |                           |                | [Pass Without Trace](#spells#law#level1#passwithouttrace)    |               |                       |                   |
+| 1          | [Protection from Evil](#spells/law/level1/protectionfromevil) | [Endure Cold & Heat](#spells/law/level1/endurecoldheat)         | [Bless](#spells/law/level1/bless)                     | [Detect Evil](#spells/law/level1/detectevil)    | [Animal Friendship](#spells/law/level1/animalfriendship)     |               |                       | [Cure Light Wounds](#spells/law/level1/curelightwounds) |
+| 2          | [Remove Fear](#spells/law/level1/removefear)          | [Light](#spells/law/level1/light)               |                           | [Detect Magic](#spells/law/level1/detectmagic)   | [Calm Animals](#spells/law/level1/calmanimals)          |               |                       |                   |
+| 3          |                      | [Purify Food & Drink](#spells/law/level1/purifyfooddrink) |                           | [Read Magic](#spells/law/level1/readmagic)     | [Command](#spells/law/level1/command)               |               |                       |                   |
+| 4          |                      |  |                           |                | [Courage](#spells/law/level1/courage)               |               |                       |                   |
+| 5          |                      |                     |                           |                | [Pass Without Trace](#spells/law/level1/passwithouttrace)    |               |                       |                   |
 
 
-## <span id="spells#table-law-level-2"> 2nd Level Law Spells </span>
+## <span id="spells/table-law-level-2"> 2nd Level Law Spells </span>
 
 | **#** | **Abjuration** | **Alteration**     | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|--------------------|---------------------------|----------------|-----------------------|---------------|-----------------------|-----------------|
-| 1          |                | [Isphek's Burden](#spells#law#level2#ispheksburden)    |                           | [Find Traps](#spells#law#level2#findtraps)     | [Hold Person](#spells#law#level2#holdperson)           | [Spiritual Hammer](#spells#law#level2#spiritualhammer) |                       | [Aid](#spells#law#level2#aid) |
-| 2          |                | [Resist Fire](#spells#law#level2#resistfire)        |                           | Know Alignment | [Messenger](#spells#law#level2#messenger)             |               |                       |                 |
-| 3          |                | [Silence 15' Radius](#spells#law#level2#silence15radius) |                           |                | [Snake Charm](#spells#law#level2#snakecharm)           |               |                       |                 |
-| 4          |                | [Speak With Animals](#spells#law#level2#speakwithanimals) |                           |                |                       |               |                       |                 |
+| 1          |                | [Isphek's Burden](#spells/law/level2/ispheksburden)    |                           | [Find Traps](#spells/law/level2/findtraps)     | [Hold Person](#spells/law/level2/holdperson)           | [Spiritual Hammer](#spells/law/level2/spiritualhammer) |                       | [Aid](#spells/law/level2/aid) |
+| 2          |                | [Resist Fire](#spells/law/level2/resistfire)        |                           | Know Alignment | [Messenger](#spells/law/level2/messenger)             |               |                       |                 |
+| 3          |                | [Silence 15' Radius](#spells/law/level2/silence15radius) |                           |                | [Snake Charm](#spells/law/level2/snakecharm)           |               |                       |                 |
+| 4          |                | [Speak With Animals](#spells/law/level2/speakwithanimals) |                           |                |                       |               |                       |                 |
 
-## <span id="spells#table-law-level-3"> 3rd Level Law Spells </span>
+## <span id="spells/table-law-level-3"> 3rd Level Law Spells </span>
 
 | **#** | **Abjuration** | **Alteration**   | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 | ---------- | -------------- | ---------------- | ------------------------- | -------------- | --------------------- | ------------- | --------------------- | --------------- |
-| 1          | [Cure Blindness](#spells#law#level3#cureblindness) | Continual Light  |                           | [Locate Object](#spells#law#level3#locateobject)  |                       |               |                       | [Animate Dead](#spells#law#level3#animatedead)    |
-| 2          | Cure Disease   | Growth Of Animal |                           | [Memory Read](#spells#law#level3#memoryread) |                       |               |                       | Speak With Dead |
-| 3          | [Remove Curse](#spells#law#level3#removecurse)   |                  |                           |                |                       |               |                       |                 |
+| 1          | [Cure Blindness](#spells/law/level3/cureblindness) | Continual Light  |                           | [Locate Object](#spells/law/level3/locateobject)  |                       |               |                       | [Animate Dead](#spells/law/level3/animatedead)    |
+| 2          | Cure Disease   | Growth Of Animal |                           | [Memory Read](#spells/law/level3/memoryread) |                       |               |                       | Speak With Dead |
+| 3          | [Remove Curse](#spells/law/level3/removecurse)   |                  |                           |                |                       |               |                       |                 |
 
 
-## <span id="spells#table-law-level-4"> 4th Level Law Spells </span>
+## <span id="spells/table-law-level-4"> 4th Level Law Spells </span>
 
 | **#** | **Abjuration**                   | **Alteration**      | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy**     |
 |------------|----------------------------------|---------------------|---------------------------|----------------|-----------------------|---------------|-----------------------|---------------------|
-| 1          | Dispel Magic                     | Create Food & Water |                           |                |                       |               |                       | [Cure Serious Wounds](#spells#law#level4#cureseriouswounds) |
-| 2          | [Neutralise Poison](#spells#law#level4#neutralisepoison)                | [Speak with Plants](#spells#law#level4#speakwithplants)   |                           |                |                       |               |                       |                     |
+| 1          | Dispel Magic                     | Create Food & Water |                           |                |                       |               |                       | [Cure Serious Wounds](#spells/law/level4/cureseriouswounds) |
+| 2          | [Neutralise Poison](#spells/law/level4/neutralisepoison)                | [Speak with Plants](#spells/law/level4/speakwithplants)   |                           |                |                       |               |                       |                     |
 | 3          | Protection from Evil, 10' Radius | Sticks to Snakes    |                           |                |                       |               |                       |                     |
 
 
-## <span id="spells#table-law-level-5"> 5th Level Law Spells </span>
+## <span id="spells/table-law-level-5"> 5th Level Law Spells </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy**      |
 |------------|----------------|----------------|---------------------------|----------------|-----------------------|---------------|-----------------------|----------------------|
-| 1          | Dispel Evil    |                | [Insect Plague](#spells#law#level5#insectplague)             | True Sight     | [Quest](#spells#law#level5#quest)                 |               |                       | Cure Critical Wounds |
+| 1          | Dispel Evil    |                | [Insect Plague](#spells/law/level5/insectplague)             | True Sight     | [Quest](#spells/law/level5/quest)                 |               |                       | Cure Critical Wounds |
 
 
-## <span id="spells#table-law-level-6"> 6th Level Law Spells </span>
+## <span id="spells/table-law-level-6"> 6th Level Law Spells </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|----------------|---------------------------|----------------|-----------------------|---------------|-----------------------|-----------------|
-| 1          |                | [Animate Object](#spells#law#level6#animateobject) | [Aerial Servant](#spells#law#level6#aerialservant)            | [Find the Path](#spells#law#level6#findthepath)  |                       | Blade Barrier |                       |                 |
+| 1          |                | [Animate Object](#spells/law/level6/animateobject) | [Aerial Servant](#spells/law/level6/aerialservant)            | [Find the Path](#spells/law/level6/findthepath)  |                       | Blade Barrier |                       |                 |
 | 2          |                | Word of Recall |                           |                |                       |               |                       |                 |
 
-## <span id="spells#table-law-level-7"> 7th Level Law Spells </span>
+## <span id="spells/table-law-level-7"> 7th Level Law Spells </span>
 
 | **#** | **Abjuration** | **Alteration** | **Conjuration/Summoning** | **Divination** | **Enchantment/Charm** | **Evocation**       | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|----------------|---------------------------|----------------|-----------------------|---------------------|-----------------------|-----------------|
@@ -165,21 +165,21 @@
 
 
 
-## <span id="spells#table-druid-level-1"> 1st Level Druidic Spells </span>
+## <span id="spells/table-druid-level-1"> 1st Level Druidic Spells </span>
 
 | **#** | **Abjuration** | **Alteration**          | **Conjuration/Summoning** | **Divination**         | **Enchantment/Charm** | **Evocation** | **Illusion/Phantasm** | **Necromancy** |
 |------------|----------------|-------------------------|---------------------------|------------------------|-----------------------|---------------|-----------------------|-----------------|
-| 1          |                | [Entangle](#spells#druid#level1#entangle)                |                           | [Detect Danger](#spells#druid#level1#detectdanger)          | [Animal Friendship](#spells#druid#level1#animalfriendship)     |               |                       |                 |
-| 2          |                | [Faerie Fire](#spells#druid#level1#faeriefire)             |                           | [Locate Plant or Animal](#spells#druid#level1#locateplantoranimal) |                       |               |                       |                 |
-| 3          |                | [Invisibility to Animals](#spells#druid#level1#invisibilitytoanimals) |                           | [Predict Weather](#spells#druid#level1#predictweather)        |                       |               |                       |                 |
-| 4          |                | [Speak with Animals](#spells#druid#level1#speakwithanimals)      |                           |                        |                       |               |                       |                 |
+| 1          |                | [Entangle](#spells/druid/level1/entangle)                |                           | [Detect Danger](#spells/druid/level1/detectdanger)          | [Animal Friendship](#spells/druid/level1/animalfriendship)     |               |                       |                 |
+| 2          |                | [Faerie Fire](#spells/druid/level1/faeriefire)             |                           | [Locate Plant or Animal](#spells/druid/level1/locateplantoranimal) |                       |               |                       |                 |
+| 3          |                | [Invisibility to Animals](#spells/druid/level1/invisibilitytoanimals) |                           | [Predict Weather](#spells/druid/level1/predictweather)        |                       |               |                       |                 |
+| 4          |                | [Speak with Animals](#spells/druid/level1/speakwithanimals)      |                           |                        |                       |               |                       |                 |
 
 
-# <span id="spells#descriptions"> Spell Descriptions </span> 
+# <span id="spells/descriptions"> Spell Descriptions </span> 
 
-## <span id="spells#cantrips">Cantrips</span>
+## <span id="spells/cantrips">Cantrips</span>
 
-### <span id="spells#cantrips#bluelight">Bluelight (Conjuration/Summoning)</span>
+### <span id="spells/cantrips/bluelight">Bluelight (Conjuration/Summoning)</span>
 
 **Range:** 30'
 
@@ -200,7 +200,7 @@ depending on the prevailing conditions:
 - **Color:** The caster can create light that is white, gray, black,
   brown, yellow, or green.
 
-### <span id="spells#cantrips#change">Change (Alteration)</span>
+### <span id="spells/cantrips/change">Change (Alteration)</span>
 
 **Range:** 30'
 
@@ -219,7 +219,7 @@ the caster's hand:
   into a bat, the bat to a flying squirrel by another use of the same
   type of cantrip, and so forth.
 
-### <span id="spells#cantrips#clean">Clean (Evocation)</span>
+### <span id="spells/cantrips/clean">Clean (Evocation)</span>
 
 **Range:** 30'
 
@@ -241,7 +241,7 @@ foreign objects:
 Dirt, stains or other types of filth can magically be applied. This form
 is not recognized as illusion magic as it is a real form conjured.
 
-### <span id="spells#cantrips#color">Color (Evocation)</span>
+### <span id="spells/cantrips/color">Color (Evocation)</span>
 
 **Range:** 30'
 
@@ -258,7 +258,7 @@ Covers an area with a new or faded color:
 
 - **People:** Can change the color of skin and hair as well.
 
-### <span id="spells#cantrips#dry">Dry (Abjuration)</span>
+### <span id="spells/cantrips/dry">Dry (Abjuration)</span>
 
 **Range:** 30'
 
@@ -279,7 +279,7 @@ Dries an object:
 The area of effect is permeated by a fog-like dampness that leaves all
 material within damp to the touch.
 
-### <span id="spells#cantrips#exterminate">Exterminate (Abjuration)</span>
+### <span id="spells/cantrips/exterminate">Exterminate (Abjuration)</span>
 
 **Range:** 30'
 
@@ -299,7 +299,7 @@ fly, mouse, rat, beetle, or the like:
 - **Area:** If the subject is very small, an area of up to one-half
   cubic foot can be rid of pests
 
-### <span id="spells#cantrips#firefinger">Firefinger (Alteration)</span>
+### <span id="spells/cantrips/firefinger">Firefinger (Alteration)</span>
 
 **Range:** Caster
 
@@ -316,7 +316,7 @@ shoot forth from their finger:
   as parchment, twigs, kindling, and the like without difficulty,
   providing the materials are relatively dry.
 
-### <span id="spells#cantrips#gather">Gather (Alteration)</span>
+### <span id="spells/cantrips/gather">Gather (Alteration)</span>
 
 **Range:** 30'
 
@@ -337,7 +337,7 @@ into a stack or pile:
   type of material from another, but only the selected type is gathered
   neatly.
 
-### <span id="spells#cantrips#hide">Hide (Illusion/Phantasm)</span>
+### <span id="spells/cantrips/hide">Hide (Illusion/Phantasm)</span>
 
 **Range:** 30'
 
@@ -355,7 +355,7 @@ Magically hides one object for an amount of time depending on its size.
 
 - **More than 10 feet across:** Disappears only momentarily before reappearing.
 
-### <span id="spells#cantrips#open">Open (Alteration)</span>
+### <span id="spells/cantrips/open">Open (Alteration)</span>
 
 **Range:** 30'
 
@@ -374,7 +374,7 @@ Opens any unlocked door or portal from a distance:
 
 Closes any object in a reverse fashion.
 
-### <span id="spells#cantrips#spider">Spider (Conjuration/Summoning)</span>
+### <span id="spells/cantrips/spider">Spider (Conjuration/Summoning)</span>
 
 **Range:** 10'
 
@@ -390,7 +390,7 @@ Summons a small garden spider. No larger than an inch or two in diameter, and ba
 
 - **Venom:** There is a 5% chance that the spider is of a very venomous sort. If bitten, the victim must also make a saving throw vs. poison at +4. Success means 1 point of damage is inflicted. Failure means 2 points of damage are inflicted, and the victim feels sick and is unable to act normally for 1d4 days unless a neutralize poison spell is cast to remove the toxin.
 
-### <span id="spells#cantrips#sprout">Sprout (Alteration)</span>
+### <span id="spells/cantrips/sprout">Sprout (Alteration)</span>
 
 **Range:** Caster
 
@@ -408,7 +408,7 @@ of plants:
   on. Fruits and vegetables can be ripened (even to spoilage) by this
   cantrip.
 
-### <span id="spells#cantrips#stitch">Stitch (Alteration)</span>
+### <span id="spells/cantrips/stitch">Stitch (Alteration)</span>
 
 **Range:** 30'
 
@@ -429,7 +429,7 @@ This cantrip magically sews seams in cloth or leather:
 Tears the same amount of yards in cloth instead of stitching. Can be
 concentrated on to make a neat tear or simply ripped quickly.
 
-### <span id="spells#cantrips#tweak">Tweak (Conjuration/Summoning)</span>
+### <span id="spells/cantrips/tweak">Tweak (Conjuration/Summoning)</span>
 
 **Range:** 30'
 
@@ -446,7 +446,7 @@ annoyingly, tweak some portion of a chosen sub­ject:
   although the tweaking might distract any creature by causing it to
   turn to dis­cover the source of the annoyance.
 
-### <span id="spells#cantrips#warm">Warm (Evocation)</span>
+### <span id="spells/cantrips/warm">Warm (Evocation)</span>
 
 **Range:** 30'
 
@@ -465,9 +465,9 @@ The caster warms a liquid, solid object or creature by 10 °C:
 Cools an object or creature by 10 °C instead. Subject to a minimum
 tempera­ture of freezing, (0 °C)
 
-## <span id="spells#chaos-level-1"> 1st Level Chaos Spells </span>
+## <span id="spells/chaos-level-1"> 1st Level Chaos Spells </span>
 
-### <span id="spells#chaos#level1#alarm">Alarm (Abjuration)</span>
+### <span id="spells/chaos/level1/alarm">Alarm (Abjuration)</span>
 
 **Range:** 30'
 
@@ -485,7 +485,7 @@ Allows the caster to set a protective alarm, as follows:
 
 - **Dismissal:** The caster can silence the alarm at any moment.
 
-### <span id="spells#chaos#level1#armor">Armor (Conjuration/Summoning)</span>
+### <span id="spells/chaos/level1/armor">Armor (Conjuration/Summoning)</span>
 
 **Range:** Touch
 
@@ -503,7 +503,7 @@ Provides a protective magical armor:
 
 - **Durability:** Lasts until the wearer accumulates damage beyond 8 points + 1 per caster level.
 
-### <span id="spells#chaos#level1#burninghands">Burning Hands (Alteration)</span>
+### <span id="spells/chaos/level1/burninghands">Burning Hands (Alteration)</span>
 
 **Range:** Caster 
 
@@ -526,7 +526,7 @@ Produces a fan of flames that sear everything in its arc:
 - **Flammable Materials:** Materials like cloth, paper, and thin wood ignite on contact. They can be extinguished in the subsequent round if no other actions are taken.
 
 
-### <span id="spells#chaos#level1#changeself">Change Self (Illusion/Phantasm)</span>
+### <span id="spells/chaos/level1/changeself">Change Self (Illusion/Phantasm)</span>
 
 **Range:** Caster
 
@@ -540,7 +540,7 @@ Grants the caster temporary appearance alteration:
 
 - **Limitations:** Only modifies visual appearance without granting abilities or behaviors of the new form. Touch will reveal the illusion.
 
-### <span id="spells#chaos#level1#charmperson">Charm Person (Enchantment/Charm)</span>
+### <span id="spells/chaos/level1/charmperson">Charm Person (Enchantment/Charm)</span>
 **Range:** 120'
 
 **Duration:** Special
@@ -571,7 +571,7 @@ Influences perceptions and actions of a humanoid:
 
 - **INT 13–18:** Save once every day.
 
-### <span id="spells#chaos#level1#chilltouch">Chill Touch (Necromancy)</span>
+### <span id="spells/chaos/level1/chilltouch">Chill Touch (Necromancy)</span>
 
 **Range:** Touch
 
@@ -591,7 +591,7 @@ Envelopes caster's hand in cold energy:
 
 - **Healing:** Damage to strength can be magically cured or naturally healed.
 
-### <span id="spells#chaos#level1#comprehendlanguages">Comprehend Languages (Divination)</span>
+### <span id="spells/chaos/level1/comprehendlanguages">Comprehend Languages (Divination)</span>
 
 **Range:** Caster
 
@@ -625,7 +625,7 @@ This spell makes a particular piece of writing indecipherable, makes one creatur
 
 - **Spellcasting:** An affected creature cannot cast spells for the duration.
 
-### <span id="spells#chaos#level1#detectmagic">Detect Magic (Divination)</span>
+### <span id="spells/chaos/level1/detectmagic">Detect Magic (Divination)</span>
 
 **Range:** Caster
 
@@ -641,7 +641,7 @@ Empowers the spellcaster to perceive magical presences, as outlined:
 
 - **Comprehensive Detection:** The distinct type of magic is revealed to the spellcaster when investigated.
 
-### <span id="spells#chaos#level1#detectundead">Detect Undead (Divination)</span>
+### <span id="spells/chaos/level1/detectundead">Detect Undead (Divination)</span>
 
 **Range:** Caster
 
@@ -659,7 +659,7 @@ Enables the caster to sense undead presence:
 
 - **Obstruction:** The detection can pass through walls and other barriers but is stopped by 1 foot of solid stone, 1 yard of wood or loose earth, or a thin layer of metal.
 
-### <span id="spells#chaos#level1#enlarge">Enlarge (Alteration)</span>
+### <span id="spells/chaos/level1/enlarge">Enlarge (Alteration)</span>
 
 **Range:** 15'/level
 
@@ -681,7 +681,7 @@ This spell can either enlarge or reduce a target:
 
 Shrinks creature or object by 10% per caster level, to a minimum size of 10%. May damage materials attached to shrinking objects. Objects will only shrink if undamaged. Unwilling creatures get a saving throw vs. spells.
 
-### <span id="spells#chaos#level1#erase">Erase (Alteration)</span>
+### <span id="spells/chaos/level1/erase">Erase (Alteration)</span>
 
 **Range:** 90'
 
@@ -702,7 +702,7 @@ Allows the spellcaster to erase writings, either magical or mundane:
 
 - **Limitations:** Removes certain magical inscriptions, but not all.
 
-### <span id="spells#chaos#level1#featherfall">Feather Fall (Alteration)</span>
+### <span id="spells/chaos/level1/featherfall">Feather Fall (Alteration)</span>
 
 **Range:** 30'/level
 
@@ -722,7 +722,7 @@ Slows the fall of objecst and creatures:
 
 - **Missiles:** Works upon free-falling, flying, or proppelled objects.
 
-### <span id="spells#chaos#level1#findfamiliar">Find Familiar (Conjuration/Summoning)</span>
+### <span id="spells/chaos/level1/findfamiliar">Find Familiar (Conjuration/Summoning)</span>
 
 **Range:** 1 mile/level
 
@@ -758,7 +758,7 @@ Summons a familiar to aid the caster:
 - **Restrictions:** Only one familiar at a time. Mistreatment or killing
   one's familiar can have serious repercussions.
 
-### <span id="spells#chaos#level1#fistofstone">Fist of Stone (Alteration)</span>
+### <span id="spells/chaos/level1/fistofstone">Fist of Stone (Alteration)</span>
 
 **Range:** Caster
 
@@ -772,7 +772,7 @@ Summons a familiar to aid the caster:
 
 - **Spell Restriction:** While the spell is in effect, the magic user cannot cast spells requiring somatic components. 
 
-### <span id="spells#chaos#level1#floatingdisc">Floating Disc (Evocation)</span>
+### <span id="spells/chaos/level1/floatingdisc">Floating Disc (Evocation)</span>
 
 **Range:** 60'
 
@@ -790,7 +790,7 @@ The caster creates a floating disc of force:
 - **Movement:** Floats 3' above the ground and accompanies the caster up to a speed of 6 or maintains a
   6-foot distance if unguided.
 
-### <span id="spells#chaos#level1#holdportal">Hold Portal (Alteration)</span>
+### <span id="spells/chaos/level1/holdportal">Hold Portal (Alteration)</span>
 
 **Range:** 60'
 
@@ -808,7 +808,7 @@ Empowers the caster to magically secure an entryway:
 - **Countermeasures:** Held portals can be broken with physical force. A
   knock or successful dispel magic spell can also override the hold.
 
-### <span id="spells#chaos#level1#identify">Identify (Divination)</span>
+### <span id="spells/chaos/level1/identify">Identify (Divination)</span>
 
 **Range:** Touch
 
@@ -831,7 +831,7 @@ Allows the caster to discern the nature of magical items:
 
 - **Components:** A pearl worth 100 gp
 
-### <span id="spells#chaos#level1#lastingbreath">Lasting Breath (Alteration)</span>
+### <span id="spells/chaos/level1/lastingbreath">Lasting Breath (Alteration)</span>
 
 **Range**: Touch
 
@@ -852,7 +852,7 @@ Extends the duration one can hold their breath:
 - **Exceeding Duration:** At the end of the spell's duration, a saving
   throw is needed, and the character must breathe or fall unconscious.
 
-### <span id="spells#chaos#level1#light">Light (Alteration)</span>
+### <span id="spells/chaos/level1/light">Light (Alteration)</span>
 
 **Range:** 120'
 
@@ -880,7 +880,7 @@ Creates a 15' radius area of magical blackness, preventing normal sight.
 Like light, it may alternatively be used to blind creatures or to dispel
 a light spell.
 
-### <span id="spells#chaos#level1#magicmissile">Magic Missile (Evocation)</span>
+### <span id="spells/chaos/level1/magicmissile">Magic Missile (Evocation)</span>
 
 **Range:** 180' + 30'/level
 
@@ -906,7 +906,7 @@ Launches magical missiles that target and hit with precision:
   levels. Two at 3rd, three at 5th, four at 7th, maxing at five missiles
   by 9th level. Missiles can target one or multiple creatures.
 
-### <span id="spells#chaos#level1#mending">Mending (Alteration)</span>
+### <span id="spells/chaos/level1/mending">Mending (Alteration)</span>
 
 **Range:** 90'
 
@@ -924,7 +924,7 @@ This spell repairs small breaks or tears in objects:
 - **Endurance:** One turn after the spell is cast, the magic of the
   joining fades, and the effect cannot be magically dispelled.
 
-### <span id="spells#chaos#level1#message">Message (Alteration)</span>
+### <span id="spells/chaos/level1/message">Message (Alteration)</span>
 
 **Range:** 30' + 10'/level
 
@@ -943,7 +943,7 @@ Allows for long range communication through whispers:
 - **Obstructions:** An unobstructed path is required between the caster
   and the recipient(s).
 
-### <span id="spells#chaos#level1#mount">Mount (Conjuration/Summoning)</span>
+### <span id="spells/chaos/level1/mount">Mount (Conjuration/Summoning)</span>
 
 **Range:** 30'
 
@@ -968,7 +968,7 @@ Summons a creature to serve as a mount.
 
   - 15+: Griffon
 
-### <span id="spells#chaos#level1#protectionfromevil">Protection from Evil (Abjuration)</span>
+### <span id="spells/chaos/level1/protectionfromevil">Protection from Evil (Abjuration)</span>
 
 **Range:** Caster
 
@@ -994,7 +994,7 @@ This spell wards the caster from attacks by evil creature, as follows:
 
 Works similarly against good creatures.
 
-### <span id="spells#chaos#level1#rayoffatigue">Ray of Fatigue (Necromancy)</span>
+### <span id="spells/chaos/level1/rayoffatigue">Ray of Fatigue (Necromancy)</span>
 
 **Range:** 30' + 15'/level
 
@@ -1021,7 +1021,7 @@ Conjures a dark ray of exhaustion:
   - **Severely encumbered:** -4 penalty to attack rolls and a -3 Armor
     Class penalty.
 
-### <span id="spells#chaos#level1#readmagic">Read Magic (Divination)</span>
+### <span id="spells/chaos/level1/readmagic">Read Magic (Divination)</span>
 
 **Range:** Caster
 
@@ -1047,7 +1047,7 @@ Allows the caster to decipher magical script or runes, as follows:
   magical inscription, they can always understand that script again
   without read magic.
 
-### <span id="spells#chaos#level1#shield">Shield (Abjuration)</span>
+### <span id="spells/chaos/level1/shield">Shield (Abjuration)</span>
 
 **Range:** Caster
 
@@ -1063,7 +1063,7 @@ Conjures an invisible shield around the caster:
 - **Additional Advantages:** Grants a +1 bonus to saving throws from
   visible frontal threats as well as negating Magic Missiles.
 
-### <span id="spells#chaos#level1#sleep">Sleep (Enchantment/Charm)</span>
+### <span id="spells/chaos/level1/sleep">Sleep (Enchantment/Charm)</span>
 
 **Range:** 90'
 
@@ -1085,7 +1085,7 @@ Induces a deep slumber upon creatures. The spell may target either:
 
 - **Restrictions** Affects living creatures except undead and other certain creatures with immunity.
 
-### <span id="spells#chaos#level1#spiderclimb">Spider Climb (Alteration)</span>
+### <span id="spells/chaos/level1/spiderclimb">Spider Climb (Alteration)</span>
 
 **Range:** Touch
 
@@ -1106,7 +1106,7 @@ and feet for this mobility.
 - **Unwilling Targets:** If targeted on unwilling beings, they get a
 saving throw vs. spell to resist.
 
-### <span id="spells#chaos#level1#unseenservant">Unseen Servant (Conjuration/Summoning)</span>
+### <span id="spells/chaos/level1/unseenservant">Unseen Servant (Conjuration/Summoning)</span>
 
 **Range:** Caster
 
@@ -1127,7 +1127,7 @@ Summons a spectral helper:
 - **Vulnerabilities:** Can't fight and is dispelled after taking 6
   points of damage.
 
-### <span id="spells#chaos#level1#ventriloquism">Ventriloquism (Illusion/Phantasm)</span>
+### <span id="spells/chaos/level1/ventriloquism">Ventriloquism (Illusion/Phantasm)</span>
 
 **Range:** 30'/level max 270'
 
@@ -1150,7 +1150,7 @@ location:
 
 - **Detection:** With respect to such voices and sounds, anyone rolling a successful saving throw vs. spell with a -2 penalty detects the ruse.
 
-### <span id="spells#chaos#level1#wizardmark">Wizard Mark (Alteration)</span>
+### <span id="spells/chaos/level1/wizardmark">Wizard Mark (Alteration)</span>
 
 **Range:** Touch
 
@@ -1171,9 +1171,9 @@ This spell lets the caster inscribe a personal mark:
 - **Removal:** Cannot be dispelled but can be removed by the original
   caster or an erase spell.
 
-## <span id="spells#chaos-level-2"> 2nd Level Chaos Spells </span>
+## <span id="spells/chaos-level-2"> 2nd Level Chaos Spells </span>
 
-### <span id="spells#chaos#level2#flamingspirit">Flaming Spirit (Evocation) - Chaos</span>
+### <span id="spells/chaos/level2/flamingspirit">Flaming Spirit (Evocation) - Chaos</span>
 
 **Range:** 60'
 
@@ -1189,7 +1189,7 @@ Summons a whirling line of crackling white flame that darts at the caster’s co
 
 - **Saving Throw:** The target must save vs. spell or take 1d6 damage.
 
-### <span id="spells#chaos#level2#leomundstrap">Leomund's Trap</span>
+### <span id="spells/chaos/level2/leomundstrap">Leomund's Trap</span>
 
 **Range:** Touch
 
@@ -1211,7 +1211,7 @@ Creates the illusion of a false trap on any small object.
 
 - **Components:** A special dust worth 200 sp 
 
-### <span id="spells#chaos#level2#stinkingcloud">Stinking Cloud (Evocation) - Chaos</span>
+### <span id="spells/chaos/level2/stinkingcloud">Stinking Cloud (Evocation) - Chaos</span>
 
 **Range:** 30'
 
@@ -1231,9 +1231,9 @@ Creates a nauseating cloud of vapors to billow forth in a location within range.
 
 - **Success:** The creature is stunned for 1 round and can do nothing except leave the area as fast as possible.
 
-## <span id="spells#chaos-level-3"> 3rd Level Chaos Spells </span>
+## <span id="spells/chaos-level-3"> 3rd Level Chaos Spells </span>
 
-### <span id="spells#chaos#level3#blink">Blink (Alteration) - Chaos</span>
+### <span id="spells/chaos/level3/blink">Blink (Alteration) - Chaos</span>
 
 **Range:** Caster
 
@@ -1255,7 +1255,7 @@ The caster vanishes and instantaneously reappears a short distance away at a ran
 
 - **Restrictions:** The disorienting nature of the blink spell imposes a 25% chance of failing when casting spells, using magic items, or performing any action more complex than a physical attack.
 
-### <span id="spells#chaos#level3#holdperson">Hold Person (Enchantment/Charm) - Chaos</span>
+### <span id="spells/chaos/level3/holdperson">Hold Person (Enchantment/Charm) - Chaos</span>
 
 **Range:** 180'
 
@@ -1275,7 +1275,7 @@ Holds humans, demihumans or humanoids paralysed and in place if they fail a savi
 
 - **Restrictions:** Undead and human-like monsters of greater than 4+1 HD are not affected. 
 
-### <span id="spells#chaos#level3#infravision">Infravision (Alteration) - Chaos</span>
+### <span id="spells/chaos/level3/infravision">Infravision (Alteration) - Chaos</span>
 
 **Range:** Touch
 
@@ -1293,7 +1293,7 @@ Grants infravision to 60':
 
 - **Disruption:** Visible light (normal or magical) and large heat sources prevent infravision from functioning.
 
-### <span id="spells#chaos#level3#invisibility10radius">Invisibility, 10' Radius (Illusion) - Chaos</span>
+### <span id="spells/chaos/level3/invisibility10radius">Invisibility, 10' Radius (Illusion) - Chaos</span>
 
 **Range:** Touch
 
@@ -1305,7 +1305,7 @@ Grants infravision to 60':
 
 Confers invisibility upon all creatures within 10 feet of creature touched.
 
-### <span id="spells#chaos#level3#phantasmalforce">Phantasmal Force (Illusion) - Chaos</span>
+### <span id="spells/chaos/level3/phantasmalforce">Phantasmal Force (Illusion) - Chaos</span>
 
 **Range:** 60'
 
@@ -1333,7 +1333,7 @@ Creates an illusion that appears real to those who perceive it:
 
 - **Restrictions:** Creatures moving into the area after the spell is cast do not become invisible. Affected creatures other than the recipient that attack or casts spells become visible themselves. If the spell recipient attacks or cast another spell, the magic is broken.
 
-### <span id="spells#chaos#level3#protectionfromnormalmissiles">Protection from Normal Missiles (Abjuration)</span>
+### <span id="spells/chaos/level3/protectionfromnormalmissiles">Protection from Normal Missiles (Abjuration)</span>
 
 **Range:** Touch
 
@@ -1351,7 +1351,7 @@ Bestows total invulnerability to normal hurled and thrown missiles.
 
 **Restrictions:** This spell does not convey any protection from magical spells such as fireballs, lightning bolts, or magic missiles.
 
-### <span id="spells#chaos#level3#tongues">Tongues (Alteration) - Chaos</span>
+### <span id="spells/chaos/level3/tongues">Tongues (Alteration) - Chaos</span>
 
 **Range:** Caster
 
@@ -1389,9 +1389,9 @@ This spell makes any verbal communication impossible for any creature in the spe
 
 - **Spellcasting:** Creatures in the area of effect cannot cast spells for the duration, assuming they require speech to cast the spell.
 
-## <span id="spells#chaos-level-4"> 4th Level Chaos Spells </span>
+## <span id="spells/chaos-level-4"> 4th Level Chaos Spells </span>
 
-### <span id="spells#chaos#level4#dig">Dig (Evocation) - Chaos</span>
+### <span id="spells/chaos/level4/dig">Dig (Evocation) - Chaos</span>
 
 **Range:** 90'
 
@@ -1415,7 +1415,7 @@ Excavates earth with shocking speed, hurling spoil to the edges and forming a pi
 
 - **Tunneling:** Horizontal excavation is possible only if spoil can be ejected; consider doubling collapse chances unless shored.
 
-### <span id="spells#chaos#level4#enchantedweapon">Enchanted Weapon (Alteration) - Chaos</span>
+### <span id="spells/chaos/level4/enchantedweapon">Enchanted Weapon (Alteration) - Chaos</span>
 
 **Range:** Touch
 
@@ -1437,7 +1437,7 @@ With a touch, the caster places a weak, temporary enchantment upon a weapon:
 
 - **Touching a magical weapon:** The caster suppresses its magical nature for the duration. The weapon is treated as non-magical and loses any ability to hit creatures requiring magical weapons and loses any to-hit/damage bonuses while the effect lasts.
 
-### <span id="spells#chaos#level4#fireshield">Fire Shield (Evocation) - Chaos</span>
+### <span id="spells/chaos/level4/fireshield">Fire Shield (Evocation) - Chaos</span>
 
 **Range:** Caster
 
@@ -1451,7 +1451,7 @@ Wreaths the caster in protective flames chosen at casting—Cold Flame or Hot Fl
 
 - **Hot Flame vs cold:** Hot flame offers the converse of the protections afforded by cold flame. Cold based attacks receive a bonus of +2 on saving throws and guarantee that the caster receives only half damage (or none at all) if his or her saving throw is successful against attacks that would cause full or half damage.
 
-### <span id="spells#chaos#level4#hallucinatoryterrain">Hallucinatory Terrain (Illusion) - Chaos</span>
+### <span id="spells/chaos/level4/hallucinatoryterrain">Hallucinatory Terrain (Illusion) - Chaos</span>
 
 **Range:** 240’
 
@@ -1467,7 +1467,7 @@ Hallucinatory terrain either conjures an illusory terrain feature (e.g. a hill, 
 
 - **Touching:** If an intelligent being touches the illusion, it vanishes, ending the spell.
 
-### <span id="spells#chaos#level4#wallofice">Wall of Ice (Evocation) - Chaos</span>
+### <span id="spells/chaos/level4/wallofice">Wall of Ice (Evocation) - Chaos</span>
 
 **Range:** 10'/level
 
@@ -1487,7 +1487,7 @@ Conjures a semi-transparent sheet of ice, shaped as the caster wishes.
 
 - **Monsters with 4 or more HD:** Can break through through the wall, but suffer 1d6 damage. Fire-based creatures (e.g. flame salamanders) suffer double damage.
 
-### <span id="spells#chaos#level4#wizardeye">Wizard Eye (Alteration) - Chaos</span>
+### <span id="spells/chaos/level4/wizardeye">Wizard Eye (Alteration) - Chaos</span>
 
 **Range:** 240’
 
@@ -1507,9 +1507,9 @@ An invisible, magical eye is conjured that allows the caster to see at a distanc
 
 - **Size:** The eye is as big as a normal human eye.
 
-## <span id="spells#chaos-level-5"> 5th Level Chaos Spells </span>
+## <span id="spells/chaos-level-5"> 5th Level Chaos Spells </span>
 
-### <span id="spells#chaos#level5#animatedead">Animate Dead (Necromancy) - Chaos</span>
+### <span id="spells/chaos/level5/animatedead">Animate Dead (Necromancy) - Chaos</span>
 
 **Range:** 60'
 
@@ -1533,7 +1533,7 @@ Causes corpses or skeletons to rise as undead skeletons or zombies.
 
 - **Classed characters:** If a PC or NPC with levels in a class is reanimated by this spell, the levels are not counted as HD. For example, the reanimated corpse of a 5th level fighter would have 2 HD (1 HD as a normal human, +1 for being reanimated as a zombie).
 
-### <span id="spells#chaos#level5#dismissal">Dismissal (Abjuration) - Chaos</span>
+### <span id="spells/chaos/level5/dismissal">Dismissal (Abjuration) - Chaos</span>
 
 **Duration:** Permanent
 
@@ -1557,7 +1557,7 @@ Attempts to conjure a creature from another plane. The type of creature, and the
 
 - **Restrictions:** This does not guarantee that the creature will be friendly to the spellcaster, nor does the spell caster have any form of control over the creature.
 
-### <span id="spells#chaos#level5#passwall">Passwall (Abjuration) - Chaos</span>
+### <span id="spells/chaos/level5/passwall">Passwall (Abjuration) - Chaos</span>
 
 **Duration:** 1 hour + 1 turn/level
 
@@ -1575,9 +1575,9 @@ Conjures a magical passageway that the spellcaster and any other creatures may w
 
 - **If dispelled:**  When the duration ends or the magic is dispelled by outside means, the passwall closes away from the dispelling caster, ejecting those in the passage.
 
-## <span id="spells#chaos-level-6"> 6th Level Chaos Spells </span>
+## <span id="spells/chaos-level-6"> 6th Level Chaos Spells </span>
 
-### <span id="spells#chaos#level6#bigbysforcefulhand">Bigby’s Forceful Hand (Evocation) - Chaos</span>
+### <span id="spells/chaos/level6/bigbysforcefulhand">Bigby’s Forceful Hand (Evocation) - Chaos</span>
 
 **Range:** 30'/level 
 
@@ -1599,7 +1599,7 @@ Creates a disembodied hand of force that places itself between the caster and on
 
 - **Control:** Caster may command the hand to retreat (e.g., to free a trapped foe) or dismiss it.
 
-### <span id="spells#chaos#level6#guardsandwards">Guards and Wards (Divination) - Chaos</span>
+### <span id="spells/chaos/level6/guardsandwards">Guards and Wards (Divination) - Chaos</span>
 
 **Range:** 400' x 400'
 
@@ -1625,7 +1625,7 @@ Wards a one-story stronghold. The following take place in the warded area upon c
 
 - **Restrictions:** Some spells does only function when the mage is totally familiar with the area of the spell's effect. Dispel magic can remove one effect, at random, per casting. A remove curse spell will not work.
 
-### <span id="spells#chaos#level6#truename">True Name (Divination) - Chaos</span>
+### <span id="spells/chaos/level6/truename">True Name (Divination) - Chaos</span>
 
 **Range:** 90'
 
@@ -1643,9 +1643,9 @@ This spell lets the caster pry into the secret essence of a subject. When proper
 
 - **Material component:** A potion of ESP which the caster must drink before casting.
 
-## <span id="spells#chaos-level-7"> 7th Level Chaos Spells </span>
+## <span id="spells/chaos-level-7"> 7th Level Chaos Spells </span>
 
-### <span id="spells#chaos#level7#duodimension">Duo-Dimension (Evocation) - Chaos</span>
+### <span id="spells/chaos/level7/duodimension">Duo-Dimension (Evocation) - Chaos</span>
 
 **Range:** Caster
 
@@ -1665,7 +1665,7 @@ This spell physically causes the caster to only exist in two dimensions. Only he
 
 - **Material component:** A custom flat ivory likeness of the spellcaster which must be of finest workmanship, gold filigreed, enameled and gem-studded at an average cost of 500 to 1,000 sp as well as a strip of parchment. As the spell is uttered, the parchment is given half a twist and joined at the ends. The figurine is then passed through the parchment loop, and both disappear forever.
 
-### <span id="spells#chaos#level7#massinvisibility">Mass Invisibility (Illusion/Phantasm) - Chaos</span>
+### <span id="spells/chaos/level7/massinvisibility">Mass Invisibility (Illusion/Phantasm) - Chaos</span>
 
 **Range:** 10'/level
 
@@ -1675,7 +1675,7 @@ This spell physically causes the caster to only exist in two dimensions. Only he
 
 **AoE:** 30' radius of creature touched
 
-This spell is the greater form of [Invisibility, 10' Radius](#spells#chaos#level3#invisibility10radius), drawing a whole company into one shared glamour.
+This spell is the greater form of [Invisibility, 10' Radius](#spells/chaos/level3/invisibility10radius), drawing a whole company into one shared glamour.
 
 - **Subjects:** All willing creatures within 30' of the touched creature vanish when the spell is completed. The caster may remain visible by refusing the spell's protection.
 
@@ -1687,7 +1687,7 @@ This spell is the greater form of [Invisibility, 10' Radius](#spells#chaos#level
 
 - **Numbers:** In close order, about 300 man-sized creatures may be concealed.
 
-### <span id="spells#chaos#level7#mordenkainenssword">Mordenkainen’s Sword (Evocation) - Chaos</span>
+### <span id="spells/chaos/level7/mordenkainenssword">Mordenkainen’s Sword (Evocation) - Chaos</span>
 
 **Range:** 90'
 
@@ -1705,7 +1705,7 @@ Conjures a shimmering, sword-like plane of force that the caster mentally wields
 
 - **Material Component:** a miniature platinum sword with copper/zinc pommel worth 500 sp, which is consumed.
 
-### <span id="spells#chaos#level7#teleportwithouterror">Teleport Without Error (Alteration) - Chaos</span>
+### <span id="spells/chaos/level7/teleportwithouterror">Teleport Without Error (Alteration) - Chaos</span>
 
 **Range:** Touch
 
@@ -1729,9 +1729,9 @@ Transports the caster and carried/touched load to a known location with perfect 
 
 - **Restrictions:** Must arrive on a firm surface; orientation on arrival is uncontrolled. The caster can do nothing else in the round of arrival.
 
-## <span id="spells#chaos-level-8"> 8th Level Chaos Spells </span>
+## <span id="spells/chaos-level-8"> 8th Level Chaos Spells </span>
 
-### <span id="spells#chaos#level8#bigbysclenchedfist">Bigby's Clenched Fist (Evocation) - Chaos</span>
+### <span id="spells/chaos/level8/bigbysclenchedfist">Bigby's Clenched Fist (Evocation) - Chaos</span>
 
 **Range:** 5'/level
 
@@ -1760,7 +1760,7 @@ This magic calls forth a giant fist of force. The fist hammers a foe once each r
 
 - **Hand stats:** The fist has hit points equal to the caster's full hit points. If destroyed, it vanishes.
 
-### <span id="spells#chaos#level8#incendiarycloud">Incendiary Cloud (Evocation) - Chaos</span>
+### <span id="spells/chaos/level8/incendiarycloud">Incendiary Cloud (Evocation) - Chaos</span>
 
 **Range:** 30'
 
@@ -1786,7 +1786,7 @@ The caster draws sorcery through an existing fire, swelling it into a black, cho
 
 - **After the blaze:** Once the third fiery round is over, any remaining duration is only smoke.
 
-### <span id="spells#chaos#level8#ottosirresistibledance">Otto’s Irresistible Dance (Enchantment/Charm) - Chaos</span>
+### <span id="spells/chaos/level8/ottosirresistibledance">Otto’s Irresistible Dance (Enchantment/Charm) - Chaos</span>
 
 **Range:** Touch
 
@@ -1804,7 +1804,7 @@ The touched creature is seized by a ridiculous and horrible dance, capering in p
 
 - **Effects:** The victim can take no action except to dance. AC worsens by 4, no shield benefit is gained, and saving throws fail for the duration.
 
-### <span id="spells#chaos#level8#powerwordblind">Power Word, Blind (Conjuration/Summoning) - Chaos</span>
+### <span id="spells/chaos/level8/powerwordblind">Power Word, Blind (Conjuration/Summoning) - Chaos</span>
 
 **Range:** 5'/level
 
@@ -1822,11 +1822,11 @@ The caster speaks a word of power, and chosen creatures in the area are blinded 
 
 - **Duration:** If the affected creatures have 50 or fewer current hit points in total, the blindness lasts 1d4+1 turns. If the total is 51-100 hit points, it lasts 1d4+1 rounds.
 
-- **Blindness:** Use the blindness penalties described under [Light](#spells#chaos#level1#light): attacks and saves are reduced by 4, and AC worsens by 4.
+- **Blindness:** Use the blindness penalties described under [Light](#spells/chaos/level1/light): attacks and saves are reduced by 4, and AC worsens by 4.
 
-## <span id="spells#chaos-level-9"> 9th Level Chaos Spells </span>
+## <span id="spells/chaos-level-9"> 9th Level Chaos Spells </span>
 
-### <span id="spells#chaos#level9#contingency">Contingency (Evocation) - Chaos</span>
+### <span id="spells/chaos/level9/contingency">Contingency (Evocation) - Chaos</span>
 
 **Range:** Touch
 
@@ -1851,7 +1851,7 @@ pertain to something within 120' of the triggering event. The caster must have a
 
 The material components of this spell are (in addition to those of the companion spell) 100 sp worth of quicksilver.
 
-### <span id="spells#chaos#level9#gate">Gate (Conjuration/Summoning) - Chaos</span>
+### <span id="spells/chaos/level9/gate">Gate (Conjuration/Summoning) - Chaos</span>
 
 **Range:** 30'
 
@@ -1865,7 +1865,7 @@ The material components of this spell are (in addition to those of the companion
 
 The caster opens a way between this plane and the home of some mighty extra-planar being. The caster names a creature, or at least a type of creature, and a gate appears nearby. Something may answer.
 
-- **Calling by name:** If the caster knows a creature's [true name](#spells#chaos#level6#truename), the call may be aimed at that exact being. Deities and powers of like station usually send servants rather than attending in person.
+- **Calling by name:** If the caster knows a creature's [true name](#spells/chaos/level6/truename), the call may be aimed at that exact being. Deities and powers of like station usually send servants rather than attending in person.
 
 - **No command:** The spell does not bind, charm, or protect the caster from the creature called. If the matter is beneath its notice, or insulting, the answer may be wrath.
 
@@ -1873,9 +1873,9 @@ The caster opens a way between this plane and the home of some mighty extra-plan
 
 - **Orientation:** The gate opens in a manner suitable to the thing called. Celestial powers may descend; fiends may rise.
 
-- **Ending the matter:** A gated creature remains until events, negotiation, dismissal, or its own will send it away. [Dismissal](#spells#chaos#level5#dismissal) may be useful, assuming the caster lives long enough to try it.
+- **Ending the matter:** A gated creature remains until events, negotiation, dismissal, or its own will send it away. [Dismissal](#spells/chaos/level5/dismissal) may be useful, assuming the caster lives long enough to try it.
 
-### <span id="spells#chaos#level9#prismaticsphere">Prismatic Sphere (Conjuration/Summoning) - Chaos</span>
+### <span id="spells/chaos/level9/prismaticsphere">Prismatic Sphere (Conjuration/Summoning) - Chaos</span>
 
 **Range:** Caster
 
@@ -1906,14 +1906,14 @@ A globe of seven burning colors springs up around the caster. It is usually seen
 | Red | 1st | Stops nonmagical missiles; 20 damage, save for half | Cone of cold |
 | Orange | 2nd | Stops magical missiles; 40 damage, save for half | Gust of wind |
 | Yellow | 3rd | Stops poisons, gases, and petrification; 80 damage, save for half | Disintegrate |
-| Green | 4th | Stops breath weapons; poison, save or die | [Passwall](#spells#chaos#level5#passwall) |
-| Blue | 5th | Stops divination and mental attacks; turned to stone, save negates | [Magic Missile](#spells#chaos#level1#magicmissile) |
+| Green | 4th | Stops breath weapons; poison, save or die | [Passwall](#spells/chaos/level5/passwall) |
+| Blue | 5th | Stops divination and mental attacks; turned to stone, save negates | [Magic Missile](#spells/chaos/level1/magicmissile) |
 | Indigo | 6th | Stops all spells; insanity, save negates | Continual light |
 | Violet | 7th | Force shield as wall of force; sent to another plane, save negates | Dispel magic |
 
-## <span id="spells#illusion-level-1"> 1st Level Illusion Spells </span>
+## <span id="spells/illusion-level-1"> 1st Level Illusion Spells </span>
 
-### <span id="spells#illusion#level1#alarm">Alarm (Abjuration) - Illusionist</span>
+### <span id="spells/illusion/level1/alarm">Alarm (Abjuration) - Illusionist</span>
 
 **Range:** 30'
 
@@ -1931,7 +1931,7 @@ Allows the caster to set a protective alarm, as follows:
 
 - **Dismissal:** The caster can silence the alarm at any moment.
 
-### <span id="spells#illusion#level1#audibleglamer">Audible Glamer (Illusion/Phantasm) - Illusionist</span>
+### <span id="spells/illusion/level1/audibleglamer">Audible Glamer (Illusion/Phantasm) - Illusionist</span>
 
 **Range:** 60'
 
@@ -1953,7 +1953,7 @@ Creates an illusionary sound that can deceive others:
 
 - **Enhancement:** Can enhance the effectiveness of the phantasmal force spell.
 
-### <span id="spells#illusion#level1#changeself">Change Self (Illusion/Phantasm) - Illusionist</span>
+### <span id="spells/illusion/level1/changeself">Change Self (Illusion/Phantasm) - Illusionist</span>
 
 **Range:** Caster
 
@@ -1967,7 +1967,7 @@ Grants the caster temporary appearance alteration:
 
 - **Limitations:** Only modifies visual appearance without granting abilities or behaviors of the new form. Touch will reveal the illusion.
 
-### <span id="spells#illusion#level1#chromaticorb">Chromatic Orb (Evocation) - Illusionist</span>
+### <span id="spells/illusion/level1/chromaticorb">Chromatic Orb (Evocation) - Illusionist</span>
 
 **Range:** Caster
 
@@ -2008,7 +2008,7 @@ The color of the orb determines its effects, as outlined below:
 
 **Material Component:** A gem of the appropriate color or any diamond worth at least 50 sp is required to cast this spell.
 
-### <span id="spells#illusion#level1#colorspray">Color Spray (Alteration) - Illusionist</span>
+### <span id="spells/illusion/level1/colorspray">Color Spray (Alteration) - Illusionist</span>
 
 **Range:** 20'/level up to 240'
 
@@ -2026,7 +2026,7 @@ Creates a vivid array of clashing colors that can blind or stun creatures:
 
 - **Effect:** Creatures whose Hit Dice or levels are less than or equal to the spellcaster's level, are struck unconscious for 2d4 rounds; those with Hit Dice or levels 1 or 2 greater than the wizard's level are blinded for 1d4 rounds; those with Hit Dice or levels 3 or more greater than that of the spellcaster are stunned (reeling and unable to think or act coherently) for one round. 
 
-### <span id="spells#illusion#level1#dancinglights">Dancing Lights (Alteration) - Illusionist</span>
+### <span id="spells/illusion/level1/dancinglights">Dancing Lights (Alteration) - Illusionist</span>
 
 **Range:** 120' + 30'/level
 
@@ -2042,7 +2042,7 @@ Creates up to four lights that resemble lanterns or torches:
     
 - **Effect:** Provides light as a torch, but not real heat or fire.
 
-### <span id="spells#illusion#level1#detectillusion">Detect Illusion (Divination) - Illusionist</span>
+### <span id="spells/illusion/level1/detectillusion">Detect Illusion (Divination) - Illusionist</span>
 
 **Range:** Caster
 
@@ -2058,7 +2058,7 @@ Allows the caster to see through illusions within the area of effect:
 
 - **Limitations:** Does not dispel illusions, only reveals them.
 
-### <span id="spells#illusion#level1#detectinvisibility">Detect Invisibility (Divination) - Illusionist</span>
+### <span id="spells/illusion/level1/detectinvisibility">Detect Invisibility (Divination) - Illusionist</span>
 
 **Range:** Caster
 
@@ -2074,7 +2074,7 @@ Enables the caster to see invisible objects and creatures:
 
 - **Limitation:** Does not reveal hidden or obscured objects, only creatures made invisible by magic.
 
-### <span id="spells#illusion#level1#gazereflection">Gaze Reflection (Alteration) - Illusionist</span>
+### <span id="spells/illusion/level1/gazereflection">Gaze Reflection (Alteration) - Illusionist</span>
 
 **Range:** Caster
 
@@ -2090,7 +2090,7 @@ Creates a mirror-like shield that reflects gaze attacks:
     
 - **Limitations:** Only works against gaze attacks, not other forms of magic. It is not effective against creatures whose effect comes from being gazed upon (such as a medusa)
 
-### <span id="spells#illusion#level1#hypnotism">Hypnotism (Enchantment) - Illusionist</span>
+### <span id="spells/illusion/level1/hypnotism">Hypnotism (Enchantment) - Illusionist</span>
 
 **Range:** 15'
 
@@ -2110,7 +2110,7 @@ Induces a hypnotic state in one or more creatures:
     
 - **Command:** Caster can issue a simple, reasonable command to hypnotized creatures that share a language with the caster. Those who are exceptionally wary or hostile save with +1 to +3 bonuses. If the spell is cast at an individual creature that meets the caster's gaze, the saving throw is made with a penalty of -2. 
 
-### <span id="spells#illusion#level1#phantasmalforce">Phantasmal Force (Illusion/Phantasm) - Illusionist</span>
+### <span id="spells/illusion/level1/phantasmalforce">Phantasmal Force (Illusion/Phantasm) - Illusionist</span>
 
 **Range:** 60'
 
@@ -2132,7 +2132,7 @@ Creates an illusion that appears real to those who perceive it:
 
 - **Duration:** The illusion lasts until struck by an opponent—unless the spellcaster causes the illusion to react appropriately—or until the wizard ceases concentration upon the spell (due to desire, moving, or a successful attack that causes damage)
 
-### <span id="spells#illusion#level1#phantomarmor">Phantom Armor (Illusion/Phantasm) - Illusionist</span>
+### <span id="spells/illusion/level1/phantomarmor">Phantom Armor (Illusion/Phantasm) - Illusionist</span>
 
 **Range:** Caster
 
@@ -2154,7 +2154,7 @@ When cast, this spell creates a quasi-real suit of plate mail that provides the 
 
 **Material Component:** A small plate of mithral, worth 10 sp, is required to cast this spell. The mithral plate disappears when the spell is cast.
 
-### <span id="spells#illusion#level1#readmagic">Read Magic (Divination) - Illusionist</span>
+### <span id="spells/illusion/level1/readmagic">Read Magic (Divination) - Illusionist</span>
 
 **Range:** Caster
 
@@ -2180,7 +2180,7 @@ Allows the caster to decipher magical script or runes, as follows:
   magical inscription, they can always understand that script again
   without read magic.
 
-### <span id="spells#illusion#level1#ventriloquism">Ventriloquism (Illusionist) - Illusion</span>
+### <span id="spells/illusion/level1/ventriloquism">Ventriloquism (Illusionist) - Illusion</span>
 
 **Range:** 30'/level max 270'
 
@@ -2203,7 +2203,7 @@ location:
 
 - **Detection:** With respect to such voices and sounds, anyone rolling a successful saving throw vs. spell with a -2 penalty detects the ruse.
 
-### <span id="spells#illusion#level1#walloffog">Wall of Fog (Alteration) - Illusion</span>
+### <span id="spells/illusion/level1/walloffog">Wall of Fog (Alteration) - Illusion</span>
 
 **Range:** 90'
 
@@ -2221,9 +2221,9 @@ Creates a bank of misty vapor within the area of effect:
 
 - **Dissipation:** Moderate wind (11+ mph) disperses in spell duration. Strong wind (21+ mph) disperses it in 4 rounds. Dispersed instantly by fireball, gust of wind, or similar spells.
 
-## <span id="spells#law-level-1"> 1st Level Law Spells </span>
+## <span id="spells/law-level-1"> 1st Level Law Spells </span>
 
-### <span id="spells#law#level1#animalfriendship">Animal Friendship (Enchantment/Charm) - Law</span>
+### <span id="spells/law/level1/animalfriendship">Animal Friendship (Enchantment/Charm) - Law</span>
 
 **Range:** 30'
 
@@ -2245,7 +2245,7 @@ Creates a bank of misty vapor within the area of effect:
 - **Restrictions:** Only unaligned animals can be affected by this
   spell.
 
-### <span id="spells#law#level1#bless">Bless (Conjuration/Summoning) - Law</span>
+### <span id="spells/law/level1/bless">Bless (Conjuration/Summoning) - Law</span>
 
 **Range:** 60'
 
@@ -2270,7 +2270,7 @@ May be used in one of two situations:
 Incurs a -1 penalty to morale checks, attack rolls, and damage rolls of
 enemies instead. A save versus spells is allowed to resist the blight.
 
-### <span id="spells#law#level1#calmanimals">Calm Animals (Enchantment/Charm) - Law</span>
+### <span id="spells/law/level1/calmanimals">Calm Animals (Enchantment/Charm) - Law</span>
 
 **Range:** 120'
 
@@ -2294,7 +2294,7 @@ detailed:
 - **Specific Species:** All animals affected must belong to the same
   species, and all must be within the spell's range.
 
-### <span id="spells#law#level1#command">Command (Enchantment/Charm) - Law</span>
+### <span id="spells/law/level1/command">Command (Enchantment/Charm) - Law</span>
 
 **Range:** 90'
 
@@ -2316,7 +2316,7 @@ demihuman, or human-like monster, as follows:
 
 - **Restrictions:** Undead are not affected.
 
-### <span id="spells#law#level1#courage">Courage (Enchantment/Charm) - Law</span>
+### <span id="spells/law/level1/courage">Courage (Enchantment/Charm) - Law</span>
 
 **Range:** 120'
 
@@ -2337,7 +2337,7 @@ This spell imbues the target unit with a temporary burst of courage.
   due to this spell, the magical effect ceases. From then on, they must
   perform all morale checks as usual.
 
-### <span id="spells#law#level1#curelightwounds">Cure Light Wounds (Necromancy) - Law</span>
+### <span id="spells/law/level1/curelightwounds">Cure Light Wounds (Necromancy) - Law</span>
 
 **Range:** Touch
 
@@ -2359,7 +2359,7 @@ This spell has two usages:
 Inflicts 1d8 hit points of damage to a touched creature. In combat, a
 melee attack roll is required.
 
-### <span id="spells#law#level1#detectevil">Detect Evil (Divination) - Law</span>
+### <span id="spells/law/level1/detectevil">Detect Evil (Divination) - Law</span>
 
 **Range:** Caster
 
@@ -2379,7 +2379,7 @@ are caused to magically glow:
   evil. Beings of chaotic alignment do not always have evil intent.
   Traps and poisons, while potentially harmful, are not evil.
 
-### <span id="spells#law#level1#detectmagic">Detect Magic (Divination) - Law</span>
+### <span id="spells/law/level1/detectmagic">Detect Magic (Divination) - Law</span>
 
 **Range:** Caster
 
@@ -2395,7 +2395,7 @@ Empowers the spellcaster to perceive magical presences, as outlined:
 
 - **Comprehensive Detection:** The distinct type of magic is revealed to the spellcaster when investigated.
 
-### <span id="spells#law#level1#endurecoldheat">Endure Cold & Heat (Alteration) - Law</span>
+### <span id="spells/law/level1/endurecoldheat">Endure Cold & Heat (Alteration) - Law</span>
 
 **Range:** Touch
 
@@ -2416,7 +2416,7 @@ Bestows a creature with resistance to extreme temperatures, as follows:
 
 - **Limitations:** The spell is immediately cancelled if the recipient is affected by any non-normal heat or cold, such as magic, breath weapons, and so on. 
 
-### <span id="spells#law#level1#light">Light (Alteration) - Law</span>
+### <span id="spells/law/level1/light">Light (Alteration) - Law</span>
 
 **Range:** 120'
 
@@ -2444,7 +2444,7 @@ Creates a 15' radius area of magical blackness, preventing normal sight.
 Like light, it may alternatively be used to blind creatures or to dispel
 a light spell.
 
-### <span id="spells#law#level1#passwithouttrace">Pass Without Trace (Enchantment/Charm) - Law</span>
+### <span id="spells/law/level1/passwithouttrace">Pass Without Trace (Enchantment/Charm) - Law</span>
 
 **Range:** 60'
 
@@ -2463,7 +2463,7 @@ footprints or scent:
 - **Untraceable:** Tracking any individual under this spell's effect
   becomes impossible through conventional means.
 
-### <span id="spells#law#level1#protectionfromevil">Protection from Evil (Abjuration) - Law</span>
+### <span id="spells/law/level1/protectionfromevil">Protection from Evil (Abjuration) - Law</span>
 
 **Range:** Caster
 
@@ -2489,7 +2489,7 @@ This spell wards the caster from attacks by evil creature, as follows:
 
 Works similarly against good creatures.
 
-### <span id="spells#law#level1#purifyfooddrink">Purify Food & Drink (Alteration) - Law</span>
+### <span id="spells/law/level1/purifyfooddrink">Purify Food & Drink (Alteration) - Law</span>
 
 **Duration:** Permanent
 
@@ -2515,7 +2515,7 @@ suitable to eat:
 
 The reverse of the spell spoils even holy water; however, it likewise has no effect upon creatures or potions. 
 
-### <span id="spells#law#level1#readmagic">Read Magic (Divination) - Law</span>
+### <span id="spells/law/level1/readmagic">Read Magic (Divination) - Law</span>
 
 **Range:** Caster
 
@@ -2542,7 +2542,7 @@ Allows the caster to decipher magical script or runes, as follows:
   without read magic.
 
 
-### <span id="spells#law#level1#removefear">Remove Fear (Abjuration) - Law</span>
+### <span id="spells/law/level1/removefear">Remove Fear (Abjuration) - Law</span>
 
 **Range:** 30'
 
@@ -2565,9 +2565,9 @@ Inflicts intense dread upon a target, as described:
 - **Resistance:** Targets have a chance to resist this effect by
   succeeding on a save. Neither spell has any effect on undead of any sort. 
 
-## <span id="spells#law-level-2"> 2nd Level Law Spells </span>
+## <span id="spells/law-level-2"> 2nd Level Law Spells </span>
 
-### <span id="spells#law#level2#aid">Aid (Necromancy) - Law</span>
+### <span id="spells/law/level2/aid">Aid (Necromancy) - Law</span>
 
 **Range:** Touch
 
@@ -2585,7 +2585,7 @@ Bolsters the recipient's body and spirit in battle:
 
 - **Damage:** Temporary hit points are lost first and healing cannot restore them. Any remaining temporary hit points are lost when the spell ends.
 
-### <span id="spells#law#level2#augury">Augury (Divination) - Law</span>
+### <span id="spells/law/level2/augury">Augury (Divination) - Law</span>
 
 **Range:** Caster 
 
@@ -2603,7 +2603,7 @@ Divines whether a proposed action in the next 3 turns will bring weal or woe to 
 
 - **Material Component:** Divination tokens (e.g. dragon‑bone or gold‑inlaid sticks) and a tea‑leaf infusion using a crushed 100 gp pearl, which is consumed.
 
-### <span id="spells#law#level2#findtraps">Find Traps (Divination) - Law</span>
+### <span id="spells/law/level2/findtraps">Find Traps (Divination) - Law</span>
 
 **Range:** Caster
 
@@ -2619,7 +2619,7 @@ Reveals traps (mechanical or magical) directly ahead of the caster.
 
 - **Restrictions:** Cannot distinguish exact effects or disarming method. Ambushes, creatures and natural hazards aren’t regarded as traps for this spell.
 
-### <span id="spells#law#level2#holdperson">Hold Person (Enchantment/Charm) - Law</span>
+### <span id="spells/law/level2/holdperson">Hold Person (Enchantment/Charm) - Law</span>
 
 **Range:** 180'
 
@@ -2639,7 +2639,7 @@ Holds humans, demihumans or humanoids paralysed and in place if they fail a savi
 
 - **Restrictions:** Undead and human-like monsters of greater than 4+1 HD are not affected. 
 
-### <span id="spells#law#level2#ispheksburden">Isphek's Burden (Alteration) - Law</span>
+### <span id="spells/law/level2/ispheksburden">Isphek's Burden (Alteration) - Law</span>
 
 **Range:** 30'
 
@@ -2676,7 +2676,7 @@ Reads the aura of a creature, revealing exact alignment if the subject doesn’t
 #### Reverse: Obscure Alignment
 Conceals alignment for a total of 1 turn, divisible among multiple creatures e.g., 2 creatures for 5 rounds each. -->
 
-### <span id="spells#law#level2#messenger">Messenger (Enchantment/Charm) - Law</span>
+### <span id="spells/law/level2/messenger">Messenger (Enchantment/Charm) - Law</span>
 
 **Range:** 20'/level
 
@@ -2698,7 +2698,7 @@ advance toward the caster and await his or her bidding.
 - **Communication:** The caster can communicate with the creature in a crude fashion, telling it to go to a certain place, but directions must be simple. The spell caster can attach some small item or note to the creature. If so instructed, the creature will then wait at that location until the duration of the spell expires. (Note that unless the intended recipient of a message is expecting a messenger in the form of a creature, the carrier may be ignored.) When the spell’s duration expires, the creature will return to its normal activities. The intended receiver of a message gains
 no communication ability. 
 
-### <span id="spells#law#level2#resistfire">Resist Fire (Abjuration) - Law</span>
+### <span id="spells/law/level2/resistfire">Resist Fire (Abjuration) - Law</span>
 
 **Range:** Touch
 
@@ -2714,7 +2714,7 @@ Bestows strong protection from heat and flame upon a creature touched.
 
 - **Intense or magical fire:** +3 on saving throws vs. fire; damage taken is halved on a failed save or ¼ on a successful save. The saving throw is permitted even against attacks that would not ordinarily allow a saving throw.
 
-### <span id="spells#law#level2#silence15radius">Silence 15' Radius (Alteration) - Law</span>
+### <span id="spells/law/level2/silence15radius">Silence 15' Radius (Alteration) - Law</span>
 
 **Range:** 120'
 
@@ -2734,7 +2734,7 @@ Bestows strong protection from heat and flame upon a creature touched.
 
 - The spell may be cast upon an object, causing that object to create no sound. For example, it may be cast upon a door, so that it may be bashed down without noise.
 
-### <span id="spells#law#level2#snakecharm">Snake Charm (Enchantment/Charm) - Law</span>
+### <span id="spells/law/level2/snakecharm">Snake Charm (Enchantment/Charm) - Law</span>
 
 **Range:** 60'
 
@@ -2750,7 +2750,7 @@ One or more snakes are rendered non-hostile, rearing up and swaying to and fro b
 
 - **Duration:** When cast on snakes that are already attacking, the spell lasts for 1d4+1 rounds. Otherwise, it lasts for 1d4+1 turns.
 
-### <span id="spells#law#level2#spiritualhammer">Spiritual Hammer (Evocation) - Law</span>
+### <span id="spells/law/level2/spiritualhammer">Spiritual Hammer (Evocation) - Law</span>
 
 **Range:** 60'
 
@@ -2770,7 +2770,7 @@ Conjures a hammer of force that strikes once per round at a target within range,
 
 - **Restrictions:** The hammer cannot be used to see or scout. The caster must be able to see the target. If the caster attacks or casts a spell, concentration ends and the hammer vanishes.
 
-### <span id="spells#law#level2#speakwithanimals">Speak with Animals (Alteration) - Law</span>
+### <span id="spells/law/level2/speakwithanimals">Speak with Animals (Alteration) - Law</span>
 
 **Range:** Caster
 
@@ -2788,9 +2788,9 @@ Allows conversation with one normal or giant, non‑fantastic animal within 30�
 
 - **Restrictions:** Does not affect mindless/unnatural creatures; does not grant extra intelligence.
 
-## <span id="spells#law-level-3"> 3rd Level Law Spells </span>
+## <span id="spells/law-level-3"> 3rd Level Law Spells </span>
 
-### <span id="spells#law#level3#animatedead">Animate Dead (Necromancy) - Law</span>
+### <span id="spells/law/level3/animatedead">Animate Dead (Necromancy) - Law</span>
 
 **Range:** 10'
 
@@ -2798,9 +2798,9 @@ Allows conversation with one normal or giant, non‑fantastic animal within 30�
 
 **Casting Time:** 1 round
 
-See [Animate Dead (Chaos)](#spells#chaos#level5#animatedead) for the full description.
+See [Animate Dead (Chaos)](#spells/chaos/level5/animatedead) for the full description.
 
-### <span id="spells#law#level3#cureblindness">Cure Blindness (Necromancy) - Law</span>
+### <span id="spells/law/level3/cureblindness">Cure Blindness (Necromancy) - Law</span>
 
 **Range:** Touch
 
@@ -2863,7 +2863,7 @@ Cures most diseases.
 #### Reverse: Cause Disease 
 On a failed Save vs Spells (touch attack required), symptoms begin in 1d6 turns. Thereafter the victim takes 1 hp/round and loses 1 STR per hour until reduced to 10% of original hp/STR. Disease runs its course in 1d6 days or until cured. -->
 
-### <span id="spells#law#level3#locateobject">Locate Object (Divination) - Law</span>
+### <span id="spells/law/level3/locateobject">Locate Object (Divination) - Law</span>
 
 **Range:** 30'/level
 
@@ -2882,7 +2882,7 @@ On a failed Save vs Spells (touch attack required), symptoms begin in 1d6 turns.
 #### Reversed: Obscure Object
 By reversal (obscure object), the caster is able to hide an object from location by spell, crystal ball, or similar means. 
 
-### <span id="spells#law#level3#memoryread">Memory Read (Divination) - Law</span>
+### <span id="spells/law/level3/memoryread">Memory Read (Divination) - Law</span>
 
 **Range:** 15'
 
@@ -2911,7 +2911,7 @@ The caster examines the memories of a single creature, experiencing them as vivi
 
 - **Cost:** Casting reduces the caster's Constitution by 1d3 points, restored after eight hours of rest. The spell cannot be cast again until the lost Constitution is recovered.
 
-### <span id="spells#law#level3#removecurse">Remove Curse (Abjuration) - Law</span>
+### <span id="spells/law/level3/removecurse">Remove Curse (Abjuration) - Law</span>
 
 **Range:** Touch   
 
@@ -2939,9 +2939,9 @@ On touch, the target is granted a saving throw. If the creature fails the saving
 
 It is possible for a caster to devise his or her own curse, and it should be similar in power to those shown. Consult your referee.
 
-## <span id="spells#law-level-4"> 4th Level Law Spells </span>
+## <span id="spells/law-level-4"> 4th Level Law Spells </span>
 
-### <span id="spells#law#level4#cureseriouswounds">Cure Serious Wounds (Necromancy)</span>
+### <span id="spells/law/level4/cureseriouswounds">Cure Serious Wounds (Necromancy)</span>
 
 **Range:** Touch
 
@@ -2957,7 +2957,7 @@ It is possible for a caster to devise his or her own curse, and it should be sim
 
 - **Harm on touch:** Inflicts 2d8+1 hit points of damage to a touched creature. In combat, a melee attack roll is required.
 
-### <span id="spells#law#level4#neutralisepoison">Neutralise Poison (Transmutation/Alteration) - Law</span>
+### <span id="spells/law/level4/neutralisepoison">Neutralise Poison (Transmutation/Alteration) - Law</span>
 
 **Range:** Touch 
 
@@ -2979,7 +2979,7 @@ Detoxifies any poison in a touched creature or substance. Also prevents a poison
 
 Allows the caster to deliver a lethally poisonous touch, requiring a successful roll to hit, and allowing a saving throw against the poison. 
 
-### <span id="spells#law#level4#speakwithplants">Speak with Plants (Transmutation/Alteration) - Law</span>
+### <span id="spells/law/level4/speakwithplants">Speak with Plants (Transmutation/Alteration) - Law</span>
 
 **Range:** Caster 
 
@@ -2995,9 +2995,9 @@ Enables conversation with living plant matter and allows limited persuasion of m
 
 - **Influence:** Mobile plants can be coaxed to act (e.g. draw aside to open a path, hinder foes) at the referee’s discretion. If the plants are capable of motion, it will be possible for the cleric to persuade them into a course of action, such as drawing aside to allow passage, or even attacking an enemy citadel. 
 
-## <span id="spells#law-level-5"> 5th Level Law Spells </span>
+## <span id="spells/law-level-5"> 5th Level Law Spells </span>
 
-### <span id="spells#law#level5#insectplague">Insect Plague (Conjuration/Summoning)</span>
+### <span id="spells/law/level5/insectplague">Insect Plague (Conjuration/Summoning)</span>
 
 **Range:** 360'
 
@@ -3021,7 +3021,7 @@ Cast above ground, this spell conjures a 60’ diameter swarm of flying insects 
 
 - **Restrictions:** The spell has no effect if cast underground.
 
-### <span id="spells#law#level5#quest">Quest (Enchantment/Charm) - Law</span>
+### <span id="spells/law/level5/quest">Quest (Enchantment/Charm) - Law</span>
 
 **Range:** 60' 
 
@@ -3039,9 +3039,9 @@ Compels one creature to undertake a specific task and return with proof of compl
 
 - **Save:** Save vs spell negates.
 
-## <span id="spells#law-level-6"> 6th Level Law Spells </span>
+## <span id="spells/law-level-6"> 6th Level Law Spells </span>
 
-### <span id="spells#law#level6#aerialservant">Aerial Servant (Conjuration/Summoning) - Law</span>
+### <span id="spells/law/level6/aerialservant">Aerial Servant (Conjuration/Summoning) - Law</span>
 
 **Range:** 30'
 
@@ -3059,7 +3059,7 @@ Summons an invisible aerial creature to fetch an item or creature described by t
 
 - **Restrictions:** Cannot be made to fight for the summoner.
 
-### <span id="spells#law#level6#animateobject">Animate Object (Transmutation/Alteration) - Law</span>
+### <span id="spells/law/level6/animateobject">Animate Object (Transmutation/Alteration) - Law</span>
 
 **Range:** 30'
 
@@ -3077,7 +3077,7 @@ This spell rouses inanimate objects, granting them mobility and .
 
 - **Form and stats:** Size and material determine what they can do. Heavy objects hit hard, flexible like rope or rugs can constrict.
 
-### <span id="spells#law#level6#findthepath">Find the Path (Divination) - Law</span>
+### <span id="spells/law/level6/findthepath">Find the Path (Divination) - Law</span>
 
 **Range:** Touch 
 
@@ -3101,9 +3101,9 @@ Imbues one creature with an uncanny sense of the shortest route into or out of a
 
 - **Lose the Path:** On a successful touch to-hit attack, the target becomes totally lost and unable to make significant movement decisions for the duration, though it can be led by others. save vs spells negates this effect.
 
-## <span id="spells#druid-level-1"> 1st Level Druid Spells </span>
+## <span id="spells/druid-level-1"> 1st Level Druid Spells </span>
 
-### <span id="spells#druid#level1#animalfriendship">Animal Friendship (Enchantment/Charm) - Druid</span>
+### <span id="spells/druid/level1/animalfriendship">Animal Friendship (Enchantment/Charm) - Druid</span>
 
 **Range:** 30'
 
@@ -3125,7 +3125,7 @@ Imbues one creature with an uncanny sense of the shortest route into or out of a
 - **Restrictions:** Only unaligned animals can be affected by this
   spell.
 
-### <span id="spells#druid#level1#detectdanger">Detect Danger (Divination) - Druid</span>
+### <span id="spells/druid/level1/detectdanger">Detect Danger (Divination) - Druid</span>
 
 **Range:** 5'/level
 
@@ -3145,7 +3145,7 @@ The caster can concentrate to detect dangers within range, such as traps, creatu
 
 **After Scanning:** The caster knows whether the area, creature, or object poses a danger to their person. This knowledge distinguishes between immediate dangers and potential dangers.
 
-### <span id="spells#druid#level1#entangle">Entangle (Alteration) - Druid</span>
+### <span id="spells/druid/level1/entangle">Entangle (Alteration) - Druid</span>
 
 **Range:** 80'
 
@@ -3165,7 +3165,7 @@ All plants present in a 20' radius area within range bend and twist, entangling 
 
 - **On Successful Save:** The creature is able to move through the entangled area at half its normal movement rate.
 
-### <span id="spells#druid#level1#faeriefire">Faerie Fire (Alteration) - Druid</span>
+### <span id="spells/druid/level1/faeriefire">Faerie Fire (Alteration) - Druid</span>
 
 **Range:** 60'
 
@@ -3192,7 +3192,7 @@ Selected objects or creatures in range are outlined with a lambent, green fire.
 
 - **Low Light:** Attacks on targets in low light conditions gain a +2 bonus to-hit.
 
-### <span id="spells#druid#level1#invisibilitytoanimals">Invisibility to Animals (Divination) - Druid</span>
+### <span id="spells/druid/level1/invisibilitytoanimals">Invisibility to Animals (Divination) - Druid</span>
 
 **Range:** Touch
 
@@ -3204,7 +3204,7 @@ Selected objects or creatures in range are outlined with a lambent, green fire.
 
 - **Detection:** Renders the subject undetectable to all senses (smell, sight, hearing) or non-magical animals and able to wander among them completely unnoticed.
 
-### <span id="spells#druid#level1#locateplantoranimal">Locate Plant or Animal (Divination) - Druid</span>
+### <span id="spells/druid/level1/locateplantoranimal">Locate Plant or Animal (Divination) - Druid</span>
 
 **Range:** 300' + 60'/level
 
@@ -3218,7 +3218,7 @@ The caster can sense the direction (but not distance) of a non-magical, non-sent
 
 2. **Individual:** Locating a specific plant or animal which the caster can clearly visualize in all aspects.
 
-### <span id="spells#druid#level1#predictweather">Predict Weather (Divination) - Druid</span>
+### <span id="spells/druid/level1/predictweather">Predict Weather (Divination) - Druid</span>
 
 **Range:** Caster
 
@@ -3230,7 +3230,7 @@ The caster can sense the direction (but not distance) of a non-magical, non-sent
 
 - **Forecast:** The caster gains accurate knowledge of the weather (sky, temperature, precipitation) in an area centred on the caster. For each level of experience of the caster, two hours advance weather can be forecast. Thus, at 1st level the caster knows what the weather will be for two hours; at second level he or she knows the weather for four hours in advance, etc.
 
-### <span id="spells#druid#level1#speakwithanimals">Speak with Animals (Alteration) - Druid</span>
+### <span id="spells/druid/level1/speakwithanimals">Speak with Animals (Alteration) - Druid</span>
 
 **Range:** 30'
 
