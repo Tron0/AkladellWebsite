@@ -388,6 +388,29 @@ function getUpdatePosts()
 {
     return [
 
+    {
+
+        title: 'Cold Weather, Followers and Class Changes',
+        content: `Added rules for cold weather. Clothing and armor protect you down to a set temperature, and below that you roll under Constitution every hour.
+
+        Also went through the classes with the 1e books. Most of them now get followers at higher levels, a few missing talents, and a Magic Items line based on B/X / OSE.
+
+        <b> Changes: </b>
+
+        - Added Weather and Cold Protection rules, winter clothing and furs, and a Weather Protection column on the armor table.
+        - Added followers at higher levels for most classes, and the Barbarian Horde!
+        - Added a Magic Items line to each class.
+        - Added rest and memorization times for spells.
+        - Druids now start with a spellbook, speak Druidic and gain +2 to saves against fire and lightning.
+        - Added Monk master ranks and psionic resistance, and clarified Slow Fall and Stillness.
+        - Added Underground Tracking and Divination Items to the Ranger, and Warhorse and Holy Sword to the Inquisitor.
+        - Added First Aid to the Barbarian and Thieves' Cant to the Specialist.
+        - Multi-classed characters now follow the armor restrictions of their spellcasting classes.
+        - Read Scrolls no longer works with Law Mage scrolls.
+
+        `,
+        date: "2026-12-05 18:15 CET"
+    },
 
     {
 

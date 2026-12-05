@@ -428,6 +428,39 @@
         });
     }
 
+    function linkCatalogItems(contentEl) {
+        const itemId = (catalog, name) => `${catalog}-${slugifyHeadingTitle(name)}`;
+
+        for (const marker of contentEl.querySelectorAll('th [data-catalog]')) {
+            const table = marker.closest('table');
+            for (const cell of table.querySelectorAll('tbody tr > td:first-child')) {
+                const name = cell.querySelector('[data-item-name]')?.dataset.itemName ?? cell.textContent;
+                cell.closest('tr').id = itemId(marker.dataset.catalog, name);
+            }
+        }
+
+        function linkCell(cell, catalog) {
+            const id = itemId(catalog, cell.textContent);
+            if (!document.getElementById(id)) return;
+            const link = document.createElement('a');
+            link.href = `#rules/${id}`;
+            link.append(...cell.childNodes);
+            cell.append(link);
+        }
+
+        for (const marker of contentEl.querySelectorAll('th [data-row-items]')) {
+            const table = marker.closest('table');
+            for (const cell of table.querySelectorAll('tbody tr > td:first-child')) {
+                linkCell(cell, marker.dataset.rowItems);
+            }
+            if (marker.dataset.columnItems) {
+                for (const cell of table.querySelectorAll('thead th:not(:first-child)')) {
+                    linkCell(cell, marker.dataset.columnItems);
+                }
+            }
+        }
+    }
+
     function clearSearchMatchFocus() {
         if (searchMatchFocusTimer) {
             window.clearTimeout(searchMatchFocusTimer);
@@ -528,6 +561,7 @@
         }
 
         ensureRenderedHeadingIds(contentEl);
+        linkCatalogItems(contentEl);
 
         if (scrollMode === 'anchor' && anchor) {
             scrollToAnchor(anchor);

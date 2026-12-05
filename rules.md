@@ -2,7 +2,7 @@
 
 **(1) [<u>Race</u>](#races)**
 
-- Note your character race as Human. You know the language of Draeneria and your size is Medium.
+- Pick a race and note its size and languages.
 
 **(2) Determine [<u>ability scores</u>](#ability-scores)**
 
@@ -127,9 +127,9 @@ party with an orc guide only has a 1-in-6 chance of becoming lost.
 
 **Cold Iron:** Grimalkins are creatures of Fairy, and cold iron harms them accordingly. Cold iron weapons inflict +1 damage on a successful hit, a cold iron shortsword deals 1d6+1 damage instead of the standard 1d6.
 
-**Fairy Immortality:** Grimalkins may die by wounds, but they do not age. They are immune to diseases of non-magical origin, and cannot die from thirst or starvation. A grimalkin denied sustenance becomes desperate and sadistic.
+**Fairy Immortality:** Grimalkins may die by wounds, but they do not age. They are immune to diseases of non-magical origin, and cannot die from thirst or starvation. A grimalkin denied sustenance becomes desperate and sadistic. Raise Dead cannot bring a grimalkin back to life.
 
-**Feline Hunger:** Spending a full turn devouring a freshly killed giant rat heals a grimalkin 1 hit point.
+**Feline Hunger:** Spending a full turn devouring a freshly killed giant rodent heals a grimalkin 1 hit point.
 
 **Glamours:** Grimalkins gain a small amount of innate magical power. Each grimalkin knows one randomly determined glamour. See [<u>glamour table.</u>](#glamour-table)
 
@@ -139,11 +139,11 @@ party with an orc guide only has a 1-in-6 chance of becoming lost.
 
 **Magical Resistance:** Grimalkins are creatures of Fairy, a realm where magic runs through the very nature of things. This gives them an innate resistance to spells and enchantments. Grimalkins gain +2 to saves vs spell.
 
-**Shape-Shifting:** A grimalkin's true form is estray, a humanoid cat. Once per round, they may shift into chester, a plump housecat, or wilder, a barely-perceptible fey predator. While transformed, they cannot wield weapons, cast spells, or use glamours or other special class abilities.
+**Shape-Shifting:** A grimalkin's true form is estray, a humanoid cat. They may spend one round to shift into chester, a plump housecat, or wilder, a barely-perceptible fey predator. While transformed, they cannot wield weapons, cast spells, or use glamours or other special class abilities. Their gear may change form with them if they wish, reappearing when they return to estray.
 
-- **Chester:** Assumed at will, but only unobserved. AC 8, normal movement, and a bite and two claws each round, each inflicting 1 damage.
+- **Chester:** Assumed at will. AC 8, normal movement, and a bite and two claws each round, each inflicting 1 damage. A grimalkin in chester can speak any language they know. Returning to estray takes one round and is only possible when no other sentient being is watching.
 
-- **Wilder:** Assumed once per day, only in melee and below half hit points. Heals 2d6 hit points on transforming. AC 7, normal movement, and a bite and two claws each round, each inflicting 1 damage, with a +2 bonus to attack rolls.
+- **Wilder:** Assumed once per day, only in melee and below half hit points. Heals 2d6 hit points on transforming. AC 7, normal movement, and a bite and two claws each round, each inflicting 1d4 damage, with a +2 bonus to attack rolls. Opponents who cannot see invisible creatures see only the grimalkin's eyes and take a -2 penalty to attack rolls against them. Attacks the nearest creature each round, friend or foe. Returns to estray immediately after 2d4 rounds.
 
 **Small Stature:** Grimalkins cannot wield large weapons, and their armor must be specially tailored. In melee against Large creatures, their small size improves their Armor Class by 2.
 
@@ -545,7 +545,13 @@ The character may use the best [<u>weapon</u>](#melee-weapons)
 options allowed to any of their classes.
 
 ##### Spell Casting
-The character may use the [<u>magical abilities</u>](#spellcasting) of each class without restriction.
+The character may use the [<u>magical abilities</u>](#spellcasting) of each class. Normal spell restrictions still apply, such as:
+
+- [<u>Chaos Mage</u>](#chaos-mage) and [<u>Illusionist</u>](#illusionist) spells cannot be
+  cast while wearing armor.
+
+- [<u>Druid</u>](#druid) spells cannot be cast while wearing
+  armor a druid cannot use.
 
 ##### Stealth
 
@@ -716,6 +722,8 @@ The only restriction this has on character creation is that you cannot [<u>multi
 
 **Weapons Permitted:** Dagger, staff and darts.
 
+**Magic Items:** Potions, rings, rods, staves, wands, miscellaneous magic items, non-spell scrolls and scrolls of Chaos spells, plus magic armor and weapons they are permitted to use.
+
 **Alignment:** Chaos Mages are of Chaotic alignment.
 
 ### Starting Equipment
@@ -775,6 +783,18 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Talents
 
+**Cantrips:** Small magic tricks or simple utility spells that can be
+cast without spending mana. These spells are often instantaneous and can
+be used as many times as the Mage would like.
+
+**Known Spells:** Chaos Mages initially have access to ten 1st-level
+spells and two Cantrips as well as “Read Chaos Magic”, a first level blue
+spell. Refer to the spell table below to identify how many of the ten
+spells are already inscribed and comprehended in the spellbook. Any
+remaining spells out of the initial ten, which are not yet understood,
+are not added to the spellbook until the Mage has successfully learned
+the initial set.
+
 **Spellcasting:**
 
 | **Intelligence Score** | **Max Spell Level** | **Min/Max Number of Basic Spells Understandable\*** | **Maximum Number of Cantrips** |
@@ -797,17 +817,7 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 from the selected roster of spells. If the amount isn't met when rolling
 through the list, simply repeat until it is.
 
-**Known Spells:** Chaos Mages initially have access to ten 1st-level
-spells and two Cantrips as well as “Read Chaos Magic”, a first level blue
-spell. Refer to the spell table above to identify how many of the ten
-spells are already inscribed and comprehended in the spellbook. Any
-remaining spells out of the initial ten, which are not yet understood,
-are not added to the spellbook until the Mage has successfully learned
-the initial set.
-
-**Cantrips:** Small magic tricks or simple utility spells that can be
-cast without spending mana. These spells are often instantaneous and can
-be used as many times as the Mage would like.
+**Followers (11th):** A Chaos Mage of 11th level or above who has a stronghold attracts 1d6 apprentices of 1st to 3rd level, who come to study under them.
 
 ### Chaos Mage Spell Slots by Level
 | Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
@@ -844,6 +854,8 @@ be used as many times as the Mage would like.
 **Armor/Shield Permitted**: None.
 
 **Weapons Permitted:** Dagger, staff and darts.
+
+**Magic Items:** Potions, rings, rods, staves, wands, miscellaneous magic items, non-spell scrolls and scrolls of Chaos spells, plus magic armor and weapons they are permitted to use.
 
 **Alignment:** Illusionists are of Chaotic alignment.
 
@@ -904,6 +916,18 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Talents
 
+**Cantrips:** Small magic tricks or simple utility spells that can be
+cast without spending mana. These spells are often instantaneous and can
+be used as many times as the Mage would like.
+
+**Known Spells:** Illusionists initially have access to ten 1st-level
+spells and two Cantrips as well as “Read Illusion Magic”, a first level blue
+spell. Refer to the spell table below to identify how many of the ten
+spells are already inscribed and comprehended in the spellbook. Any
+remaining spells out of the initial ten, which are not yet understood,
+are not added to the spellbook until the Mage has successfully learned
+the initial set.
+
 **Spellcasting:**
 
 | **Intelligence Score** | **Max Spell Level** | **Min/Max Number of Basic Spells Understandable\*** | **Maximum Number of Cantrips** |
@@ -926,17 +950,7 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 from the selected roster of spells. If the amount isn't met when rolling
 through the list, simply repeat until it is.
 
-**Known Spells:** Illusionists initially have access to ten 1st-level
-spells and two Cantrips as well as “Read Illusion Magic”, a first level blue
-spell. Refer to the spell table above to identify how many of the ten
-spells are already inscribed and comprehended in the spellbook. Any
-remaining spells out of the initial ten, which are not yet understood,
-are not added to the spellbook until the Mage has successfully learned
-the initial set.
-
-**Cantrips:** Small magic tricks or simple utility spells that can be
-cast without spending mana. These spells are often instantaneous and can
-be used as many times as the Mage would like.
+**Followers (11th):** An Illusionist of 11th level or above who has a stronghold attracts 1d6 apprentices of 1st to 3rd level, who come to study under them.
 
 ### Illusionist Spell Slots by Level
 | Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th |
@@ -973,6 +987,8 @@ be used as many times as the Mage would like.
 **Armor/Shield Permitted**: Light armor, medium armor, no shields
 
 **Weapons Permitted:** Small and medium sized weapons
+
+**Magic Items:** Potions, rings, rods, staves, wands, miscellaneous magic items, non-spell scrolls and scrolls of Chaos spells, plus magic armor and weapons they are permitted to use.
 
 **Alignment:** Enchanters are of Chaotic alignment.
 
@@ -1038,10 +1054,6 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 **Downtime Detection:** If the enchanter spends 1 hour in a safe location, they will automatically know if any one object, place or creature is magical or not given they physically touch it.
 
-**Glamours:** Glamours are activated by thought alone. And unless noted otherwise, there is no limit to the number of times a glamour can be used. In combat, a glamour is activated on the spells segment and the enchanter needs to be standing still. When an enchanter is eligible to learn a new glamour, roll on the glamour table.
-
-**Runes:** By controlling the powers of Fairy, the enchanter is able to wield certain secret and magical sigils which are guarded by the rulers. Runes are not physical objects and are divided into three categories tiers: Lesser, greater and mighty. At level 1 the enchanter is granted one randomly selected lesser rune.
-
 **Gaining Runes:** At subsequent levels the acquisition of runes are granted by the fairy lords and rulers. Whenever a character has the chance of gaining a new rune upon leveling up, consult the table below and any rune acquisition bonus on the advancement table.
 
 | **2d6**   | **Rune Acquired** |
@@ -1051,6 +1063,8 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 8 - 11    | 1 greater rune          |  
 | 12+       | 1 mighty rune           |
 
+**Glamours:** Glamours are activated by thought alone. And unless noted otherwise, there is no limit to the number of times a glamour can be used. In combat, a glamour is activated on the spells segment and the enchanter needs to be standing still. When an enchanter is eligible to learn a new glamour, roll on the glamour table.
+
 **Rune Usage:** Runes are also activated with thought. The enchanter needs to stand still in order to activate a rune, but they do not need to gesture or speak. Depending on the tier of the rune and the level of the enchanter, one specific rune can only be used a set amount of times, described below.
 
 | **Caster Level** | **Lesser Rune** | **Greater Rune** | **Mighty Rune** |
@@ -1059,9 +1073,9 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 5 - 9            | Twice per day   | Once per week    | Once ever       |
 | 10+              | Thrice per day  | Once per day     | Once per year   |
 
-### Restrictions
+**Runes:** By controlling the powers of Fairy, the enchanter is able to wield certain secret and magical sigils which are guarded by the rulers. Runes are not physical objects and are divided into three categories tiers: Lesser, greater and mighty. At level 1 the enchanter is granted one randomly selected lesser rune.
 
-**Magic Items:** The enchanter can use magical items that are exclusive to magic-users. Magical scrolls, wands, staves etc.
+### Restrictions
 
 **Resistance to Law:** Enchanters wield an inherently chaotic form of magic. If an enchanter is the subject of a lawful or holy spell, there is a 2/6 chance it has no effect. By the same logic, it's not possible for an enchanter to multi-class as any other lawful class or cast lawful magic.
 
@@ -1635,6 +1649,8 @@ A deceased mortal, demi-fey, or fairy whom the caster touches instantly returns 
 
 **Weapons Permitted:** Any.
 
+**Magic Items:** Potions, rings, rods, miscellaneous magic items and non-spell scrolls (such as protection scrolls and maps), plus magic armor and weapons they are permitted to use.
+
 ### Starting Equipment
 
 Roll 1d6 for armor and 1d6 twice for weapons.
@@ -1699,6 +1715,8 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 **Fighting the Unskilled:** A fighter gains one melee attack per level when battling creatures with less than 1 full Hit Die. Each attack must be directed at a different eligible target. If fewer qualifying enemies are within reach than the fighter’s total number of attacks, the excess attacks are lost.
 
+**Followers (9th):** A Fighter of 9th level or above who has a stronghold attracts a body of men-at-arms, led by an above-average fighter. They serve as mercenaries as long as the Fighter keeps the stronghold and pays them.
+
 ## <span id=barbarian> Barbarian </span>
 
 **Minimum Requirement:** 9+ Strength, 13+ Dexterity, 13+ Constitution
@@ -1710,6 +1728,8 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 **Armor/Shield Permitted**: Light armor, medium armor, shield.
 
 **Weapons Permitted:** Any, except bows/crossbows.
+
+**Magic Items:** Potions, rings, rods, miscellaneous magic items and non-spell scrolls (such as protection scrolls and maps), plus magic armor and weapons they are permitted to use.
 
 ### Starting Equipment
 
@@ -1778,7 +1798,9 @@ with only a 1-in-6 chance under normal circumstances.
 This amount is decreased by 1 if the chance of surprise is higher. 
 For example: A 3-in-6 chance of surprised is decreased to a 2-in-6.
 
-**Fighting the Unskilled:** A fighter gains one melee attack per level when battling creatures with less than 1 full Hit Die. Each attack must be directed at a different eligible target. If fewer qualifying enemies are within reach than the fighter’s total number of attacks, the excess attacks are lost.
+**Fighting the Unskilled:** A barbarian gains one melee attack per level when battling creatures with less than 1 full Hit Die. Each attack must be directed at a different eligible target. If fewer qualifying enemies are within reach than the barbarian’s total number of attacks, the excess attacks are lost.
+
+**First Aid:** A Barbarian can bind wounds, set sprains or broken bones, and make natural antidotes and cures for diseases. When treating their own wounds, the Barbarian immediately regains 1 hit point, and then heals at twice the normal rate: 2 hit points per day if resting, or 1 hit point per day even while active and adventuring. The Barbarian can also bind the wounds of others to stop further loss of hit points, which restores 1 hit point immediately. Against natural poison and illness, the Barbarian has a 10% chance of curing it. If the poison or disease is known, the chance is 50% plus the victim's Constitution score.
 
 **Hear Sound:** A Barbarian can hear well when concentrating; this
 mainly includes listening at doors, but can also be used to hear un-
@@ -1795,6 +1817,8 @@ on 1d6.
 places of the world and are always able to find food and water to
 sustain themselves when in the wilderness.
 
+**Barbarian Horde (8th):** At 8th level, a Barbarian may summon a horde, but only in their native land and from barbarians of their own people. Gathering the horde takes one week, and it must be given a purpose. If it strays from that purpose, it may disband. The horde numbers one barbarian for every 1,000 XP the Barbarian has, and stays together for one week per level of the Barbarian. The Barbarian gains two aides, each of half the Barbarian's level (rounded down), and each aide has two assistants of half the aide's level.
+
 ## <span id=inquisitor> Inquisitor </span>
 
 **Minimum Requirement:** 13+ Strength, +9 Constitution, +9 Intelligence, +13 Wisdom, +17
@@ -1807,6 +1831,8 @@ Charisma.
 **Armor/Shield Permitted**: Any.
 
 **Weapons Permitted:** Any.
+
+**Magic Items:** Potions, rings, rods, miscellaneous magic items and non-spell scrolls (such as protection scrolls and maps), plus magic armor and weapons they are permitted to use. See also Unclouded.
 
 **Alignment:** Inquisitors are of Lawful alignment.
 
@@ -1870,11 +1896,13 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Restrictions
 
-**Unclouded:** Inquisitors may only equip no more than three magic items.
+**Followers:** Unlike fighters, Inquisitors do not attract a body of men-at-arms.
 
 **Limited Possessions:** An Inquisitor may only retain wealth and possessions that can be reasonably carried on their person. All other coin, assets, and valuables must be surrendered to a worthy legal cause, institution, or function, never to fellow adventurers. The value of all donated wealth is tracked. When the Inquisitor earns enough XP to reach the next level, they must pay the usual training cost. If past donations meet or exceed the cost, no additional donation is required. Otherwise, the Inquisitor must donate the remainder to be able to train. After training is done, remove any donations that were previously recorded.
 
 **Tithe:** In addition to not retaining wealth, Inquisitors also need to tithe 10% of their earnings immediately after shares are split.
+
+**Unclouded:** Inquisitors may only equip no more than three magic items.
 
 ### Talents
 
@@ -1888,6 +1916,8 @@ one round. This ability detects evil monsters and characters.
 **Disease immunity:** An Inquisitor is immune to all forms of disease.
 (Note that certain magical afflictions—lycanthropy and mummy rot—are
 curses and not diseases.)
+
+**Holy Sword:** When an Inquisitor unsheathes and holds a holy sword, it projects a circle of power 10 feet in diameter. The circle dispels magic, as the spell dispel magic, at the Inquisitor's level.
 
 **Lay on Hands:** An Inquisitor can “lay on hands” once per day to cure
 others or one self of 2 hit points of damage per level of the Inquisitor, or to cure
@@ -1903,10 +1933,12 @@ spell that incapacitates the body or mind (sleep, hold, charm,
 paralysis, etc.), they may make a new saving throw every round.
 
 **Banishing Undead (3rd):** An Inquisitor gains the power to turn
-undead and fiends when they reach 3rd level. They affect these monsters
+undead when they reach 3rd level. They affect these monsters
 the same as does a [<u>law mage</u>](#law-mage) two levels lower—for
 example, at 3rd level they have the turning power of a 1st-level [<u>Law
 Mage</u>](#law-mage).
+
+**Warhorse (4th):** At 4th level or any time after, an Inquisitor may call for a warhorse, which appears by magic. It is an intelligent heavy warhorse with 5+5 Hit Dice, AC 5 and a movement rate of 18. Only one such horse is available every ten years. If it is lost, the Inquisitor must wait until the ten years have passed to call another.
 
 **Dispel Evil (8th):** : Starting at 8th level, the Inquisitor can
 dispel evil once per day, as per the [<u>Law Mage</u>](#law-mage) spell dispel evil.
@@ -1922,6 +1954,8 @@ dispel evil once per day, as per the [<u>Law Mage</u>](#law-mage) spell dispel e
 **Armor/Shield Permitted**: Light armor, medium armor, shield.
 
 **Weapons Permitted:** Any.
+
+**Magic Items:** Potions, rings, rods, miscellaneous magic items and non-spell scrolls (such as protection scrolls and maps), plus magic armor and weapons they are permitted to use. See also Divination Items (10th).
 
 ### Starting Equipment
 
@@ -1985,11 +2019,11 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 **Limited Possessions:** A Ranger may only retain wealth and possessions that can be reasonably carried on their person. All other coin, assets, and valuables must be surrendered to a worthy legal cause, institution, or function, never to fellow adventurers. The value of all donated wealth is tracked. When the Ranger earns enough XP to reach the next level, they must pay the usual training cost. If past donations meet or exceed the cost, no additional donation is required. Otherwise, the Ranger must donate the remainder to be able to train. After training is done, remove any donations that were previously recorded. This restriction is lifted when the character becomes a Ranger-Knight.
 
-**Association with Other Rangers:** Until the character reaches
+**Association with Other Rangers (9th):** Until the character reaches
 the status of a Ranger-Knight, a Ranger may not operate in
 concert with more than one other Ranger. 
 
-**Followers:** Until reaching the status of a Ranger-Knight, the
+**Followers (9th):** Until reaching the status of a Ranger-Knight, the
 character may not hire or accept followers of any kind, not even
 lantern-bearers or servants. They even prefer to fetch their own ale
 at taverns rather than being waited upon.
@@ -2067,6 +2101,20 @@ Ranger Tracking Chance of Success:
 | 9         | 100% |
 | 10+       | 110% |
 
+**Underground Tracking:** A Ranger can track a creature underground if they saw it within the last 3 turns. Tracking begins where the creature was seen. The base chance depends on where the creature goes:
+
+| **Creature's Route** | **Chance of Success** |
+|-----------|-----------------------|
+| Normal passage or room | 65% |
+| Normal door or stairs | 55% |
+| Trap door | 45% |
+| Up a chimney or through a concealed door | 35% |
+| Secret door | 25% |
+
+**Divination Items (10th):** At 10th level, a Ranger can use all non-written magic items that relate to clairaudience, clairvoyance, ESP and telepathy.
+
+**Followers (10th):** A Ranger of 10th level or above who has a stronghold attracts 2d12 followers, chosen by the referee. Followers who are lost can never be replaced, though mercenaries may still be hired.
+
 ## <span id=law-mage> Law Mage </span>
 
 **Minimum Requirement:** 9+ Wisdom.
@@ -2078,6 +2126,8 @@ Ranger Tracking Chance of Success:
 **Armor/Shield Permitted**: Any.
 
 **Weapons Permitted:** Any one handed weapon, no ranged weapons.
+
+**Magic Items:** Potions, rings, rods, staves, miscellaneous magic items, non-spell scrolls and scrolls of Law spells, plus magic armor and weapons they are permitted to use.
 
 **Alignment:** Law Mages are of Lawful alignment.
 
@@ -2141,8 +2191,8 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Talents
 
-**Banishing Undead:** Law Mages can Turn Undead as seen below. If the number on the dice is equal to or greater than the number shown
-on the table, 2d4 creatures of the targeted type are turned and depart.
+**Banishing Undead:** Law Mages can Turn Undead as seen below. Roll a d20. If the result is equal to or greater than the number shown
+on the table, 2d4 creatures of the targeted type are turned and depart. On a T they are turned without a roll, on a D they are destroyed, and on a – they cannot be turned.
 
 | **Challenge Level of Undead** | **Specific Undead** | **Level 1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10-13** | **14-17** | **18+** |
 |-------------------------------|---------------------|-------------|-------|-------|-------|-------|-------|-------|-------|-------|-----------|-----------|---------|
@@ -2159,6 +2209,13 @@ on the table, 2d4 creatures of the targeted type are turned and depart.
 | 11                            | Vampire\*           | \-          | \-    | \-    | \-    | \-    | \-    | 20    | 19    | 16    | 13        | 10        | 7       |
 | 12                            |                     | \-          | \-    | \-    | \-    | \-    | \-    | 20    | 19    | 16    | 13        | 10        | 10      |
 | 15+                           | Lich                | \-          | \-    | \-    | \-    | \-    | \-    | \-    | \-    | 20    | 19        | 16        | 13      |
+
+**Known Spells:** Law Mages initially have access to five 1st-level
+spells as well as “Read Law Magic”, a first level blue spell. Refer to the
+spell table below to identify how many of the five spells are already
+inscribed and comprehended in the spellbook. Any remaining spells out of
+the initial five, which are not yet understood, are not added to the
+spellbook until the Mage has successfully learned the initial set.
 
 **Spellcasting:**
 
@@ -2183,12 +2240,7 @@ from the selected roster of spells. If the amount isn't met when rolling
 through the list, simply repeat until it is. Maximum is simply the limit
 to how many spells are known at character creation.
 
-**Known Spells:** Law Mages initially have access to five 1st-level
-spells as well as “Read Law Magic”, a first level blue spell. Refer to the
-spell table above to identify how many of the five spells are already
-inscribed and comprehended in the spellbook. Any remaining spells out of
-the initial five, which are not yet understood, are not added to the
-spellbook until the Mage has successfully learned the initial set.
+**Followers (8th):** A Law Mage of 8th level or above who has a stronghold attracts 2d10 × 10 followers, some of them men-at-arms. They are fanatically loyal and serve without pay as long as the Law Mage does not change faith or alignment.
 
 ### Law Mage Spell Slots by Level
 | Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th |
@@ -2228,6 +2280,8 @@ shield.
 **Weapons Permitted:** Dagger, sickle-shaped sword (treat
 as short sword), spear, sling, oil
 
+**Magic Items:** Potions, rings, rods, staves, miscellaneous magic items, non-spell scrolls and scrolls of Law spells, plus magic armor and weapons they are permitted to use.
+
 **Alignment:** Druids are of Lawful alignment.
 
 ### Starting Equipment
@@ -2243,6 +2297,8 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 5            | Leather | Sling
 | 6            | Leather | Oil flask
 
+**Class Items:** Spellbook containing the initial Druid spells and Read Law Magic.
+
 ### Druid Advancement Table
 
 | **Level** | **XP Required for Level** | **Hit Dice (d6)** | **Weapon Proficiencies** | **Level Title**            |
@@ -2253,7 +2309,7 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 4         | 7,500                     | 4                 | 3                        | Initiate of the 2nd Circle |
 | 5         | 12,500                    | 5                 | 3                        | Initiate of the 3rd Circle |
 | 6         | 20,000                    | 6                 | 3                        | Initiate of the 4th Circle |
-| 7         |35,000                     | 7                 | 3                        | Initiate of the 5th Circle |
+| 7         | 35,000                    | 7                 | 3                        | Initiate of the 5th Circle |
 | 8         | 60,000                    | 8                 | 4                        | Initiate of the 6th Circle |
 | 9         | 90,000                    | 9                 | 4                        | Initiate of the 7th Circle |
 | 10        | 125,000                   | 9+1               | 4                        | Initiate of the 8th Circle |
@@ -2261,12 +2317,6 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 | 12        | 300,000                   | 9+3               | 5                        | Druid                      |
 | 13        | 750,000                   | 9+4               | 5                        | Great Druid                |
 | 14        | 1,500,000                 | 9+5               | 5                        | Archdruid                  |
-
-**Reaching 12th Level and Above:**
-There can only be nine druids of 12th level. When a druid has enough experience to reach 12th level, they must challenge and defeat an existing 12lth level druid to advance.
-Likewise, there can only be three 13th level druids and a single 14th level druid, known as the archdruid.
-
-Druids who attain 12th level or above may build a stronghold integrated into a natural setting.
 
 ##### THAC0
 
@@ -2287,6 +2337,16 @@ Druids who attain 12th level or above may build a stronghold integrated into a n
 | 19+       | 2                                        | 5                              | 6                       | 8                 | 7         |
 
 ### Talents
+
+**Fire and Lightning:** Druids gain +2 to saving throws against fire and lightning.
+
+**Known Spells:** Druids initially have access to five [<u>1st-level Druid spells</u>](#spells/table-druid-level-1)
+as well as [<u>Read Law Magic</u>](#spells/law/level1/readmagic), a first level blue spell. Roll the chance to
+understand a Law spell under [<u>Wisdom</u>](#wisdom) for each of the five spells, using the minimum and maximum
+in the Druid table below. Spells from the initial five are added to the spellbook once understood.
+Druids prepare spells from their spellbook and add new spells to it as they discover and learn them.
+
+**Languages:** Druids speak Druidic, a secret language known only to druids.
 
 **Path-Finding:** A party with a druid has only a 1-in-6 chance of getting lost in woodlands.
 
@@ -2313,28 +2373,26 @@ from the selected roster of spells. If the amount isn't met when rolling
 through the list, simply repeat until it is. Maximum is simply the limit
 to how many spells are known at character creation.
 
-**Known Spells:** Law Mages initially have access to five 1st-level
-spells as well as “Read Law Magic”, a first level blue spell. Refer to the
-spell table above to identify how many of the five spells are already
-inscribed and comprehended in the spellbook. Any remaining spells out of
-the initial five, which are not yet understood, are not added to the
-spellbook until the Mage has successfully learned the initial set.
+**Identification (2nd):** The 2nd-level Druid can determine whether water is pure; identify
+any type of normal plant by sight, smell, or taste; and identify normal animals.
+The Druid can move at normal speed through non-magical undergrowth, including thorns or heavy vines, without leaving a trail.
 
-**Identification:** The 2nd-level Druid can determine whether water is pure; identify
-any type of normal plant by sight, smell, or taste; and move easily
-through non-magical undergrowth, including thorns or heavy vines.
-
-**Charm Immunity:** At 5th level, the Druid becomes completely immune to the charms of dryads, naiads, satyrs,
+**Charm Immunity (5th):** At 5th level, the Druid becomes completely immune to the charms of dryads, naiads, satyrs,
 and other such fey creatures of the wild woods and rivers.
 
-**Shapechange:** At 7th level, the Druid can change shape
+**Shapechange (7th):** At 7th level, the Druid can change shape
 into the form of an animal. The animal’s size can range from
 that of a crow to that of a black bear (but not a huge bear such
 as a grizzly or polar bear). The druid can change into as many as
 three different animal forms per day — one from each category of
 reptile, mammal, and bird — but only once for each form within a
 single day. When the Druid shapeshifts, 1d4 per level of any lost hit
-points are cured in the transformation.
+points are cured in the transformation. Their gear changes form with them and reappears when the Druid changes back.
+
+**Druidic Ranks (12th):** There can only be nine druids of 12th level. When a druid has enough experience to reach 12th level, they must challenge and defeat an existing 12th level druid to advance.
+Likewise, there can only be three 13th level druids and a single 14th level druid, known as the archdruid.
+
+**Followers (12th):** A druid of 12th level or above attracts three lesser druids to their stronghold.
 
 ### Druid Spell Slots by Level
 | Level | 1st | 2nd | 3rd | 4th | 5th |
@@ -2365,6 +2423,8 @@ points are cured in the transformation.
 **Armor/Shield Permitted:** None
 
 **Weapons Permitted:** Martial arts weapons, longbows, clubs, hand axes, crossbows, daggers, halberds, spears
+
+**Magic Items:** Only magical weapons of proper permission may be used, as well as rings and miscellaneous magic items. No other magic items can be used by the monk.
 
 ### Starting Equipment
 
@@ -2419,13 +2479,11 @@ Roll 1d6 for armor and 1d6 twice for weapons.
 
 ### Restrictions
 
-**Followers:** Until reaching the status of a Superior Master, the character may not hire or accept followers of any kind, not even lantern-bearers or servants.
-
 **Limited Possessions:** A Monk may only retain wealth and possessions that can be reasonably carried on their person. All other coin, assets, and valuables must be surrendered their temple function, never to fellow adventurers. The value of all donated wealth is tracked. When the Monk earns enough XP to reach the next level, they must pay the usual training cost. If past donations meet or exceed the cost, no additional donation is required. Otherwise, the Monk must donate the remainder to be able to train. After training is done, remove any donations that were previously recorded.
 
-**Limited Magical Reliance:** Only magical weapons of proper permission may be used, as well as rings and miscellaneous magic items. No other magic items can be used by the monk.
-
 **Strength & Dex Bonuses:** Monks never receive bonuses on to-hit or damage rolls for high Strength scores and never receive adjustments to their armor class for high Dexterity.
+
+**Followers (7th):** Until reaching the status of a Superior Master, the character may not hire or accept followers of any kind, not even lantern-bearers or servants.
 
 ### Talents
 
@@ -2449,19 +2507,27 @@ Example: A character hits a lizard man (2+1 HD) with a natural 20. The lizard ma
 
 **Speak with Animals (3rd):** At 3rd level Monks gain the ability to Speak With Animals.
 
-**Slow Fall (4th):** At 4th level a Monk can fall up to 20 feet without taking damage provided they are close to a wall or vertical surface. At 6th level this is increased to 30 feet.
-
 **Shielded Mind (4th):** ESP only has a 30% chance to read the mind of a Monk when they reach 4th level. This protection is improved by 2% at each level beyond 4th. Thus ESP only has a 28% chance of success on a 5th level, 26% on a 6th level Monk etc.
+
+**Slow Fall (4th):** At 4th level a Monk can fall up to 20 feet without taking damage provided they are within 1 foot of a wall or vertical surface. At 6th level this is increased to 30 feet if they are within 4 feet of the surface. At 13th level they can fall any distance if they are within 8 feet of the surface. In each case the Monk must be able to touch the surface during the fall.
 
 **Body Immune (5th):** The Monk is immune to all types of disease and is unaffected by all types of haste or slow spells.
 
-**Stillness (6th):** At 6th level, the Monk can perfectly simulate death. This can be done over a period of turns equaling the level of the Monk. They are however oblivious to their surroundings during this state, so the player must state at the beginning how long they intend to be remain still. 
+**Stillness (6th):** At 6th level, the Monk can perfectly simulate death. This can be done for up to two turns per level of the Monk. They are however oblivious to their surroundings during this state, so the player must state at the beginning how long they intend to be remain still.
 
 **Healing Hands (7th):** By concentrating on inner power, the Monk can heal 1d4+1 points of damage on their own body once per day. This is increased by one point each level beyond level 7.
+
+**Followers (8th):** A Monk of 8th level or above attracts 1d4+1 1st-level Monks to their monastery. At each level thereafter, 1d2 more 1st-level Monks join them. These followers gain levels and leave when they reach 7th level. The monastery and its funds belong to the order.
+
+**Master Ranks (8th):** Each monastery has three Masters of Dragons and one master of each higher rank. Once the Monk has enough XP and has completed their [<u>training</u>](#training), they may take a vacant position. If the rank is filled, the Monk must defeat one of its masters to advance. The two fight alone and unarmed in the martial style of their monastery. Neither may use magic items. The challenger may use the abilities of the new level during the duel. A Monk who yields, is stunned, or is incapacitated loses the duel.
+
+A victorious challenger takes the master's rank. A defeated challenger keeps their current level and XP, and may challenge again after 1d6+6 weeks.
 
 **Speak to Plants (8th):** At 8th level the monk gains the ability to speak to plants, as per the spell of the same name.
 
 **Magical Damage and Charm Resistance (9th):** From 9th-level on, the monk suffers only half-damage from any magical attack that causes damage, even if the monk fails his saving throw. If the saving throw is successful, the monk suffers no damage at all. This power is still limited to a number of uses per day equal to the level of the character. In addition, charm, hypnosis, and suggestion spelis of all types have only a 50% chance to affect the monk. This resistance improves by 5% at every level beyond 9th.
+
+**Psionic Resistance (10th):** At 10th level the Monk gains +4 to saving throws against psionic powers.
 
 **Poison Immunity (11th):** At 11th level the monk is immune to all types of poison.
 
@@ -3098,6 +3164,8 @@ experience bonus).
 **Weapons Permitted:** Battle axe, club, dagger, hand axe, javelin,
 longsword, quarterstaff, shortsword, sling, spear and staff sling.
 
+**Magic Items:** Potions, rings, rods, miscellaneous magic items and non-spell scrolls (such as protection scrolls and maps), plus magic armor and weapons they are permitted to use. Spell scrolls only through Read Scrolls (10th).
+
 **Alignment:** Skalds are of Neutral alignment.
 
 ### Starting Equipment
@@ -3165,6 +3233,12 @@ Skald gain +1 to attack rolls and +10% morale for 1 turn. It cannot be
 used if the party is surprised and the speech may alert nearby
 creatures. Multiple Battle Recitations do not stack.
 
+**Etymology:** By spending 1 turn, a Skald may apply their Ponder chance
+to decipher archaic or dead languages, old inscriptions, runes, pictograms
+and similar forms of writing. A success gives the general meaning, not a
+word-for-word translation. Deliberate ciphers and magical writing
+cannot be read this way.
+
 **Languages:** The Bonus Languages column shows how many languages a
 Skald knows in addition to those granted by race and
 [<u>Intelligence</u>](#intelligence). These languages are picked and do
@@ -3173,26 +3247,6 @@ not need to be rolled. A Skald may pick an uncommon language from the
 a surviving spoken tradition may only be read and written. Languages
 gained after character creation must have been encountered or studied
 during training.
-
-**Ponder:** Skalds collect stories, testimony, histories, genealogies, and
-accounts of strange things. When a Skald spends 1 turn recalling information
-about a legendary person, place, object, monster, culture, custom, or
-historical event, the referee rolls the Skald's listed Ponder chance.
-
-On a success, the referee gives the Skald at least one accurate and
-useful piece of information. A failed Ponder roll may only be tried again
-after the Skald finds a new source of information.
-
-Pondering is not equal to the knowledge of a sage. It can give the history,
-origin or rumored purpose of a magical item, but never its exact powers,
-charges, command words or curses. Questions about game mechanics,
-monster statistics or highly specific details always fail.
-
-**Etymology:** By spending 1 turn, a Skald may apply their Ponder chance
-to decipher archaic or dead languages, old inscriptions, runes, pictograms
-and similar forms of writing. A success gives the general meaning, not a
-word-for-word translation. Deliberate ciphers and magical writing
-cannot be read this way.
 
 **Non-Magical:** Skalds do not cast spells and their talents are not
 magical. A Skald may be a chronicler, genealogist, herald, translator,
@@ -3207,6 +3261,20 @@ compels an audience to act against its nature or interests.
 
 When a Skald participates in [<u>Rodomontade</u>](#rodomontade), the
 party gains +10% experience instead of +5%.
+
+**Ponder:** Skalds collect stories, testimony, histories, genealogies, and
+accounts of strange things. When a Skald spends 1 turn recalling information
+about a legendary person, place, object, monster, culture, custom, or
+historical event, the referee rolls the Skald's listed Ponder chance.
+
+On a success, the referee gives the Skald at least one accurate and
+useful piece of information. A failed Ponder roll may only be tried again
+after the Skald finds a new source of information.
+
+Pondering is not equal to the knowledge of a sage. It can give the history,
+origin or rumored purpose of a magical item, but never its exact powers,
+charges, command words or curses. Questions about game mechanics,
+monster statistics or highly specific details always fail.
 
 **Rumors:** When a Skald successfully learns one or more rumors from the
 [<u>Rumors</u>](#rumors) downtime activity, they learn one additional
@@ -3223,7 +3291,7 @@ magical scrolls. When the scroll is activated, there is a chance the
 Skald misreads the writing equal to 25% minus their Intelligence score.
 On a misread, the scroll is consumed and the spell is reversed,
 misdirected, weakened, or otherwise made harmful at the referee's
-discretion.
+discretion. Law Mage scrolls cannot be used, but Druid scrolls can.
 
 **College or Archive (11th):** At 11th level, a Skald may establish a
 college, archive, embassy, or hall of records. If the institution is
@@ -3242,6 +3310,8 @@ there.
 **Armor/Shield Permitted:** Light armor, no shield.
 
 **Weapons Permitted:** Any one handed weapons including ranged weapons.
+
+**Magic Items:** Potions, rings, rods, miscellaneous magic items and non-spell scrolls (such as protection scrolls and maps), plus magic armor and weapons they are permitted to use. Spell scrolls only through Read Scrolls (10th).
 
 ### Starting Equipment
 
@@ -3314,13 +3384,17 @@ lack of tools, or similar modifiers after choosing this base chance.
 
 **Moving quietly:** Specialists can move quietly without being heard.
 
+**Thieves' Cant:** Specialists know Thieves' Cant, in addition to any languages they learn from race or Intelligence.
+
+**Followers (10th):** A Specialist of 10th level or above who has a stronghold in a town or city, or within a mile of one, attracts 4d6 thieves. The local Thieves' Guild will see this as a rival and fight to destroy it. The feud ends only when all the master thieves on one side are dead, or when the Specialist moves elsewhere.
+
 **Read Scrolls (10th):** At 10th level, a Specialist may attempt to
 activate magical scrolls. When the scroll is activated, there is a
 chance the Specialist misreads the writing equal to 25% minus their
 Intelligence score. For example, a Specialist with 13 Intelligence has a
 12% chance to misread the scroll. On a misread, the scroll is consumed
 and the spell is reversed, misdirected, weakened, or otherwise made
-harmful at the referee's discretion.
+harmful at the referee's discretion. Law Mage scrolls cannot be used, but Druid scrolls can.
 
 ### <span id=skills> Skills </span>
 
@@ -3613,7 +3687,8 @@ stackable. Meaning that multiple of the same type can be carried (up to
 require a slot. On the other hand, items that require two hands take up
 two slots. Coins are treated as mundane until a hundred of any type are
 carried. After which they take up one slot per a hundred coins. Mundane
-clothing does not count towards encumbrance.
+clothing does not count towards encumbrance. [<u>Winter clothing and furs</u>][weather protection] take up their [<u>listed slots</u>](#general-equipment) whether worn or carried.
+An item's weight in coins converts at 100 coins per slot, rounded up.
 
 Player characters can carry items such as [<u>backpacks</u>](#general-equipment), [<u>sacks</u>](#general-equipment) and [<u>belts</u>](#general-equipment)
 which can function as containers for other smaller items. These items
@@ -3670,6 +3745,41 @@ roll an additional encounter from the Animal Subtable found in the
 Wilderness Wandering Monster Tables. This encounter is separate from any
 regular encounter rolls for the day. It's important to note that hunting
 cannot occur during days allocated for resting.
+
+## Weather and Cold Protection
+
+[weather protection]: #weather-and-cold-protection
+
+Your gear protects you down to the temperature listed. For each hour you spend below that temperature, roll a d20 under your Constitution.
+
+### Clothing
+
+| **<span data-row-items="equipment">Clothing</span>** | **Lowest temperature** |
+| --- | --- |
+| Ordinary clothes | −11°C |
+| Winter clothing | −17°C |
+| Furs | −34°C |
+
+### Armor and clothing
+
+Find your armor and read across to the clothing you wear with it. Each temperature includes both items.
+
+| **<span data-row-items="armor" data-column-items="equipment">Armor</span>** | **Ordinary clothes** | **Winter clothing** | **Furs** |
+| --- | --- | --- | --- |
+| Padded | −28°C | −34°C | −51°C |
+| Leather | −14°C | −20°C | −37°C |
+| Studded Leather | −11°C | −17°C | −34°C |
+| Ring Mail | −14°C | −20°C | −37°C |
+| Hide | −17°C | −23°C | −40°C |
+| Brigandine | −14°C | −20°C | −37°C |
+| Scale Mail | −14°C | −20°C | −37°C |
+| Chain Mail | −14°C | −20°C | −37°C |
+| Splint Mail | −17°C | −23°C | −40°C |
+| Banded Mail | −17°C | −23°C | −40°C |
+| Bronze Plate Mail | −22°C | −28°C | −45°C |
+| Plate Mail | −22°C | −28°C | −45°C |
+| Field Plate Armor | −22°C | −28°C | −45°C |
+| Full Plate Armor | −22°C | −28°C | −45°C |
 
 # <span id=languages> Languages </span>
 
@@ -4040,6 +4150,20 @@ will be utterly broken, and the vitriol of Chaos will seep into that
 broken vessel (if the fool is even left alive), turning the mindless husk
 into a thing far less, and far worse, than human.
 
+### <span id=spell-rest> Rest and Memorization </span>
+
+Before memorizing spells, a spellcaster must rest. The rest needed depends on the highest level of spell to be memorized.
+
+| **Spell Level** | **Rest Required** |
+| --- | --- |
+| 1–2 | 4 hours |
+| 3–4 | 6 hours |
+| 5–6 | 8 hours |
+| 7–8 | 10 hours |
+| 9 | 12 hours |
+
+After resting, memorizing takes 15 minutes per spell level. A 1st-level spell takes 15 minutes, and a 3rd-level spell takes 45 minutes.
+
 Some **spells beyond 6th level** are treated as magical projects that would require casting in a proper space.
 They require research, experimentation, training, and perhaps even ingredients to cast. 
 
@@ -4367,7 +4491,7 @@ Roll four times on the table below.
 
 ## <span id=general-equipment> General Equipment </span>
 
-| **Item** | **Cost** | **Weight** | **Stack** | **Description** |
+| **<span data-catalog="equipment">Item</span>** | **Cost** | **Weight** | **Stack** | **Description** |
 | ----------------------- | ------------ | ---------------------------- | ----------- | ----------------------------------------------------------- |
 | Backpack | 5 SP | — | — | A canvas pack with straps that can hold up to 8 slots of gear. |
 | Bandage | 2 SP | 1 | 3 | A length of clean cloth used to wrap wounds and halt bleeding. |
@@ -4383,6 +4507,9 @@ Roll four times on the table below.
 | Chalk piece | 2 SP | 1 | 10 | A single piece of chalk. Useful for "blazing a trail" through a dungeon or ruin. |
 | Cloak | 2 CP | 1 | — | A traveler's cloak made out of silk. Often in black, gray or brown. |
 | Crowbar | 1 SP | 1 | — | An iron bar used for prying, lifting, or forcing open doors and containers. |
+| [<u data-item-name="Furs">Clothing, furs</u>][weather protection] | 15 SP | 5 | — | A fur parka, trousers, gloves and a face cover. |
+| [<u data-item-name="Ordinary clothes">Clothing, ordinary</u>][weather protection] | — | — | — | Common clothes issued as starting equipment. |
+| [<u data-item-name="Winter clothing">Clothing, winter</u>][weather protection] | 7 SP | 3 | — | Heavy woollens, a thick cloak and a hood. |
 | Cooking Pots | 3 SP | 1 | — | Small pots for cooking food. |
 | Firewood | 1 SP | 1 | 3 | Dry wood in log or branch form. |
 | Flint & steel | 1 SP | 1 | — | Flint and fire steel, used to light small fires. Quick to light a torch - or anything else with abundant, exposed fuel. Lighting any other fire takes 1 minute. |
@@ -4495,23 +4622,25 @@ Roll four times on the table below.
 
 ## <span id=armor> Armor </span>
 
-| **Armor Type** | **Armor Class** | **Cost** | **Weight** | **Type** | **Description** |
-| ------------------- | ----------------- | ---------- | ------------ | ---------- | ----------------------------------------------------------------------------------- |
-| Unarmored | 10 | — | — | — | Flesh and bone. |
-| Padded | 8 | 5 SP | 1 | Light | Quilted layers of cloth offering basic protection. |
-| Leather | 8 | 10 SP | 1 | Light | Soft leather armor fitted for flexibility and minimal protection. |
-| Studded Leather | 7 | 30 SP | 1 | Light | Leather reinforced with metal studs for added strength. |
-| Ring Mail | 7 | 25 SP | 2 | Medium | A base of leather interwoven with metal rings. |
-| Hide | 6 | 30 SP | 3 | Medium | Bulky animal skins offering strong but awkward protection. |
-| Brigandine | 6 | 80 SP | 2 | Medium | A cloth garment with small metal plates riveted to the inside. |
-| Scale Mail | 6 | 80 SP | 3 | Medium | Overlapping metal scales sewn onto a leather base. |
-| Chain Mail | 5 | 60 SP | 3 | Medium | Interlocking metal rings forming a flexible mesh. |
-| Splint Mail | 4 | 100 SP | 2 | Medium | Vertical strips of metal riveted to a backing of leather or cloth. |
-| Banded Mail | 4 | 150 SP | 4 | Heavy | Horizontal overlapping metal bands covering key body areas. |
-| Bronze Plate Mail | 4 | 200 SP | 4 | Heavy | Bronze plates covering vital areas; cheaper and softer than steel plate. |
-| Plate Mail | 3 | 300 SP | 3 | Heavy | Large metal plates covering vital areas, with a softer material in between. |
-| Field Plate Armor | 2 | 2000 SP | 4 | Heavy | A suit of articulated steel plates. **Needs to be form fitted to the wearer**. |
-| Full Plate Armor | 1 | 4000 SP | 4 | Heavy | A complete suit of articulated metal plates. **Needs to be tailored to the wearer’s exact measurements.** |
+Weather Protection gives the lowest temperature you can withstand in ordinary clothes. For winter clothing and furs, see [<u>Weather and Cold Protection</u>][weather protection].
+
+| **<span data-catalog="armor">Armor Type</span>** | **Armor Class** | **Cost** | **Weight** | **Type** | **Weather Protection** | **Description** |
+| ------------------- | ----------------- | ---------- | ------------ | ---------- | ------------------- | ----------------------------------------------------------------------------------- |
+| Unarmored | 10 | — | — | — | −11°C | Flesh and bone. |
+| Padded | 8 | 5 SP | 1 | Light | −28°C | Quilted layers of cloth offering basic protection. |
+| Leather | 8 | 10 SP | 1 | Light | −14°C | Soft leather armor fitted for flexibility and minimal protection. |
+| Studded Leather | 7 | 30 SP | 1 | Light | −11°C | Leather reinforced with metal studs for added strength. |
+| Ring Mail | 7 | 25 SP | 2 | Medium | −14°C | A base of leather interwoven with metal rings. |
+| Hide | 6 | 30 SP | 3 | Medium | −17°C | Bulky animal skins offering strong but awkward protection. |
+| Brigandine | 6 | 80 SP | 2 | Medium | −14°C | A cloth garment with small metal plates riveted to the inside. |
+| Scale Mail | 6 | 80 SP | 3 | Medium | −14°C | Overlapping metal scales sewn onto a leather base. |
+| Chain Mail | 5 | 60 SP | 3 | Medium | −14°C | Interlocking metal rings forming a flexible mesh. |
+| Splint Mail | 4 | 100 SP | 2 | Medium | −17°C | Vertical strips of metal riveted to a backing of leather or cloth. |
+| Banded Mail | 4 | 150 SP | 4 | Heavy | −17°C | Horizontal overlapping metal bands covering key body areas. |
+| Bronze Plate Mail | 4 | 200 SP | 4 | Heavy | −22°C | Bronze plates covering vital areas; cheaper and softer than steel plate. |
+| Plate Mail | 3 | 300 SP | 3 | Heavy | −22°C | Large metal plates covering vital areas, with a softer material in between. |
+| Field Plate Armor | 2 | 2000 SP | 4 | Heavy | −22°C | A suit of articulated steel plates. **Needs to be form fitted to the wearer**. |
+| Full Plate Armor | 1 | 4000 SP | 4 | Heavy | −22°C | A complete suit of articulated metal plates. **Needs to be tailored to the wearer’s exact measurements.** |
 
 ### Donning & Doffing Armor
 
