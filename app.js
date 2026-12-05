@@ -406,7 +406,7 @@ function getUpdatePosts()
         - Added Underground Tracking and Divination Items to the Ranger, and Warhorse and Holy Sword to the Inquisitor.
         - Added First Aid to the Barbarian and Thieves' Cant to the Specialist.
         - Multi-classed characters now follow the armor restrictions of their spellcasting classes.
-        - Read Scrolls no longer works with Law Mage scrolls.
+        - Specialists and Skalds can no longer use Law Mage scrolls with Read Scrolls.
 
         `,
         date: "2026-12-05 18:15 CET"
