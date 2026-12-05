@@ -401,12 +401,11 @@ function getUpdatePosts()
         - Added followers at higher levels for most classes, and the Barbarian Horde!
         - Added a Magic Items line to each class.
         - Added rest and memorization times for spells.
-        - Druids now start with a spellbook, speak Druidic and gain +2 to saves against fire and lightning.
+        - Druids now speak Druidic and gain +2 to saves against fire and lightning.
         - Added Monk master ranks and psionic resistance, and clarified Slow Fall and Stillness.
         - Added Underground Tracking and Divination Items to the Ranger, and Warhorse and Holy Sword to the Inquisitor.
         - Added First Aid to the Barbarian and Thieves' Cant to the Specialist.
         - Multi-classed characters now follow the armor restrictions of their spellcasting classes.
-        - Specialists and Skalds can no longer use Law Mage scrolls with Read Scrolls.
 
         `,
         date: "2026-12-05 18:15 CET"
